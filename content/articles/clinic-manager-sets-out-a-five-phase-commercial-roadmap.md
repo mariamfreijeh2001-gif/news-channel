@@ -19,7 +19,7 @@ cover:
   credit: Clinic Manager
   license: Company asset
 status: draft
-published_at: 2027-01-05T08:00:00+03:00
+published_at: 2026-12-07T07:30:00+03:00
 is_featured: false
 is_editors_pick: false
 seo_title: Clinic Manager sets out five-phase commercial roadmap

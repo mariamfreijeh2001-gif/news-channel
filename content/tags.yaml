@@ -1,0 +1,69 @@
+# Display names for tags used in article front matter. Tags not listed here get a
+# name derived from the slug and no Arabic name.
+- { slug: corporate-websites, name: Corporate websites, name_ar: مواقع الشركات }
+- { slug: web-performance, name: Web performance, name_ar: أداء المواقع }
+- { slug: accessibility, name: Accessibility, name_ar: إمكانية الوصول }
+- { slug: qatar, name: Qatar, name_ar: قطر }
+- { slug: roadmap, name: Roadmap, name_ar: خريطة الطريق }
+- { slug: clinic-software, name: Clinic software, name_ar: برمجيات العيادات }
+- { slug: company-news, name: Company news, name_ar: أخبار الشركات }
+- { slug: low-code, name: Low-code, name_ar: البرمجة منخفضة الكود }
+- { slug: software-engineering, name: Software engineering, name_ar: هندسة البرمجيات }
+- { slug: artificial-intelligence, name: Artificial intelligence, name_ar: الذكاء الاصطناعي }
+- { slug: clinical-decision-support, name: Clinical decision support, name_ar: دعم القرار السريري }
+- { slug: ambient-scribes, name: Ambient scribes, name_ar: التدوين الطبي الآلي }
+- { slug: who-guidance, name: WHO guidance, name_ar: إرشادات منظمة الصحة العالمية }
+- { slug: sme, name: SMEs, name_ar: المنشآت الصغيرة والمتوسطة }
+- { slug: digital-transformation, name: Digital transformation, name_ar: التحول الرقمي }
+- { slug: digital-payments, name: Digital payments, name_ar: المدفوعات الرقمية }
+- { slug: electronic-medical-records, name: Electronic medical records, name_ar: السجلات الطبية الإلكترونية }
+- { slug: row-level-security, name: Row-level security, name_ar: الأمان على مستوى الصف }
+- { slug: washington-today, name: Washington Today, name_ar: واشنطن توداي }
+- { slug: launch, name: Launch, name_ar: الإطلاق }
+- { slug: newsroom, name: Newsroom, name_ar: غرفة الأخبار }
+- { slug: patient-portals, name: Patient portals, name_ar: بوابات المرضى }
+- { slug: interoperability, name: Interoperability, name_ar: التشغيل البيني }
+- { slug: fhir, name: FHIR, name_ar: معيار FHIR }
+- { slug: audit-trails, name: Audit trails, name_ar: سجلات التدقيق }
+- { slug: data-integrity, name: Data integrity, name_ar: سلامة البيانات }
+- { slug: clinic-billing, name: Clinic billing, name_ar: فوترة العيادات }
+- { slug: multi-tenancy, name: Multi-tenancy, name_ar: تعدد المستأجرين }
+- { slug: postgres, name: Postgres, name_ar: Postgres }
+- { slug: supabase, name: Supabase, name_ar: Supabase }
+- { slug: media-ethics, name: Media ethics, name_ar: أخلاقيات الإعلام }
+- { slug: ownership, name: Ownership, name_ar: الملكية }
+- { slug: editorial-standards, name: Editorial standards, name_ar: المعايير التحريرية }
+- { slug: corporate-media, name: Corporate media, name_ar: الإعلام المؤسسي }
+- { slug: saas-pricing, name: SaaS pricing, name_ar: تسعير البرمجيات كخدمة }
+- { slug: healthcare-technology, name: Healthcare technology, name_ar: تقنيات الرعاية الصحية }
+- { slug: digital-agenda-2030, name: Digital Agenda 2030, name_ar: الأجندة الرقمية 2030 }
+- { slug: mcit, name: MCIT, name_ar: وزارة الاتصالات وتكنولوجيا المعلومات }
+- { slug: sample-content, name: Sample content, name_ar: محتوى نموذجي }
+- { slug: reviews, name: Reviews, name_ar: مراجعات }
+- { slug: healthcare-data, name: Healthcare data, name_ar: البيانات الصحية }
+- { slug: arabic, name: Arabic, name_ar: اللغة العربية }
+- { slug: rtl, name: Right-to-left, name_ar: الكتابة من اليمين إلى اليسار }
+- { slug: bilingual-software, name: Bilingual software, name_ar: البرمجيات ثنائية اللغة }
+- { slug: gulf, name: Gulf, name_ar: الخليج }
+- { slug: mental-health, name: Mental health, name_ar: الصحة النفسية }
+- { slug: collaborative-care, name: Collaborative care, name_ar: الرعاية التعاونية }
+- { slug: primary-care, name: Primary care, name_ar: الرعاية الأولية }
+- { slug: web-summit, name: Web Summit, name_ar: Web Summit }
+- { slug: startups, name: Startups, name_ar: الشركات الناشئة }
+- { slug: events, name: Events, name_ar: فعاليات }
+- { slug: buying-guide, name: Buying guide, name_ar: دليل الشراء }
+- { slug: e-e-a-t, name: E-E-A-T, name_ar: معايير E-E-A-T }
+- { slug: seo, name: SEO, name_ar: تحسين محركات البحث }
+- { slug: news-publishing, name: News publishing, name_ar: النشر الإخباري }
+- { slug: structured-data, name: Structured data, name_ar: البيانات المهيكلة }
+- { slug: qfc, name: QFC, name_ar: مركز قطر للمال }
+- { slug: venture-capital, name: Venture capital, name_ar: رأس المال المغامر }
+- { slug: consumer-protection, name: Consumer protection, name_ar: حماية المستهلك }
+- { slug: pdppl, name: Data protection law, name_ar: قانون حماية البيانات الشخصية }
+- { slug: whatsapp, name: WhatsApp, name_ar: واتساب }
+- { slug: patient-communication, name: Patient communication, name_ar: التواصل مع المرضى }
+- { slug: meta-business-platform, name: Meta Business Platform, name_ar: منصة Meta للأعمال }
+- { slug: east-africa, name: East Africa, name_ar: شرق أفريقيا }
+- { slug: manufacturing, name: Manufacturing, name_ar: التصنيع }
+- { slug: trade, name: Trade, name_ar: التجارة }
+- { slug: digital-health, name: Digital health, name_ar: الصحة الرقمية }

@@ -14,7 +14,7 @@ disclosure: owned
 disclosure_note: Clinic Manager, discussed as an example, is built by a company in the group that owns this publication.
 cover: null
 status: draft
-published_at: 2026-12-29T08:00:00+03:00
+published_at: 2026-12-02T09:10:00+03:00
 is_featured: false
 is_editors_pick: false
 seo_title: The Collaborative Care Model and clinic software

@@ -14,14 +14,14 @@ disclosure: owned
 disclosure_note: "Euro AI is part of the publisher's group."
 cover: null
 status: draft
-published_at: 2026-12-29T08:00:00+03:00
+published_at: 2026-12-02T07:30:00+03:00
 is_featured: false
 is_editors_pick: false
 is_sample: true
 seo_title: "Euro AI's 2027 roadmap: ten clinics, invoice reader, Arabic"
 seo_description: "Euro AI's four-quarter plan for 2027: finish the front-desk assistant, take the invoice reader to general availability, dialect-aware Arabic, and ten clinics by year end."
 sources:
-  - title: Euro AI roadmap statement, 29 December 2026
+  - title: Euro AI roadmap statement, 2 December 2026
     url: https://example.com/euro-ai/roadmap-2027
     publisher: Euro AI
   - title: Euro AI release notes index
@@ -30,18 +30,18 @@ sources:
 key_facts:
   - label: Quarters in the plan
     value: "4"
-    source: Euro AI roadmap statement, 29 December 2026
+    source: Euro AI roadmap statement, 2 December 2026
   - label: Clinics targeted by end of 2027
     value: "10"
-    source: Euro AI roadmap statement, 29 December 2026
+    source: Euro AI roadmap statement, 2 December 2026
   - label: Planned headcount by end of 2027
     value: "14, from 9"
-    source: Euro AI roadmap statement, 29 December 2026
+    source: Euro AI roadmap statement, 2 December 2026
 review_notes: |
   SAMPLE CONTENT for demonstration only; replace with verified reporting before launch.
   Every date, figure and commitment is illustrative pending the owner's real Euro AI reference material.
 ---
-DOHA, 29 December 2026. Euro AI has published a roadmap for 2027 that spends the first three months of the year finishing the front-desk assistant it launched in December rather than adding to it, takes its invoice reader out of early access in the second quarter, and ends the year with ten clinics on its books and a decision on whether to sell outside the group that owns it.
+DOHA, 2 December 2026. Euro AI has published a roadmap for 2027 that spends the first three months of the year finishing the front-desk assistant it launched in December rather than adding to it, takes its invoice reader out of early access in the second quarter, and ends the year with ten clinics on its books and a decision on whether to sell outside the group that owns it.
 
 The plan, released on the studio's site on 29 December, is organised by quarter and lists a measurable target for each. The company said it will revisit the document at the end of every quarter and mark each item as shipped, slipped or dropped, with a sentence on why. "A roadmap nobody checks against what shipped is marketing," the studio's head of product told Washington Today. "We would rather be seen missing a date than not be seen at all."
 

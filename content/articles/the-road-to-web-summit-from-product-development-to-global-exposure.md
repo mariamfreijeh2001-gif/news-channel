@@ -13,7 +13,7 @@ companies: []
 disclosure: none
 cover: null
 status: draft
-published_at: 2026-12-17T08:00:00+03:00
+published_at: 2026-11-25T10:45:00+03:00
 is_featured: false
 is_editors_pick: false
 seo_title: The road to Web Summit Qatar 2027 for a regional startup

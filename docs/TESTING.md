@@ -8,7 +8,7 @@ Date: 6 December 2026. All results below were produced in this repository at the
 |---|---|---|
 | TypeScript | `npm run typecheck` | 0 errors |
 | ESLint | `npm run lint` | 0 errors, 0 warnings |
-| Content validation | `npm run content:build` | OK: 40 articles (34 English, 6 Arabic drafts; 10 of them labelled sample content, including 3 scored reviews), 8 companies (7 group companies plus the sample Euro AI profile), 2 authors, 16 pages (8 English, 8 Arabic), 3 newsletters, 3 sample testimonials |
+| Content validation | `npm run content:build` | OK: 48 articles (34 English, 14 Arabic drafts; 11 of them labelled sample content, including 4 scored reviews), 8 companies (7 group companies plus the sample Euro AI profile), 2 authors, 16 pages (8 English, 8 Arabic), 3 newsletters, 3 sample testimonials |
 | Unit tests (Vitest) | `npm run test` | 33 passed in 4 files |
 | End-to-end smoke (Playwright) | `npm run test:e2e` | 7 passed |
 | Production build | `npm run build` | Succeeds; 42 pages pre-rendered, article and category pages static with 5-minute revalidation |
@@ -37,11 +37,11 @@ Run against a server you started yourself with `E2E_BASE_URL=http://localhost:31
 
 ## Visual check
 
-Fifteen screenshots are in `docs/screenshots/` (desktop and mobile, English and Arabic, homepage, section, article, scored review, company profile, reviews, search, newsletter, about, 404, admin setup screen), retaken on 10 December 2026 after the news-portal restyle. They were taken from the production build in seed mode with Playwright at 1280 px and 390 px widths.
+Sixteen screenshots are in `docs/screenshots/` (desktop and mobile, English and Arabic, homepage, section, latest, article, scored review, company profile, reviews, search, newsletter, about, 404, admin setup screen), retaken on 10 December 2026 after the news-portal restyle. They were taken from the production build in seed mode with Playwright at 1280 px and 390 px widths.
 
 ## Visual QA pass (10 December 2026)
 
-`scratch/qa.mjs` opened ten page types at 1440, 1024 and 390 px in both languages plus an article and a scored review per language, scrolled each page to trigger lazy images, and recorded console errors, responses of 400 or above and horizontal overflow. Result: no problems detected. The database check (`scripts/db-check.sh`) applied all fifteen migrations and the seed to a scratch Postgres 16 database: 34 tables, review scores and sample flags present.
+`scratch/qa.mjs` opened twelve page types at 1440, 1024 and 390 px in both languages plus an article and a scored review per language, scrolled each page to trigger lazy images, and recorded console errors, responses of 400 or above and horizontal overflow. Result: no problems detected. The database check (`scripts/db-check.sh`) applied all fifteen migrations and the seed to a scratch Postgres 16 database: 34 tables, review scores and sample flags present.
 
 ## Known gaps
 

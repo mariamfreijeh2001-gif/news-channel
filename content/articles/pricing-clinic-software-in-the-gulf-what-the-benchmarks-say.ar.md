@@ -15,7 +15,7 @@ disclosure: owned
 disclosure_note: "Clinic Manager منتج للمجموعة التي تملك هذه المطبوعة. وأسعاره والمعايير المرجعية الواردة أدناه مأخوذة من وثائق التسعير الخاصة بالمنتج نفسه، ولم يتحقق منها هذا المكتب بصورة مستقلة."
 cover: null
 status: draft
-published_at: 2026-12-30T08:00:00+03:00
+published_at: 2026-12-03T07:30:00+03:00
 is_featured: false
 is_editors_pick: false
 seo_title: "تسعير برمجيات العيادات في الخليج"

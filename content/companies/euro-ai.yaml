@@ -53,9 +53,9 @@ overview_ar: |
   المجموعة.
 achievements: []
 updates:
-  - { title: "Doha office opened; four-person Arabic language team hired", title_ar: "افتتاح مكتب الدوحة وتعيين فريق من أربعة أشخاص للغة العربية", kind: milestone, occurred_on: 2026-12-09 }
-  - { title: "Front-desk assistant launched in three Doha pilot clinics", title_ar: "إطلاق مساعد الاستقبال في ثلاث عيادات تجريبية في الدوحة", kind: milestone, occurred_on: 2026-12-10 }
-  - { title: "Evaluation results for Arabic medical terms published", title_ar: "نشر نتائج تقييم المصطلحات الطبية العربية", kind: update, occurred_on: 2026-12-23 }
+  - { title: "Doha office opened; four-person Arabic language team hired", title_ar: "افتتاح مكتب الدوحة وتعيين فريق من أربعة أشخاص للغة العربية", kind: milestone, occurred_on: 2026-11-19 }
+  - { title: "Front-desk assistant launched in three Doha pilot clinics", title_ar: "إطلاق مساعد الاستقبال في ثلاث عيادات تجريبية في الدوحة", kind: milestone, occurred_on: 2026-11-20 }
+  - { title: "Evaluation results for Arabic medical terms published", title_ar: "نشر نتائج تقييم المصطلحات الطبية العربية", kind: update, occurred_on: 2026-11-30 }
 gallery: []
 review_notes: |
   SAMPLE CONTENT for demonstration only; replace with verified reporting before launch.

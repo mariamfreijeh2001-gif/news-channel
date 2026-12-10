@@ -20,7 +20,7 @@ cover:
   credit: PETIC Holding
   license: Company asset
 status: draft
-published_at: 2027-01-06T08:00:00+03:00
+published_at: 2026-12-08T07:30:00+03:00
 is_featured: false
 is_editors_pick: false
 seo_title: "الموقع الإلكتروني للشركة بنية تحتية"

@@ -14,14 +14,14 @@ disclosure: owned
 disclosure_note: "Euro AI is part of the publisher's group."
 cover: null
 status: draft
-published_at: 2026-12-10T08:00:00+03:00
+published_at: 2026-11-20T10:45:00+03:00
 is_featured: false
 is_editors_pick: false
 is_sample: true
 seo_title: "Euro AI launches bilingual front-desk assistant for clinics"
 seo_description: "Euro AI's first product drafts appointment reminders and replies in Arabic and English for clinic receptionists to approve. Live in three Doha pilot clinics."
 sources:
-  - title: Euro AI product statement, 10 December 2026
+  - title: Euro AI product statement, 20 November 2026
     url: https://example.com/euro-ai/front-desk-assistant
     publisher: Euro AI
   - title: Euro AI release notes, December 2026
@@ -30,18 +30,18 @@ sources:
 key_facts:
   - label: Reminder templates at launch
     value: "20"
-    source: Euro AI product statement, 10 December 2026
+    source: Euro AI product statement, 20 November 2026
   - label: Terms in the bilingual glossary
     value: "About 200"
-    source: Euro AI product statement, 10 December 2026
+    source: Euro AI product statement, 20 November 2026
   - label: Pilot clinics in Doha
     value: "3"
-    source: Euro AI product statement, 10 December 2026
+    source: Euro AI product statement, 20 November 2026
 review_notes: |
   SAMPLE CONTENT for demonstration only; replace with verified reporting before launch.
   Every figure, quotation and product detail is illustrative pending the owner's real Euro AI reference material. Quotations are attributed to roles, not people, and must be replaced with on-the-record statements.
 ---
-DOHA, 10 December 2026. Euro AI, the applied-AI studio inside PETIC Holding, has launched a front-desk assistant for outpatient clinics that drafts appointment reminders and routine replies in Arabic and English, with every message approved by a receptionist before it leaves the building. The product is live in three pilot clinics in Doha, the company said in a statement, and will be sold to clinics outside the group from the first quarter of 2027.
+DOHA, 20 November 2026. Euro AI, the applied-AI studio inside PETIC Holding, has launched a front-desk assistant for outpatient clinics that drafts appointment reminders and routine replies in Arabic and English, with every message approved by a receptionist before it leaves the building. The product is live in three pilot clinics in Doha, the company said in a statement, and will be sold to clinics outside the group from the first quarter of 2027.
 
 The assistant reads the day's appointment list from the clinic's scheduling system, drafts a reminder for each patient in the language recorded on the patient's file, and proposes replies to the three questions a front desk is asked most often: whether the clinic is open, whether a particular doctor is available, and what documents a patient should bring. It does not book appointments, change records or send anything on its own.
 

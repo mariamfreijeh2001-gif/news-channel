@@ -13,7 +13,7 @@ companies: []
 disclosure: none
 cover: null
 status: draft
-published_at: 2026-12-17T08:00:00+03:00
+published_at: 2026-11-25T07:30:00+03:00
 is_featured: false
 is_editors_pick: true
 seo_title: Row-level security explained for clinic owners

@@ -14,7 +14,7 @@ disclosure: owned
 disclosure_note: Clinic Manager is a product of the group that owns this publication. Its prices and the benchmarks below are taken from the product's own pricing documentation and have not been independently verified by this desk.
 cover: null
 status: draft
-published_at: 2026-12-30T08:00:00+03:00
+published_at: 2026-12-03T07:30:00+03:00
 is_featured: false
 is_editors_pick: false
 seo_title: Pricing clinic software in the Gulf

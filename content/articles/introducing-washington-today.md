@@ -14,7 +14,7 @@ disclosure: owned
 disclosure_note: Washington Today is published by PETIC Holding, whose group builds Clinic Manager and owns the other companies in our directory. This is the publication's own launch note.
 cover: null
 status: draft
-published_at: 2026-12-08T07:30:00+03:00
+published_at: 2026-11-18T07:30:00+03:00
 is_featured: false
 is_editors_pick: false
 seo_title: Introducing Washington Today

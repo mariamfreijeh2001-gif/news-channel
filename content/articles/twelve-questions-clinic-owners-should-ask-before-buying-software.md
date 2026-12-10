@@ -14,7 +14,7 @@ disclosure: none
 disclosure_note: Companies in the group that owns this publication build clinic software. This guide names no products and was written to apply to any vendor, including theirs.
 cover: null
 status: draft
-published_at: 2026-12-31T08:00:00+03:00
+published_at: 2026-12-04T09:10:00+03:00
 is_featured: false
 is_editors_pick: true
 seo_title: 12 questions to ask before buying clinic software

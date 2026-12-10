@@ -436,8 +436,17 @@ async function main() {
   // -------------------------------------------------------------------------
   // content.json
   // -------------------------------------------------------------------------
-  const tagSet = new Map<string, { slug: string; name: string }>();
-  for (const a of articles) for (const t of a.tags) if (!tagSet.has(t)) tagSet.set(t, { slug: t, name: t.replace(/-/g, ' ').replace(/\b\w/g, (c) => c.toUpperCase()) });
+  // Tag display names come from content/tags.yaml; a tag missing there gets a
+  // name derived from its slug and no Arabic name.
+  const TagName = z.object({ slug: z.string(), name: z.string(), name_ar: z.string().optional() });
+  const tagNames = new Map(TagName.array().parse(YAML.parse(await readFile(path.join(root, 'content/tags.yaml'), 'utf8'))).map((t) => [t.slug, t]));
+  const tagSet = new Map<string, { slug: string; name: string; nameAr: string | null }>();
+  for (const a of articles)
+    for (const t of a.tags)
+      if (!tagSet.has(t)) {
+        const known = tagNames.get(t);
+        tagSet.set(t, { slug: t, name: known?.name ?? t.replace(/-/g, ' ').replace(/\b\w/g, (c) => c.toUpperCase()), nameAr: known?.name_ar ?? null });
+      }
 
   const toMedia = (m: z.infer<typeof Media> | null | undefined) =>
     m ? { url: m.src, alt: m.alt, altAr: m.alt_ar ?? null, caption: m.caption ?? null, credit: m.credit, creditUrl: m.credit_url ?? null, license: m.license ?? null, width: m.width ?? null, height: m.height ?? null } : null;
@@ -473,7 +482,7 @@ async function main() {
       reviewPros: a.review_pros, reviewCons: a.review_cons,
       category: { slug: cat.slug, name: cat.name, nameAr: cat.name_ar ?? null }, cover,
       authors: a.authors.map((s) => { const au = authorBySlug.get(s)!; return { id: stableId('author', s), slug: s, name: au.name, nameAr: au.name_ar ?? null, title: au.title ?? null, titleAr: au.title_ar ?? null, avatarUrl: au.avatar?.src ?? null }; }),
-      tags: a.tags.map((t) => ({ slug: t, name: tagSet.get(t)!.name, nameAr: null })),
+      tags: a.tags.map((t) => ({ slug: t, name: tagSet.get(t)!.name, nameAr: tagSet.get(t)!.nameAr })),
       companies: a.companies.map((s) => { const co = companyBySlug.get(s)!; return { slug: s, name: co.name, isAffiliated: co.is_affiliated }; }),
       viewCount: 120 + (parseInt(a.id.slice(0, 4), 16) % 900), // deterministic placeholder readership for previews only
       bodyHtml: a.html, wordCount: wordCount(a.text), sources: a.sources, keyFacts: a.key_facts, seoTitle: a.seo_title ?? null, seoDescription: a.seo_description ?? null,
@@ -486,7 +495,7 @@ async function main() {
     settings: { ...settings },
     menus: settings.menus ?? {},
     socialAccounts: settings.social_accounts ?? [],
-    categories: categoriesOut, tags: [...tagSet.values()].map((t) => ({ ...t, nameAr: null })), authors: authorsOut, companies: companiesOut,
+    categories: categoriesOut, tags: [...tagSet.values()], authors: authorsOut, companies: companiesOut,
     articles: articlesOut,
     reviews: reviews.filter((r) => r.consent_on_file).map((r) => ({
       id: r.id ?? stableId('review', `${r.author_name}:${r.body.slice(0, 40)}`), kind: r.kind, locale: r.locale, companySlug: r.company ?? null,
@@ -514,7 +523,7 @@ async function main() {
     lines.push(`insert into public.categories (id, slug, name, name_ar, description, description_ar, sort_order, show_in_nav, show_on_home, seo_title, seo_description) values (${sql(stableId('category', c.slug))}, ${sql(c.slug)}, ${sql(c.name)}, ${sql(c.name_ar)}, ${sql(c.description)}, ${sql(c.description_ar)}, ${c.sort_order}, ${c.show_in_nav}, ${c.show_on_home}, ${sql(c.seo_title)}, ${sql(c.seo_description)}) on conflict (slug) do update set name = excluded.name, name_ar = excluded.name_ar, description = excluded.description, description_ar = excluded.description_ar, sort_order = excluded.sort_order, show_in_nav = excluded.show_in_nav, show_on_home = excluded.show_on_home;`);
   }
   for (const t of tagSet.values()) {
-    lines.push(`insert into public.tags (id, slug, name) values (${sql(stableId('tag', t.slug))}, ${sql(t.slug)}, ${sql(t.name)}) on conflict (slug) do nothing;`);
+    lines.push(`insert into public.tags (id, slug, name, name_ar) values (${sql(stableId('tag', t.slug))}, ${sql(t.slug)}, ${sql(t.name)}, ${sql(t.nameAr)}) on conflict (slug) do update set name = excluded.name, name_ar = excluded.name_ar;`);
   }
   const mediaIds = new Map<string, string>();
   const ensureMedia = (m: z.infer<typeof Media> | { src: string; alt: string; credit: string; license?: string; caption?: string }, kind = 'image') => {

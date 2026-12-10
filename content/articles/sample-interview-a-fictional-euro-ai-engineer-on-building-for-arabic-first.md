@@ -14,14 +14,14 @@ disclosure: owned
 disclosure_note: "Euro AI is part of the publisher's group."
 cover: null
 status: draft
-published_at: 2026-12-22T08:00:00+03:00
+published_at: 2026-11-27T07:30:00+03:00
 is_featured: false
 is_editors_pick: false
 is_sample: true
 seo_title: "A Euro AI engineer on building for Arabic before English"
 seo_description: "Euro AI's lead engineer for Arabic on why bilingual usually means English first, what breaks when Arabic is an afterthought, and how the studio tests for it."
 sources:
-  - title: Washington Today interview transcript, Doha, 18 December 2026
+  - title: Washington Today interview transcript, Doha, 24 November 2026
     url: https://example.com/washington-today/interviews/euro-ai-arabic-first
     publisher: Washington Today
   - title: Euro AI engineering note on Arabic handling
@@ -36,7 +36,7 @@ key_facts:
     source: Euro AI engineering note on Arabic handling
   - label: People on the Arabic language team
     value: "4 of 9"
-    source: Euro AI company statement, 9 December 2026
+    source: Euro AI company statement, 19 November 2026
 review_notes: |
   SAMPLE CONTENT for demonstration only; replace with verified reporting before launch.
   The interviewee is identified by role only and the answers are illustrative; a real interview must be conducted, recorded and attributed on the record before publication.

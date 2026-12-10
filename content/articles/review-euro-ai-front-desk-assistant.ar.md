@@ -15,7 +15,7 @@ disclosure: owned
 disclosure_note: "«يورو إيه آي» جزء من مجموعة الناشر. استخدم المراجع المنتج أسبوعَين، ولم يكن للشركة أي رأي في الحكم."
 cover: null
 status: draft
-published_at: 2026-12-16T08:00:00+03:00
+published_at: 2026-11-24T09:10:00+03:00
 is_featured: false
 is_editors_pick: false
 is_sample: true
@@ -33,7 +33,7 @@ review_cons:
 seo_title: "مراجعة: مساعد الاستقبال من يورو إيه آي للعيادات"
 seo_description: "أسبوعان مع مساعد الاستقبال ثنائي اللغة من «يورو إيه آي» على مكتب عيادة في الدوحة. عربية متأنية، إعداد سريع، ولا إرسال تلقائي. الدرجة: 8.2."
 sources:
-  - title: Euro AI product statement, 10 December 2026
+  - title: Euro AI product statement, 20 November 2026
     url: https://example.com/euro-ai/front-desk-assistant
     publisher: Euro AI
   - title: Euro AI front-desk assistant documentation

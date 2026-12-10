@@ -3,79 +3,88 @@ import { notFound } from 'next/navigation';
 import { setRequestLocale, getTranslations } from 'next-intl/server';
 import { getRepository } from '@/lib/content/repository';
 import type { Locale } from '@/lib/content/types';
-import { pick } from '@/lib/utils';
+import { absoluteUrl, pick } from '@/lib/utils';
 import { pageMetadata } from '@/lib/seo/metadata';
 import { graph, personLd } from '@/lib/seo/jsonld';
 import { JsonLd } from '@/components/ui/json-ld';
-import { ArticleCard } from '@/components/editorial/article-card';
 import { Pagination } from '@/components/ui/pagination';
-import { SocialIcon } from '@/components/ui/social-icon';
+import { AuthorHeader } from '@/components/listing/author-header';
+import { River } from '@/components/listing/river';
+import { ListingSidebar } from '@/components/listing/listing-sidebar';
+import { EmptyState } from '@/components/listing/empty-state';
 
 export const revalidate = 300;
-type Props = { params: Promise<{ locale: string; slug: string }>; searchParams: Promise<{ page?: string }> };
 
-export async function generateMetadata({ params }: Props): Promise<Metadata> {
+const PAGE_SIZE = 10;
+
+type Props = { params: Promise<{ locale: string; slug: string }>; searchParams: Promise<{ page?: string | string[] }> };
+
+function parsePage(raw: string | string[] | undefined) {
+  const n = Number(Array.isArray(raw) ? raw[0] : raw ?? 1);
+  return Number.isFinite(n) && n >= 1 ? Math.floor(n) : 1;
+}
+
+export async function generateMetadata({ params, searchParams }: Props): Promise<Metadata> {
   const { locale, slug } = await params;
-  const author = await (await getRepository()).getAuthor(slug);
+  const page = parsePage((await searchParams).page);
+  const repo = await getRepository();
+  const author = await repo.getAuthor(slug);
   if (!author) return {};
   const l = locale as Locale;
-  return pageMetadata({ title: author.name, description: (l === 'ar' ? author.bioAr : author.bio) ?? undefined, path: `/authors/${slug}`, locale: l });
+  const name = pick(l, author, 'name') || author.name;
+  const { pageCount } = await repo.listArticles({ locale: l, author: slug, page, pageSize: PAGE_SIZE });
+  const path = (p: number) => (p > 1 ? `/authors/${slug}?page=${p}` : `/authors/${slug}`);
+  return {
+    ...pageMetadata({
+      title: page > 1 ? `${name} – ${page}` : name,
+      description: (l === 'ar' ? author.bioAr || author.bio : author.bio) ?? undefined,
+      path: path(page),
+      locale: l,
+      noindex: page > 1,
+      type: 'profile',
+    }),
+    pagination: {
+      previous: page > 1 ? absoluteUrl(path(page - 1), l) : undefined,
+      next: page < pageCount ? absoluteUrl(path(page + 1), l) : undefined,
+    },
+  };
 }
 
 export default async function AuthorPage({ params, searchParams }: Props) {
   const { locale, slug } = await params;
-  const { page: pageParam } = await searchParams;
+  const page = parsePage((await searchParams).page);
   setRequestLocale(locale);
   const l = locale as Locale;
   const repo = await getRepository();
   const author = await repo.getAuthor(slug);
   if (!author) notFound();
-  const t = await getTranslations('authors');
-  const page = Math.max(1, Number(pageParam ?? 1) || 1);
-  const list = await repo.listArticles({ locale: l, author: slug, page, pageSize: 12 });
+  const [t, list, trending, settings] = await Promise.all([
+    getTranslations('authors'),
+    repo.listArticles({ locale: l, author: slug, page, pageSize: PAGE_SIZE }),
+    repo.getTrending(l, 5),
+    repo.getSettings(),
+  ]);
+  if (page > 1 && page > list.pageCount) notFound();
   const name = pick(l, author, 'name') || author.name;
+  // Keep the author's own stories out of "Most read" so the sidebar adds something new.
+  const others = trending.filter((a) => !a.authors.some((x) => x.slug === slug));
   return (
     <>
       <JsonLd data={graph(personLd(author, list.items, l))} />
-      <header className="grid gap-6 border-b border-ink py-8 md:grid-cols-12">
-        <div className="md:col-span-2">
-          {author.avatarUrl ? (
-            // eslint-disable-next-line @next/next/no-img-element
-            <img src={author.avatarUrl} alt={name} className="h-28 w-28 object-cover grayscale" />
-          ) : null}
+      <AuthorHeader author={author} count={list.total} />
+      <div className="mt-6 grid gap-8 lg:grid-cols-12 lg:gap-10">
+        <div className="min-w-0 lg:col-span-8">
+          {list.items.length ? (
+            <>
+              <River title={t('latestBy', { name })} articles={list.items} />
+              <Pagination page={list.page} pageCount={list.pageCount} basePath={`/authors/${slug}`} />
+            </>
+          ) : (
+            <EmptyState title={t('noArticles', { name })} links={[{ href: '/authors', label: t('title') }]} />
+          )}
         </div>
-        <div className="md:col-span-10">
-          <p className="font-sans text-kicker uppercase tracking-kicker text-muted">{author.isStaff ? t('staff') : t('contributor')}</p>
-          <h1 className="mt-1 font-serif text-headline font-medium">{name}</h1>
-          {author.title ? <p className="font-sans text-meta text-muted">{pick(l, author, 'title') || author.title}</p> : null}
-          {author.bio ? <p className="mt-3 max-w-2xl font-serif text-dek text-ink-soft">{l === 'ar' ? author.bioAr || author.bio : author.bio}</p> : null}
-          {author.links.length || author.emailPublic ? (
-            <ul className="mt-4 flex flex-wrap gap-4 font-sans text-meta">
-              {author.links.map((lnk) => (
-                <li key={lnk.url}>
-                  <a href={lnk.url} rel="me noopener" target="_blank" className="inline-flex items-center gap-1 hover:text-accent">
-                    <SocialIcon platform={lnk.platform} className="h-4 w-4" /> {lnk.platform}
-                  </a>
-                </li>
-              ))}
-              {author.emailPublic ? (
-                <li>
-                  <a href={`mailto:${author.emailPublic}`} className="hover:text-accent">
-                    {author.emailPublic}
-                  </a>
-                </li>
-              ) : null}
-            </ul>
-          ) : null}
-        </div>
-      </header>
-      <h2 className="mt-8 font-sans text-sm font-semibold uppercase tracking-kicker">{t('articlesBy', { name })}</h2>
-      <section className="mt-4 grid gap-x-8 gap-y-10 sm:grid-cols-2 lg:grid-cols-3">
-        {list.items.map((a) => (
-          <ArticleCard key={a.id} article={a} variant="standard" />
-        ))}
-      </section>
-      <Pagination page={list.page} pageCount={list.pageCount} basePath={`/authors/${slug}`} />
+        <ListingSidebar trending={others.length >= 3 ? others : trending} settings={settings} source={`author:${slug}`} />
+      </div>
     </>
   );
 }

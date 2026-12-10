@@ -15,7 +15,7 @@ disclosure: owned
 disclosure_note: "تملك هذه المطبوعة بيتيك القابضة، التي تطوّر مجموعتها البرمجيات المذكورة في هذا المقال. والكاتب موظف لدى الناشر."
 cover: null
 status: draft
-published_at: 2026-12-08T08:00:00+03:00
+published_at: 2026-11-18T09:10:00+03:00
 is_featured: false
 is_editors_pick: false
 seo_title: "الإعلام المملوك يمكن أن يكون صادقاً. وهكذا ننوي أن نثبت ذلك"

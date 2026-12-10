@@ -15,14 +15,14 @@ disclosure: owned
 disclosure_note: "«يورو إيه آي» جزء من مجموعة الناشر."
 cover: null
 status: draft
-published_at: 2026-12-10T08:00:00+03:00
+published_at: 2026-11-20T10:45:00+03:00
 is_featured: false
 is_editors_pick: false
 is_sample: true
 seo_title: "يورو إيه آي تطلق مساعداً ثنائي اللغة لاستقبال العيادات"
 seo_description: "المنتج الأول من «يورو إيه آي» يصوغ تذكيرات المواعيد والردود بالعربية والإنجليزية ليوافق عليها موظفو الاستقبال. يعمل في ثلاث عيادات تجريبية في الدوحة."
 sources:
-  - title: Euro AI product statement, 10 December 2026
+  - title: Euro AI product statement, 20 November 2026
     url: https://example.com/euro-ai/front-desk-assistant
     publisher: Euro AI
   - title: Euro AI release notes, December 2026

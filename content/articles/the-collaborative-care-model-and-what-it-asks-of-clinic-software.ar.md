@@ -15,7 +15,7 @@ disclosure: owned
 disclosure_note: "Clinic Manager، الذي يُناقَش هنا بوصفه مثالاً، تطوّره شركة في المجموعة التي تملك هذه المطبوعة."
 cover: null
 status: draft
-published_at: 2026-12-29T08:00:00+03:00
+published_at: 2026-12-02T09:10:00+03:00
 is_featured: false
 is_editors_pick: false
 seo_title: "نموذج الرعاية التعاونية وبرمجيات العيادات"

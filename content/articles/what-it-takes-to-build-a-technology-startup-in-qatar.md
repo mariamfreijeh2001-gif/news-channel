@@ -13,7 +13,7 @@ companies: []
 disclosure: none
 cover: null
 status: draft
-published_at: 2026-12-10T08:00:00+03:00
+published_at: 2026-11-20T12:20:00+03:00
 is_featured: false
 is_editors_pick: true
 seo_title: Building a technology startup in Qatar

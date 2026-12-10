@@ -14,7 +14,7 @@ disclosure: owned
 disclosure_note: PETIC Holding, Al Khalejia Alduwaliya and Clinic Manager are companies or products of the group that owns this publication. The engineering facts below come from their repositories' own documentation.
 cover: null
 status: draft
-published_at: 2026-12-23T08:00:00+03:00
+published_at: 2026-11-30T07:30:00+03:00
 is_featured: false
 is_editors_pick: false
 seo_title: From low-code prototype to production software

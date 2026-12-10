@@ -38,7 +38,7 @@ Available photography/screenshots (under /images/companies/…):
 | 23 | clinic-manager-sets-out-a-five-phase-commercial-roadmap | company_news | company-news | clinic-manager (owned) | C |
 | 24 | what-google-means-by-experience-expertise-and-trust-and-how-a-new-publication-builds-for-it | explainer | technology | none | C |
 
-Publication dates: spread `published_at` between 2026-12-08 and 2027-01-20, roughly
+Publication dates: for the demonstration build, `published_at` values were shifted on 10 December 2026 onto working days between 2026-11-18 and 2026-12-10 (order preserved) so the Latest page and relative timestamps read as a live site; the real schedule below still governs launch. Originally the plan spread them between 2026-12-08 and 2027-01-20, roughly
 three per week, Tuesdays/Wednesdays/Thursdays at 08:00+03:00; the two editor pieces
 go first on 2026-12-08. Agent A uses dates in Dec 8–Jan 6; B in Dec 9–Jan 13; C in Dec 10–Jan 20.
 Set `is_featured: true` only on #1 and #9; `is_editors_pick: true` on #10, #18, #20.

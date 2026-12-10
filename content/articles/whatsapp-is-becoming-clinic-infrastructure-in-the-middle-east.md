@@ -13,7 +13,7 @@ companies: []
 disclosure: none
 cover: null
 status: draft
-published_at: 2026-12-30T08:00:00+03:00
+published_at: 2026-12-03T09:10:00+03:00
 is_featured: false
 is_editors_pick: false
 seo_title: WhatsApp as clinic infrastructure in the Middle East

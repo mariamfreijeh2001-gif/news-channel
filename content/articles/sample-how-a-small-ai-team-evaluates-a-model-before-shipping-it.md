@@ -14,7 +14,7 @@ disclosure: owned
 disclosure_note: "Euro AI is part of the publisher's group."
 cover: null
 status: draft
-published_at: 2026-12-15T08:00:00+03:00
+published_at: 2026-11-23T07:30:00+03:00
 is_featured: false
 is_editors_pick: true
 is_sample: true

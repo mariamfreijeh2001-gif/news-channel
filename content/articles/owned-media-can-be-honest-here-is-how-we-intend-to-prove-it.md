@@ -14,7 +14,7 @@ disclosure: owned
 disclosure_note: This publication is owned by PETIC Holding, whose group builds the software named in this article. The author is employed by the publisher.
 cover: null
 status: draft
-published_at: 2026-12-08T08:00:00+03:00
+published_at: 2026-11-18T09:10:00+03:00
 is_featured: false
 is_editors_pick: false
 seo_title: Owned media can be honest. Here is how we intend to prove it

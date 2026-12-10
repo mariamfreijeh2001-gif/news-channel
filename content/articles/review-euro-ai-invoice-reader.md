@@ -14,7 +14,7 @@ disclosure: owned
 disclosure_note: "Euro AI is part of the publisher's group. The reviewer used the product for two weeks; the company had no say in the verdict."
 cover: null
 status: draft
-published_at: 2026-12-21T08:00:00+03:00
+published_at: 2026-11-26T07:30:00+03:00
 is_featured: false
 is_editors_pick: false
 is_sample: true

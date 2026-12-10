@@ -15,7 +15,7 @@ disclosure: owned
 disclosure_note: "تنشر «واشنطن توداي» بيتيك القابضة، التي تطوّر مجموعتها Clinic Manager (كلينك مانجر) وتملك الشركات الأخرى المدرجة في دليلنا. هذه مذكرة الإطلاق الخاصة بالمطبوعة نفسها."
 cover: null
 status: draft
-published_at: 2026-12-08T07:30:00+03:00
+published_at: 2026-11-18T07:30:00+03:00
 is_featured: false
 is_editors_pick: false
 seo_title: "نقدّم لكم واشنطن توداي"

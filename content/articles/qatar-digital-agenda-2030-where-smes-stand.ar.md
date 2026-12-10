@@ -14,7 +14,7 @@ companies: []
 disclosure: none
 cover: null
 status: draft
-published_at: 2026-12-31T08:00:00+03:00
+published_at: 2026-12-04T07:30:00+03:00
 is_featured: false
 is_editors_pick: false
 seo_title: "الأجندة الرقمية لقطر 2030 والمنشآت الصغيرة والمتوسطة"

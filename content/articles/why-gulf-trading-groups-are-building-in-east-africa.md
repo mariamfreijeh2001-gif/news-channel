@@ -19,7 +19,7 @@ cover:
   credit: PETIC International
   license: Company asset
 status: draft
-published_at: 2027-01-13T08:00:00+03:00
+published_at: 2026-12-09T07:30:00+03:00
 is_featured: false
 is_editors_pick: false
 seo_title: Why Gulf trading groups are building in East Africa

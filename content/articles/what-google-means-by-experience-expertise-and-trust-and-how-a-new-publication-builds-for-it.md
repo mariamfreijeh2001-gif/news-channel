@@ -14,7 +14,7 @@ disclosure: none
 disclosure_note: This article describes the publication you are reading. Its editorial standards and ownership pages are linked from every page.
 cover: null
 status: draft
-published_at: 2027-01-14T08:00:00+03:00
+published_at: 2026-12-10T07:30:00+03:00
 is_featured: false
 is_editors_pick: false
 seo_title: What Google means by E-E-A-T, and how we build for it

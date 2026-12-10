@@ -14,7 +14,7 @@ disclosure: owned
 disclosure_note: "Euro AI is part of the publisher's group."
 cover: null
 status: draft
-published_at: 2026-12-23T08:00:00+03:00
+published_at: 2026-11-30T09:10:00+03:00
 is_featured: false
 is_editors_pick: false
 is_sample: true
@@ -41,7 +41,7 @@ review_notes: |
   SAMPLE CONTENT for demonstration only; replace with verified reporting before launch.
   All scores, categories and quotations are illustrative pending the owner's real Euro AI reference material.
 ---
-DOHA, 23 December 2026. Euro AI has published the first public evaluation results for its clinic front-desk assistant, and has included the categories in which the product fails alongside the figure in which it passes. The assistant scored 91 per cent on the studio's 500-case bilingual test set, the company said on 23 December: 92 per cent on the English cases and 90 per cent on the Arabic ones.
+DOHA, 30 November 2026. Euro AI has published the first public evaluation results for its clinic front-desk assistant, and has included the categories in which the product fails alongside the figure in which it passes. The assistant scored 91 per cent on the studio's 500-case bilingual test set, the company said on 23 December: 92 per cent on the English cases and 90 per cent on the Arabic ones.
 
 The report, attached to the release notes for version 1.2 of the assistant, is the first time the Doha studio has published scores rather than describing its method. It breaks the 45 failing cases down by language and by type, and names the two categories that account for most of the Arabic misses: instructions to patients about fasting before blood tests, and feminine grammatical forms where a patient's record does not state a gender.
 

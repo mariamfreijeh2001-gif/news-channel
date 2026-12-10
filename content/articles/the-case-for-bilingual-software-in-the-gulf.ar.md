@@ -15,7 +15,7 @@ disclosure: owned
 disclosure_note: "LA EDEL (لا إيدل) وClinic Manager (كلينك مانجر) منتجان تبنيهما مجموعة الناشر التي تملك هذه المطبوعة."
 cover: null
 status: draft
-published_at: 2026-12-24T08:00:00+03:00
+published_at: 2026-12-01T10:45:00+03:00
 is_featured: false
 is_editors_pick: false
 seo_title: "مرافعة من أجل البرمجيات ثنائية اللغة في الخليج"

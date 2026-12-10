@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T11:59:24.004Z",
+ "generatedAt": "2026-12-10T12:07:29.975Z",
  "settings": {
   "name": "Washington Today",
   "nameAr": "واشنطن توداي",
@@ -455,338 +455,338 @@
  "tags": [
   {
    "slug": "corporate-websites",
-   "name": "Corporate Websites",
-   "nameAr": null
+   "name": "Corporate websites",
+   "nameAr": "مواقع الشركات"
   },
   {
    "slug": "web-performance",
-   "name": "Web Performance",
-   "nameAr": null
+   "name": "Web performance",
+   "nameAr": "أداء المواقع"
   },
   {
    "slug": "accessibility",
    "name": "Accessibility",
-   "nameAr": null
+   "nameAr": "إمكانية الوصول"
   },
   {
    "slug": "qatar",
    "name": "Qatar",
-   "nameAr": null
+   "nameAr": "قطر"
   },
   {
    "slug": "roadmap",
    "name": "Roadmap",
-   "nameAr": null
+   "nameAr": "خريطة الطريق"
   },
   {
    "slug": "clinic-software",
-   "name": "Clinic Software",
-   "nameAr": null
+   "name": "Clinic software",
+   "nameAr": "برمجيات العيادات"
   },
   {
    "slug": "company-news",
-   "name": "Company News",
-   "nameAr": null
+   "name": "Company news",
+   "nameAr": "أخبار الشركات"
   },
   {
    "slug": "low-code",
-   "name": "Low Code",
-   "nameAr": null
+   "name": "Low-code",
+   "nameAr": "البرمجة منخفضة الكود"
   },
   {
    "slug": "software-engineering",
-   "name": "Software Engineering",
-   "nameAr": null
+   "name": "Software engineering",
+   "nameAr": "هندسة البرمجيات"
   },
   {
    "slug": "artificial-intelligence",
-   "name": "Artificial Intelligence",
-   "nameAr": null
+   "name": "Artificial intelligence",
+   "nameAr": "الذكاء الاصطناعي"
   },
   {
    "slug": "clinical-decision-support",
-   "name": "Clinical Decision Support",
-   "nameAr": null
+   "name": "Clinical decision support",
+   "nameAr": "دعم القرار السريري"
   },
   {
    "slug": "ambient-scribes",
-   "name": "Ambient Scribes",
-   "nameAr": null
+   "name": "Ambient scribes",
+   "nameAr": "التدوين الطبي الآلي"
   },
   {
    "slug": "who-guidance",
-   "name": "Who Guidance",
-   "nameAr": null
+   "name": "WHO guidance",
+   "nameAr": "إرشادات منظمة الصحة العالمية"
   },
   {
    "slug": "sme",
-   "name": "Sme",
-   "nameAr": null
+   "name": "SMEs",
+   "nameAr": "المنشآت الصغيرة والمتوسطة"
   },
   {
    "slug": "digital-transformation",
-   "name": "Digital Transformation",
-   "nameAr": null
+   "name": "Digital transformation",
+   "nameAr": "التحول الرقمي"
   },
   {
    "slug": "digital-payments",
-   "name": "Digital Payments",
-   "nameAr": null
+   "name": "Digital payments",
+   "nameAr": "المدفوعات الرقمية"
   },
   {
    "slug": "electronic-medical-records",
-   "name": "Electronic Medical Records",
-   "nameAr": null
+   "name": "Electronic medical records",
+   "nameAr": "السجلات الطبية الإلكترونية"
   },
   {
    "slug": "row-level-security",
-   "name": "Row Level Security",
-   "nameAr": null
+   "name": "Row-level security",
+   "nameAr": "الأمان على مستوى الصف"
   },
   {
    "slug": "washington-today",
    "name": "Washington Today",
-   "nameAr": null
+   "nameAr": "واشنطن توداي"
   },
   {
    "slug": "launch",
    "name": "Launch",
-   "nameAr": null
+   "nameAr": "الإطلاق"
   },
   {
    "slug": "newsroom",
    "name": "Newsroom",
-   "nameAr": null
+   "nameAr": "غرفة الأخبار"
   },
   {
    "slug": "patient-portals",
-   "name": "Patient Portals",
-   "nameAr": null
+   "name": "Patient portals",
+   "nameAr": "بوابات المرضى"
   },
   {
    "slug": "interoperability",
    "name": "Interoperability",
-   "nameAr": null
+   "nameAr": "التشغيل البيني"
   },
   {
    "slug": "fhir",
-   "name": "Fhir",
-   "nameAr": null
+   "name": "FHIR",
+   "nameAr": "معيار FHIR"
   },
   {
    "slug": "audit-trails",
-   "name": "Audit Trails",
-   "nameAr": null
+   "name": "Audit trails",
+   "nameAr": "سجلات التدقيق"
   },
   {
    "slug": "data-integrity",
-   "name": "Data Integrity",
-   "nameAr": null
+   "name": "Data integrity",
+   "nameAr": "سلامة البيانات"
   },
   {
    "slug": "clinic-billing",
-   "name": "Clinic Billing",
-   "nameAr": null
+   "name": "Clinic billing",
+   "nameAr": "فوترة العيادات"
   },
   {
    "slug": "multi-tenancy",
-   "name": "Multi Tenancy",
-   "nameAr": null
+   "name": "Multi-tenancy",
+   "nameAr": "تعدد المستأجرين"
   },
   {
    "slug": "postgres",
    "name": "Postgres",
-   "nameAr": null
+   "nameAr": "Postgres"
   },
   {
    "slug": "supabase",
    "name": "Supabase",
-   "nameAr": null
+   "nameAr": "Supabase"
   },
   {
    "slug": "media-ethics",
-   "name": "Media Ethics",
-   "nameAr": null
+   "name": "Media ethics",
+   "nameAr": "أخلاقيات الإعلام"
   },
   {
    "slug": "ownership",
    "name": "Ownership",
-   "nameAr": null
+   "nameAr": "الملكية"
   },
   {
    "slug": "editorial-standards",
-   "name": "Editorial Standards",
-   "nameAr": null
+   "name": "Editorial standards",
+   "nameAr": "المعايير التحريرية"
   },
   {
    "slug": "corporate-media",
-   "name": "Corporate Media",
-   "nameAr": null
+   "name": "Corporate media",
+   "nameAr": "الإعلام المؤسسي"
   },
   {
    "slug": "saas-pricing",
-   "name": "Saas Pricing",
-   "nameAr": null
+   "name": "SaaS pricing",
+   "nameAr": "تسعير البرمجيات كخدمة"
   },
   {
    "slug": "healthcare-technology",
-   "name": "Healthcare Technology",
-   "nameAr": null
+   "name": "Healthcare technology",
+   "nameAr": "تقنيات الرعاية الصحية"
   },
   {
    "slug": "digital-agenda-2030",
    "name": "Digital Agenda 2030",
-   "nameAr": null
+   "nameAr": "الأجندة الرقمية 2030"
   },
   {
    "slug": "mcit",
-   "name": "Mcit",
-   "nameAr": null
+   "name": "MCIT",
+   "nameAr": "وزارة الاتصالات وتكنولوجيا المعلومات"
   },
   {
    "slug": "sample-content",
-   "name": "Sample Content",
-   "nameAr": null
+   "name": "Sample content",
+   "nameAr": "محتوى نموذجي"
   },
   {
    "slug": "reviews",
    "name": "Reviews",
-   "nameAr": null
+   "nameAr": "مراجعات"
   },
   {
    "slug": "healthcare-data",
-   "name": "Healthcare Data",
-   "nameAr": null
+   "name": "Healthcare data",
+   "nameAr": "البيانات الصحية"
   },
   {
    "slug": "arabic",
    "name": "Arabic",
-   "nameAr": null
+   "nameAr": "اللغة العربية"
   },
   {
    "slug": "rtl",
-   "name": "Rtl",
-   "nameAr": null
+   "name": "Right-to-left",
+   "nameAr": "الكتابة من اليمين إلى اليسار"
   },
   {
    "slug": "bilingual-software",
-   "name": "Bilingual Software",
-   "nameAr": null
+   "name": "Bilingual software",
+   "nameAr": "البرمجيات ثنائية اللغة"
   },
   {
    "slug": "gulf",
    "name": "Gulf",
-   "nameAr": null
+   "nameAr": "الخليج"
   },
   {
    "slug": "mental-health",
-   "name": "Mental Health",
-   "nameAr": null
+   "name": "Mental health",
+   "nameAr": "الصحة النفسية"
   },
   {
    "slug": "collaborative-care",
-   "name": "Collaborative Care",
-   "nameAr": null
+   "name": "Collaborative care",
+   "nameAr": "الرعاية التعاونية"
   },
   {
    "slug": "primary-care",
-   "name": "Primary Care",
-   "nameAr": null
+   "name": "Primary care",
+   "nameAr": "الرعاية الأولية"
   },
   {
    "slug": "web-summit",
    "name": "Web Summit",
-   "nameAr": null
+   "nameAr": "Web Summit"
   },
   {
    "slug": "startups",
    "name": "Startups",
-   "nameAr": null
+   "nameAr": "الشركات الناشئة"
   },
   {
    "slug": "events",
    "name": "Events",
-   "nameAr": null
+   "nameAr": "فعاليات"
   },
   {
    "slug": "buying-guide",
-   "name": "Buying Guide",
-   "nameAr": null
+   "name": "Buying guide",
+   "nameAr": "دليل الشراء"
   },
   {
    "slug": "e-e-a-t",
-   "name": "E E A T",
-   "nameAr": null
+   "name": "E-E-A-T",
+   "nameAr": "معايير E-E-A-T"
   },
   {
    "slug": "seo",
-   "name": "Seo",
-   "nameAr": null
+   "name": "SEO",
+   "nameAr": "تحسين محركات البحث"
   },
   {
    "slug": "news-publishing",
-   "name": "News Publishing",
-   "nameAr": null
+   "name": "News publishing",
+   "nameAr": "النشر الإخباري"
   },
   {
    "slug": "structured-data",
-   "name": "Structured Data",
-   "nameAr": null
+   "name": "Structured data",
+   "nameAr": "البيانات المهيكلة"
   },
   {
    "slug": "qfc",
-   "name": "Qfc",
-   "nameAr": null
+   "name": "QFC",
+   "nameAr": "مركز قطر للمال"
   },
   {
    "slug": "venture-capital",
-   "name": "Venture Capital",
-   "nameAr": null
+   "name": "Venture capital",
+   "nameAr": "رأس المال المغامر"
   },
   {
    "slug": "consumer-protection",
-   "name": "Consumer Protection",
-   "nameAr": null
+   "name": "Consumer protection",
+   "nameAr": "حماية المستهلك"
   },
   {
    "slug": "pdppl",
-   "name": "Pdppl",
-   "nameAr": null
+   "name": "Data protection law",
+   "nameAr": "قانون حماية البيانات الشخصية"
   },
   {
    "slug": "whatsapp",
-   "name": "Whatsapp",
-   "nameAr": null
+   "name": "WhatsApp",
+   "nameAr": "واتساب"
   },
   {
    "slug": "patient-communication",
-   "name": "Patient Communication",
-   "nameAr": null
+   "name": "Patient communication",
+   "nameAr": "التواصل مع المرضى"
   },
   {
    "slug": "meta-business-platform",
    "name": "Meta Business Platform",
-   "nameAr": null
+   "nameAr": "منصة Meta للأعمال"
   },
   {
    "slug": "east-africa",
    "name": "East Africa",
-   "nameAr": null
+   "nameAr": "شرق أفريقيا"
   },
   {
    "slug": "manufacturing",
    "name": "Manufacturing",
-   "nameAr": null
+   "nameAr": "التصنيع"
   },
   {
    "slug": "trade",
    "name": "Trade",
-   "nameAr": null
+   "nameAr": "التجارة"
   },
   {
    "slug": "digital-health",
-   "name": "Digital Health",
-   "nameAr": null
+   "name": "Digital health",
+   "nameAr": "الصحة الرقمية"
   }
  ],
  "authors": [
@@ -1081,7 +1081,7 @@
      "bodyHtml": null,
      "kind": "milestone",
      "linkUrl": null,
-     "occurredOn": "2026-12-09"
+     "occurredOn": "2026-11-19"
     },
     {
      "title": "Front-desk assistant launched in three Doha pilot clinics",
@@ -1089,7 +1089,7 @@
      "bodyHtml": null,
      "kind": "milestone",
      "linkUrl": null,
-     "occurredOn": "2026-12-10"
+     "occurredOn": "2026-11-20"
     },
     {
      "title": "Evaluation results for Arabic medical terms published",
@@ -1097,7 +1097,7 @@
      "bodyHtml": null,
      "kind": "update",
      "linkUrl": null,
-     "occurredOn": "2026-12-23"
+     "occurredOn": "2026-11-30"
     }
    ],
    "achievements": [],
@@ -1320,8 +1320,8 @@
    "isEditorsPick": false,
    "isBreaking": false,
    "readingMinutes": 5,
-   "publishedAt": "2027-01-06T05:00:00.000Z",
-   "updatedAt": "2027-01-06T05:00:00.000Z",
+   "publishedAt": "2026-12-08T04:30:00.000Z",
+   "updatedAt": "2026-12-08T04:30:00.000Z",
    "reviewScore": null,
    "reviewVerdict": null,
    "isSample": false,
@@ -1357,23 +1357,23 @@
    "tags": [
     {
      "slug": "corporate-websites",
-     "name": "Corporate Websites",
-     "nameAr": null
+     "name": "Corporate websites",
+     "nameAr": "مواقع الشركات"
     },
     {
      "slug": "web-performance",
-     "name": "Web Performance",
-     "nameAr": null
+     "name": "Web performance",
+     "nameAr": "أداء المواقع"
     },
     {
      "slug": "accessibility",
      "name": "Accessibility",
-     "nameAr": null
+     "nameAr": "إمكانية الوصول"
     },
     {
      "slug": "qatar",
      "name": "Qatar",
-     "nameAr": null
+     "nameAr": "قطر"
     }
    ],
    "companies": [
@@ -1466,8 +1466,8 @@
    "isEditorsPick": false,
    "isBreaking": false,
    "readingMinutes": 6,
-   "publishedAt": "2027-01-06T05:00:00.000Z",
-   "updatedAt": "2027-01-06T05:00:00.000Z",
+   "publishedAt": "2026-12-08T04:30:00.000Z",
+   "updatedAt": "2026-12-08T04:30:00.000Z",
    "reviewScore": null,
    "reviewVerdict": null,
    "isSample": false,
@@ -1503,23 +1503,23 @@
    "tags": [
     {
      "slug": "corporate-websites",
-     "name": "Corporate Websites",
-     "nameAr": null
+     "name": "Corporate websites",
+     "nameAr": "مواقع الشركات"
     },
     {
      "slug": "web-performance",
-     "name": "Web Performance",
-     "nameAr": null
+     "name": "Web performance",
+     "nameAr": "أداء المواقع"
     },
     {
      "slug": "accessibility",
      "name": "Accessibility",
-     "nameAr": null
+     "nameAr": "إمكانية الوصول"
     },
     {
      "slug": "qatar",
      "name": "Qatar",
-     "nameAr": null
+     "nameAr": "قطر"
     }
    ],
    "companies": [
@@ -1612,8 +1612,8 @@
    "isEditorsPick": false,
    "isBreaking": false,
    "readingMinutes": 3,
-   "publishedAt": "2027-01-05T05:00:00.000Z",
-   "updatedAt": "2027-01-05T05:00:00.000Z",
+   "publishedAt": "2026-12-07T04:30:00.000Z",
+   "updatedAt": "2026-12-07T04:30:00.000Z",
    "reviewScore": null,
    "reviewVerdict": null,
    "isSample": false,
@@ -1650,22 +1650,22 @@
     {
      "slug": "roadmap",
      "name": "Roadmap",
-     "nameAr": null
+     "nameAr": "خريطة الطريق"
     },
     {
      "slug": "clinic-software",
-     "name": "Clinic Software",
-     "nameAr": null
+     "name": "Clinic software",
+     "nameAr": "برمجيات العيادات"
     },
     {
      "slug": "qatar",
      "name": "Qatar",
-     "nameAr": null
+     "nameAr": "قطر"
     },
     {
      "slug": "company-news",
-     "name": "Company News",
-     "nameAr": null
+     "name": "Company news",
+     "nameAr": "أخبار الشركات"
     }
    ],
    "companies": [
@@ -1738,8 +1738,8 @@
    "isEditorsPick": false,
    "isBreaking": false,
    "readingMinutes": 3,
-   "publishedAt": "2027-01-05T05:00:00.000Z",
-   "updatedAt": "2027-01-05T05:00:00.000Z",
+   "publishedAt": "2026-12-07T04:30:00.000Z",
+   "updatedAt": "2026-12-07T04:30:00.000Z",
    "reviewScore": null,
    "reviewVerdict": null,
    "isSample": false,
@@ -1776,22 +1776,22 @@
     {
      "slug": "roadmap",
      "name": "Roadmap",
-     "nameAr": null
+     "nameAr": "خريطة الطريق"
     },
     {
      "slug": "clinic-software",
-     "name": "Clinic Software",
-     "nameAr": null
+     "name": "Clinic software",
+     "nameAr": "برمجيات العيادات"
     },
     {
      "slug": "qatar",
      "name": "Qatar",
-     "nameAr": null
+     "nameAr": "قطر"
     },
     {
      "slug": "company-news",
-     "name": "Company News",
-     "nameAr": null
+     "name": "Company news",
+     "nameAr": "أخبار الشركات"
     }
    ],
    "companies": [
@@ -1864,8 +1864,8 @@
    "isEditorsPick": false,
    "isBreaking": false,
    "readingMinutes": 7,
-   "publishedAt": "2026-12-23T05:00:00.000Z",
-   "updatedAt": "2026-12-23T05:00:00.000Z",
+   "publishedAt": "2026-11-30T04:30:00.000Z",
+   "updatedAt": "2026-11-30T04:30:00.000Z",
    "reviewScore": null,
    "reviewVerdict": null,
    "isSample": false,
@@ -1901,23 +1901,23 @@
    "tags": [
     {
      "slug": "low-code",
-     "name": "Low Code",
-     "nameAr": null
+     "name": "Low-code",
+     "nameAr": "البرمجة منخفضة الكود"
     },
     {
      "slug": "software-engineering",
-     "name": "Software Engineering",
-     "nameAr": null
+     "name": "Software engineering",
+     "nameAr": "هندسة البرمجيات"
     },
     {
      "slug": "web-performance",
-     "name": "Web Performance",
-     "nameAr": null
+     "name": "Web performance",
+     "nameAr": "أداء المواقع"
     },
     {
      "slug": "corporate-websites",
-     "name": "Corporate Websites",
-     "nameAr": null
+     "name": "Corporate websites",
+     "nameAr": "مواقع الشركات"
     }
    ],
    "companies": [
@@ -2020,8 +2020,8 @@
    "isEditorsPick": false,
    "isBreaking": false,
    "readingMinutes": 5,
-   "publishedAt": "2026-12-09T05:00:00.000Z",
-   "updatedAt": "2026-12-09T05:00:00.000Z",
+   "publishedAt": "2026-11-19T04:30:00.000Z",
+   "updatedAt": "2026-11-19T04:30:00.000Z",
    "reviewScore": null,
    "reviewVerdict": null,
    "isSample": false,
@@ -2057,23 +2057,23 @@
    "tags": [
     {
      "slug": "artificial-intelligence",
-     "name": "Artificial Intelligence",
-     "nameAr": null
+     "name": "Artificial intelligence",
+     "nameAr": "الذكاء الاصطناعي"
     },
     {
      "slug": "clinical-decision-support",
-     "name": "Clinical Decision Support",
-     "nameAr": null
+     "name": "Clinical decision support",
+     "nameAr": "دعم القرار السريري"
     },
     {
      "slug": "ambient-scribes",
-     "name": "Ambient Scribes",
-     "nameAr": null
+     "name": "Ambient scribes",
+     "nameAr": "التدوين الطبي الآلي"
     },
     {
      "slug": "who-guidance",
-     "name": "Who Guidance",
-     "nameAr": null
+     "name": "WHO guidance",
+     "nameAr": "إرشادات منظمة الصحة العالمية"
     }
    ],
    "companies": [],
@@ -2165,8 +2165,8 @@
    "isEditorsPick": false,
    "isBreaking": false,
    "readingMinutes": 6,
-   "publishedAt": "2026-12-09T05:00:00.000Z",
-   "updatedAt": "2026-12-09T05:00:00.000Z",
+   "publishedAt": "2026-11-19T04:30:00.000Z",
+   "updatedAt": "2026-11-19T04:30:00.000Z",
    "reviewScore": null,
    "reviewVerdict": null,
    "isSample": false,
@@ -2202,23 +2202,23 @@
    "tags": [
     {
      "slug": "artificial-intelligence",
-     "name": "Artificial Intelligence",
-     "nameAr": null
+     "name": "Artificial intelligence",
+     "nameAr": "الذكاء الاصطناعي"
     },
     {
      "slug": "clinical-decision-support",
-     "name": "Clinical Decision Support",
-     "nameAr": null
+     "name": "Clinical decision support",
+     "nameAr": "دعم القرار السريري"
     },
     {
      "slug": "ambient-scribes",
-     "name": "Ambient Scribes",
-     "nameAr": null
+     "name": "Ambient scribes",
+     "nameAr": "التدوين الطبي الآلي"
     },
     {
      "slug": "who-guidance",
-     "name": "Who Guidance",
-     "nameAr": null
+     "name": "WHO guidance",
+     "nameAr": "إرشادات منظمة الصحة العالمية"
     }
    ],
    "companies": [],
@@ -2310,8 +2310,8 @@
    "isEditorsPick": false,
    "isBreaking": false,
    "readingMinutes": 7,
-   "publishedAt": "2026-12-09T05:00:00.000Z",
-   "updatedAt": "2026-12-09T05:00:00.000Z",
+   "publishedAt": "2026-11-19T06:10:00.000Z",
+   "updatedAt": "2026-11-19T06:10:00.000Z",
    "reviewScore": null,
    "reviewVerdict": null,
    "isSample": false,
@@ -2347,23 +2347,23 @@
    "tags": [
     {
      "slug": "sme",
-     "name": "Sme",
-     "nameAr": null
+     "name": "SMEs",
+     "nameAr": "المنشآت الصغيرة والمتوسطة"
     },
     {
      "slug": "digital-transformation",
-     "name": "Digital Transformation",
-     "nameAr": null
+     "name": "Digital transformation",
+     "nameAr": "التحول الرقمي"
     },
     {
      "slug": "qatar",
      "name": "Qatar",
-     "nameAr": null
+     "nameAr": "قطر"
     },
     {
      "slug": "digital-payments",
-     "name": "Digital Payments",
-     "nameAr": null
+     "name": "Digital payments",
+     "nameAr": "المدفوعات الرقمية"
     }
    ],
    "companies": [],
@@ -2455,8 +2455,8 @@
    "isEditorsPick": false,
    "isBreaking": false,
    "readingMinutes": 7,
-   "publishedAt": "2026-12-16T05:00:00.000Z",
-   "updatedAt": "2026-12-16T05:00:00.000Z",
+   "publishedAt": "2026-11-24T04:30:00.000Z",
+   "updatedAt": "2026-11-24T04:30:00.000Z",
    "reviewScore": null,
    "reviewVerdict": null,
    "isSample": false,
@@ -2492,23 +2492,23 @@
    "tags": [
     {
      "slug": "electronic-medical-records",
-     "name": "Electronic Medical Records",
-     "nameAr": null
+     "name": "Electronic medical records",
+     "nameAr": "السجلات الطبية الإلكترونية"
     },
     {
      "slug": "row-level-security",
-     "name": "Row Level Security",
-     "nameAr": null
+     "name": "Row-level security",
+     "nameAr": "الأمان على مستوى الصف"
     },
     {
      "slug": "qatar",
      "name": "Qatar",
-     "nameAr": null
+     "nameAr": "قطر"
     },
     {
      "slug": "software-engineering",
-     "name": "Software Engineering",
-     "nameAr": null
+     "name": "Software engineering",
+     "nameAr": "هندسة البرمجيات"
     }
    ],
    "companies": [
@@ -2591,8 +2591,8 @@
    "isEditorsPick": false,
    "isBreaking": false,
    "readingMinutes": 3,
-   "publishedAt": "2026-12-08T04:30:00.000Z",
-   "updatedAt": "2026-12-08T04:30:00.000Z",
+   "publishedAt": "2026-11-18T04:30:00.000Z",
+   "updatedAt": "2026-11-18T04:30:00.000Z",
    "reviewScore": null,
    "reviewVerdict": null,
    "isSample": false,
@@ -2629,17 +2629,17 @@
     {
      "slug": "washington-today",
      "name": "Washington Today",
-     "nameAr": null
+     "nameAr": "واشنطن توداي"
     },
     {
      "slug": "launch",
      "name": "Launch",
-     "nameAr": null
+     "nameAr": "الإطلاق"
     },
     {
      "slug": "newsroom",
      "name": "Newsroom",
-     "nameAr": null
+     "nameAr": "غرفة الأخبار"
     }
    ],
    "companies": [
@@ -2712,8 +2712,8 @@
    "isEditorsPick": false,
    "isBreaking": false,
    "readingMinutes": 3,
-   "publishedAt": "2026-12-08T04:30:00.000Z",
-   "updatedAt": "2026-12-08T04:30:00.000Z",
+   "publishedAt": "2026-11-18T04:30:00.000Z",
+   "updatedAt": "2026-11-18T04:30:00.000Z",
    "reviewScore": null,
    "reviewVerdict": null,
    "isSample": false,
@@ -2750,17 +2750,17 @@
     {
      "slug": "washington-today",
      "name": "Washington Today",
-     "nameAr": null
+     "nameAr": "واشنطن توداي"
     },
     {
      "slug": "launch",
      "name": "Launch",
-     "nameAr": null
+     "nameAr": "الإطلاق"
     },
     {
      "slug": "newsroom",
      "name": "Newsroom",
-     "nameAr": null
+     "nameAr": "غرفة الأخبار"
     }
    ],
    "companies": [
@@ -2833,8 +2833,8 @@
    "isEditorsPick": false,
    "isBreaking": false,
    "readingMinutes": 7,
-   "publishedAt": "2026-12-10T05:00:00.000Z",
-   "updatedAt": "2026-12-10T05:00:00.000Z",
+   "publishedAt": "2026-11-20T04:30:00.000Z",
+   "updatedAt": "2026-11-20T04:30:00.000Z",
    "reviewScore": null,
    "reviewVerdict": null,
    "isSample": false,
@@ -2870,23 +2870,23 @@
    "tags": [
     {
      "slug": "patient-portals",
-     "name": "Patient Portals",
-     "nameAr": null
+     "name": "Patient portals",
+     "nameAr": "بوابات المرضى"
     },
     {
      "slug": "interoperability",
      "name": "Interoperability",
-     "nameAr": null
+     "nameAr": "التشغيل البيني"
     },
     {
      "slug": "fhir",
-     "name": "Fhir",
-     "nameAr": null
+     "name": "FHIR",
+     "nameAr": "معيار FHIR"
     },
     {
      "slug": "qatar",
      "name": "Qatar",
-     "nameAr": null
+     "nameAr": "قطر"
     }
    ],
    "companies": [
@@ -2984,8 +2984,8 @@
    "isEditorsPick": false,
    "isBreaking": false,
    "readingMinutes": 5,
-   "publishedAt": "2026-12-24T05:00:00.000Z",
-   "updatedAt": "2026-12-24T05:00:00.000Z",
+   "publishedAt": "2026-12-01T04:30:00.000Z",
+   "updatedAt": "2026-12-01T04:30:00.000Z",
    "reviewScore": null,
    "reviewVerdict": null,
    "isSample": false,
@@ -3021,23 +3021,23 @@
    "tags": [
     {
      "slug": "audit-trails",
-     "name": "Audit Trails",
-     "nameAr": null
+     "name": "Audit trails",
+     "nameAr": "سجلات التدقيق"
     },
     {
      "slug": "electronic-medical-records",
-     "name": "Electronic Medical Records",
-     "nameAr": null
+     "name": "Electronic medical records",
+     "nameAr": "السجلات الطبية الإلكترونية"
     },
     {
      "slug": "data-integrity",
-     "name": "Data Integrity",
-     "nameAr": null
+     "name": "Data integrity",
+     "nameAr": "سلامة البيانات"
     },
     {
      "slug": "clinic-billing",
-     "name": "Clinic Billing",
-     "nameAr": null
+     "name": "Clinic billing",
+     "nameAr": "فوترة العيادات"
     }
    ],
    "companies": [
@@ -3125,8 +3125,8 @@
    "isEditorsPick": false,
    "isBreaking": false,
    "readingMinutes": 7,
-   "publishedAt": "2026-12-10T05:00:00.000Z",
-   "updatedAt": "2026-12-10T05:00:00.000Z",
+   "publishedAt": "2026-11-20T06:10:00.000Z",
+   "updatedAt": "2026-11-20T06:10:00.000Z",
    "reviewScore": null,
    "reviewVerdict": null,
    "isSample": false,
@@ -3162,23 +3162,23 @@
    "tags": [
     {
      "slug": "multi-tenancy",
-     "name": "Multi Tenancy",
-     "nameAr": null
+     "name": "Multi-tenancy",
+     "nameAr": "تعدد المستأجرين"
     },
     {
      "slug": "row-level-security",
-     "name": "Row Level Security",
-     "nameAr": null
+     "name": "Row-level security",
+     "nameAr": "الأمان على مستوى الصف"
     },
     {
      "slug": "postgres",
      "name": "Postgres",
-     "nameAr": null
+     "nameAr": "Postgres"
     },
     {
      "slug": "supabase",
      "name": "Supabase",
-     "nameAr": null
+     "nameAr": "Supabase"
     }
    ],
    "companies": [
@@ -3266,8 +3266,8 @@
    "isEditorsPick": false,
    "isBreaking": false,
    "readingMinutes": 4,
-   "publishedAt": "2026-12-08T05:00:00.000Z",
-   "updatedAt": "2026-12-08T05:00:00.000Z",
+   "publishedAt": "2026-11-18T06:10:00.000Z",
+   "updatedAt": "2026-11-18T06:10:00.000Z",
    "reviewScore": null,
    "reviewVerdict": null,
    "isSample": false,
@@ -3303,23 +3303,23 @@
    "tags": [
     {
      "slug": "media-ethics",
-     "name": "Media Ethics",
-     "nameAr": null
+     "name": "Media ethics",
+     "nameAr": "أخلاقيات الإعلام"
     },
     {
      "slug": "ownership",
      "name": "Ownership",
-     "nameAr": null
+     "nameAr": "الملكية"
     },
     {
      "slug": "editorial-standards",
-     "name": "Editorial Standards",
-     "nameAr": null
+     "name": "Editorial standards",
+     "nameAr": "المعايير التحريرية"
     },
     {
      "slug": "corporate-media",
-     "name": "Corporate Media",
-     "nameAr": null
+     "name": "Corporate media",
+     "nameAr": "الإعلام المؤسسي"
     }
    ],
    "companies": [
@@ -3397,8 +3397,8 @@
    "isEditorsPick": false,
    "isBreaking": false,
    "readingMinutes": 5,
-   "publishedAt": "2026-12-08T05:00:00.000Z",
-   "updatedAt": "2026-12-08T05:00:00.000Z",
+   "publishedAt": "2026-11-18T06:10:00.000Z",
+   "updatedAt": "2026-11-18T06:10:00.000Z",
    "reviewScore": null,
    "reviewVerdict": null,
    "isSample": false,
@@ -3434,23 +3434,23 @@
    "tags": [
     {
      "slug": "media-ethics",
-     "name": "Media Ethics",
-     "nameAr": null
+     "name": "Media ethics",
+     "nameAr": "أخلاقيات الإعلام"
     },
     {
      "slug": "ownership",
      "name": "Ownership",
-     "nameAr": null
+     "nameAr": "الملكية"
     },
     {
      "slug": "editorial-standards",
-     "name": "Editorial Standards",
-     "nameAr": null
+     "name": "Editorial standards",
+     "nameAr": "المعايير التحريرية"
     },
     {
      "slug": "corporate-media",
-     "name": "Corporate Media",
-     "nameAr": null
+     "name": "Corporate media",
+     "nameAr": "الإعلام المؤسسي"
     }
    ],
    "companies": [
@@ -3528,8 +3528,8 @@
    "isEditorsPick": false,
    "isBreaking": false,
    "readingMinutes": 6,
-   "publishedAt": "2026-12-30T05:00:00.000Z",
-   "updatedAt": "2026-12-30T05:00:00.000Z",
+   "publishedAt": "2026-12-03T04:30:00.000Z",
+   "updatedAt": "2026-12-03T04:30:00.000Z",
    "reviewScore": null,
    "reviewVerdict": null,
    "isSample": false,
@@ -3565,23 +3565,23 @@
    "tags": [
     {
      "slug": "saas-pricing",
-     "name": "Saas Pricing",
-     "nameAr": null
+     "name": "SaaS pricing",
+     "nameAr": "تسعير البرمجيات كخدمة"
     },
     {
      "slug": "healthcare-technology",
-     "name": "Healthcare Technology",
-     "nameAr": null
+     "name": "Healthcare technology",
+     "nameAr": "تقنيات الرعاية الصحية"
     },
     {
      "slug": "qatar",
      "name": "Qatar",
-     "nameAr": null
+     "nameAr": "قطر"
     },
     {
      "slug": "clinic-software",
-     "name": "Clinic Software",
-     "nameAr": null
+     "name": "Clinic software",
+     "nameAr": "برمجيات العيادات"
     }
    ],
    "companies": [
@@ -3664,8 +3664,8 @@
    "isEditorsPick": false,
    "isBreaking": false,
    "readingMinutes": 6,
-   "publishedAt": "2026-12-30T05:00:00.000Z",
-   "updatedAt": "2026-12-30T05:00:00.000Z",
+   "publishedAt": "2026-12-03T04:30:00.000Z",
+   "updatedAt": "2026-12-03T04:30:00.000Z",
    "reviewScore": null,
    "reviewVerdict": null,
    "isSample": false,
@@ -3701,23 +3701,23 @@
    "tags": [
     {
      "slug": "saas-pricing",
-     "name": "Saas Pricing",
-     "nameAr": null
+     "name": "SaaS pricing",
+     "nameAr": "تسعير البرمجيات كخدمة"
     },
     {
      "slug": "healthcare-technology",
-     "name": "Healthcare Technology",
-     "nameAr": null
+     "name": "Healthcare technology",
+     "nameAr": "تقنيات الرعاية الصحية"
     },
     {
      "slug": "qatar",
      "name": "Qatar",
-     "nameAr": null
+     "nameAr": "قطر"
     },
     {
      "slug": "clinic-software",
-     "name": "Clinic Software",
-     "nameAr": null
+     "name": "Clinic software",
+     "nameAr": "برمجيات العيادات"
     }
    ],
    "companies": [
@@ -3800,8 +3800,8 @@
    "isEditorsPick": false,
    "isBreaking": false,
    "readingMinutes": 5,
-   "publishedAt": "2026-12-31T05:00:00.000Z",
-   "updatedAt": "2026-12-31T05:00:00.000Z",
+   "publishedAt": "2026-12-04T04:30:00.000Z",
+   "updatedAt": "2026-12-04T04:30:00.000Z",
    "reviewScore": null,
    "reviewVerdict": null,
    "isSample": false,
@@ -3838,22 +3838,22 @@
     {
      "slug": "qatar",
      "name": "Qatar",
-     "nameAr": null
+     "nameAr": "قطر"
     },
     {
      "slug": "digital-agenda-2030",
      "name": "Digital Agenda 2030",
-     "nameAr": null
+     "nameAr": "الأجندة الرقمية 2030"
     },
     {
      "slug": "sme",
-     "name": "Sme",
-     "nameAr": null
+     "name": "SMEs",
+     "nameAr": "المنشآت الصغيرة والمتوسطة"
     },
     {
      "slug": "mcit",
-     "name": "Mcit",
-     "nameAr": null
+     "name": "MCIT",
+     "nameAr": "وزارة الاتصالات وتكنولوجيا المعلومات"
     }
    ],
    "companies": [],
@@ -3945,8 +3945,8 @@
    "isEditorsPick": false,
    "isBreaking": false,
    "readingMinutes": 6,
-   "publishedAt": "2026-12-31T05:00:00.000Z",
-   "updatedAt": "2026-12-31T05:00:00.000Z",
+   "publishedAt": "2026-12-04T04:30:00.000Z",
+   "updatedAt": "2026-12-04T04:30:00.000Z",
    "reviewScore": null,
    "reviewVerdict": null,
    "isSample": false,
@@ -3983,22 +3983,22 @@
     {
      "slug": "qatar",
      "name": "Qatar",
-     "nameAr": null
+     "nameAr": "قطر"
     },
     {
      "slug": "digital-agenda-2030",
      "name": "Digital Agenda 2030",
-     "nameAr": null
+     "nameAr": "الأجندة الرقمية 2030"
     },
     {
      "slug": "sme",
-     "name": "Sme",
-     "nameAr": null
+     "name": "SMEs",
+     "nameAr": "المنشآت الصغيرة والمتوسطة"
     },
     {
      "slug": "mcit",
-     "name": "Mcit",
-     "nameAr": null
+     "name": "MCIT",
+     "nameAr": "وزارة الاتصالات وتكنولوجيا المعلومات"
     }
    ],
    "companies": [],
@@ -4090,8 +4090,8 @@
    "isEditorsPick": false,
    "isBreaking": false,
    "readingMinutes": 5,
-   "publishedAt": "2026-12-24T05:00:00.000Z",
-   "updatedAt": "2026-12-24T05:00:00.000Z",
+   "publishedAt": "2026-12-01T06:10:00.000Z",
+   "updatedAt": "2026-12-01T06:10:00.000Z",
    "reviewScore": 8.8,
    "reviewVerdict": "An opinionated test harness for small AI teams that makes the pass mark a commitment, not an afterthought.",
    "isSample": true,
@@ -4137,18 +4137,18 @@
    "tags": [
     {
      "slug": "sample-content",
-     "name": "Sample Content",
-     "nameAr": null
+     "name": "Sample content",
+     "nameAr": "محتوى نموذجي"
     },
     {
      "slug": "artificial-intelligence",
-     "name": "Artificial Intelligence",
-     "nameAr": null
+     "name": "Artificial intelligence",
+     "nameAr": "الذكاء الاصطناعي"
     },
     {
      "slug": "reviews",
      "name": "Reviews",
-     "nameAr": null
+     "nameAr": "مراجعات"
     }
    ],
    "companies": [
@@ -4221,8 +4221,8 @@
    "isEditorsPick": false,
    "isBreaking": false,
    "readingMinutes": 4,
-   "publishedAt": "2026-12-16T05:00:00.000Z",
-   "updatedAt": "2026-12-16T05:00:00.000Z",
+   "publishedAt": "2026-11-24T06:10:00.000Z",
+   "updatedAt": "2026-11-24T06:10:00.000Z",
    "reviewScore": 8.2,
    "reviewVerdict": "مساعد محدود النطاق ومنضبط، يصوغ جيداً باللغتَين ولا يرسل كلمة من تلقاء نفسه.",
    "isSample": true,
@@ -4267,18 +4267,18 @@
    "tags": [
     {
      "slug": "sample-content",
-     "name": "Sample Content",
-     "nameAr": null
+     "name": "Sample content",
+     "nameAr": "محتوى نموذجي"
     },
     {
      "slug": "artificial-intelligence",
-     "name": "Artificial Intelligence",
-     "nameAr": null
+     "name": "Artificial intelligence",
+     "nameAr": "الذكاء الاصطناعي"
     },
     {
      "slug": "reviews",
      "name": "Reviews",
-     "nameAr": null
+     "nameAr": "مراجعات"
     }
    ],
    "companies": [
@@ -4293,7 +4293,7 @@
    "wordCount": 700,
    "sources": [
     {
-     "title": "Euro AI product statement, 10 December 2026",
+     "title": "Euro AI product statement, 20 November 2026",
      "url": "https://example.com/euro-ai/front-desk-assistant",
      "publisher": "Euro AI"
     },
@@ -4351,8 +4351,8 @@
    "isEditorsPick": false,
    "isBreaking": false,
    "readingMinutes": 5,
-   "publishedAt": "2026-12-16T05:00:00.000Z",
-   "updatedAt": "2026-12-16T05:00:00.000Z",
+   "publishedAt": "2026-11-24T06:10:00.000Z",
+   "updatedAt": "2026-11-24T06:10:00.000Z",
    "reviewScore": 8.2,
    "reviewVerdict": "A narrow, disciplined assistant that drafts well in both languages and never sends a word on its own.",
    "isSample": true,
@@ -4397,18 +4397,18 @@
    "tags": [
     {
      "slug": "sample-content",
-     "name": "Sample Content",
-     "nameAr": null
+     "name": "Sample content",
+     "nameAr": "محتوى نموذجي"
     },
     {
      "slug": "artificial-intelligence",
-     "name": "Artificial Intelligence",
-     "nameAr": null
+     "name": "Artificial intelligence",
+     "nameAr": "الذكاء الاصطناعي"
     },
     {
      "slug": "reviews",
      "name": "Reviews",
-     "nameAr": null
+     "nameAr": "مراجعات"
     }
    ],
    "companies": [
@@ -4423,7 +4423,7 @@
    "wordCount": 889,
    "sources": [
     {
-     "title": "Euro AI product statement, 10 December 2026",
+     "title": "Euro AI product statement, 20 November 2026",
      "url": "https://example.com/euro-ai/front-desk-assistant",
      "publisher": "Euro AI"
     },
@@ -4481,8 +4481,8 @@
    "isEditorsPick": false,
    "isBreaking": false,
    "readingMinutes": 4,
-   "publishedAt": "2026-12-21T05:00:00.000Z",
-   "updatedAt": "2026-12-21T05:00:00.000Z",
+   "publishedAt": "2026-11-26T04:30:00.000Z",
+   "updatedAt": "2026-11-26T04:30:00.000Z",
    "reviewScore": 7.4,
    "reviewVerdict": "Reliable on clean bilingual invoices, hesitant on messy ones; worth it for firms processing a few hundred a month.",
    "isSample": true,
@@ -4527,18 +4527,18 @@
    "tags": [
     {
      "slug": "sample-content",
-     "name": "Sample Content",
-     "nameAr": null
+     "name": "Sample content",
+     "nameAr": "محتوى نموذجي"
     },
     {
      "slug": "artificial-intelligence",
-     "name": "Artificial Intelligence",
-     "nameAr": null
+     "name": "Artificial intelligence",
+     "nameAr": "الذكاء الاصطناعي"
     },
     {
      "slug": "reviews",
      "name": "Reviews",
-     "nameAr": null
+     "nameAr": "مراجعات"
     }
    ],
    "companies": [
@@ -4611,8 +4611,8 @@
    "isEditorsPick": true,
    "isBreaking": false,
    "readingMinutes": 6,
-   "publishedAt": "2026-12-17T05:00:00.000Z",
-   "updatedAt": "2026-12-17T05:00:00.000Z",
+   "publishedAt": "2026-11-25T04:30:00.000Z",
+   "updatedAt": "2026-11-25T04:30:00.000Z",
    "reviewScore": null,
    "reviewVerdict": null,
    "isSample": false,
@@ -4648,23 +4648,23 @@
    "tags": [
     {
      "slug": "row-level-security",
-     "name": "Row Level Security",
-     "nameAr": null
+     "name": "Row-level security",
+     "nameAr": "الأمان على مستوى الصف"
     },
     {
      "slug": "postgres",
      "name": "Postgres",
-     "nameAr": null
+     "nameAr": "Postgres"
     },
     {
      "slug": "supabase",
      "name": "Supabase",
-     "nameAr": null
+     "nameAr": "Supabase"
     },
     {
      "slug": "healthcare-data",
-     "name": "Healthcare Data",
-     "nameAr": null
+     "name": "Healthcare data",
+     "nameAr": "البيانات الصحية"
     }
    ],
    "companies": [],
@@ -4756,8 +4756,8 @@
    "isEditorsPick": false,
    "isBreaking": false,
    "readingMinutes": 4,
-   "publishedAt": "2026-12-10T05:00:00.000Z",
-   "updatedAt": "2026-12-10T05:00:00.000Z",
+   "publishedAt": "2026-11-20T07:45:00.000Z",
+   "updatedAt": "2026-11-20T07:45:00.000Z",
    "reviewScore": null,
    "reviewVerdict": null,
    "isSample": true,
@@ -4793,13 +4793,13 @@
    "tags": [
     {
      "slug": "sample-content",
-     "name": "Sample Content",
-     "nameAr": null
+     "name": "Sample content",
+     "nameAr": "محتوى نموذجي"
     },
     {
      "slug": "artificial-intelligence",
-     "name": "Artificial Intelligence",
-     "nameAr": null
+     "name": "Artificial intelligence",
+     "nameAr": "الذكاء الاصطناعي"
     }
    ],
    "companies": [
@@ -4814,7 +4814,7 @@
    "wordCount": 681,
    "sources": [
     {
-     "title": "Euro AI product statement, 10 December 2026",
+     "title": "Euro AI product statement, 20 November 2026",
      "url": "https://example.com/euro-ai/front-desk-assistant",
      "publisher": "Euro AI"
     },
@@ -4867,8 +4867,8 @@
    "isEditorsPick": false,
    "isBreaking": false,
    "readingMinutes": 4,
-   "publishedAt": "2026-12-10T05:00:00.000Z",
-   "updatedAt": "2026-12-10T05:00:00.000Z",
+   "publishedAt": "2026-11-20T07:45:00.000Z",
+   "updatedAt": "2026-11-20T07:45:00.000Z",
    "reviewScore": null,
    "reviewVerdict": null,
    "isSample": true,
@@ -4904,13 +4904,13 @@
    "tags": [
     {
      "slug": "sample-content",
-     "name": "Sample Content",
-     "nameAr": null
+     "name": "Sample content",
+     "nameAr": "محتوى نموذجي"
     },
     {
      "slug": "artificial-intelligence",
-     "name": "Artificial Intelligence",
-     "nameAr": null
+     "name": "Artificial intelligence",
+     "nameAr": "الذكاء الاصطناعي"
     }
    ],
    "companies": [
@@ -4921,11 +4921,11 @@
     }
    ],
    "viewCount": 299,
-   "bodyHtml": "<p>DOHA, 10 December 2026. Euro AI, the applied-AI studio inside PETIC Holding, has launched a front-desk assistant for outpatient clinics that drafts appointment reminders and routine replies in Arabic and English, with every message approved by a receptionist before it leaves the building. The product is live in three pilot clinics in Doha, the company said in a statement, and will be sold to clinics outside the group from the first quarter of 2027.</p>\n<p>The assistant reads the day's appointment list from the clinic's scheduling system, drafts a reminder for each patient in the language recorded on the patient's file, and proposes replies to the three questions a front desk is asked most often: whether the clinic is open, whether a particular doctor is available, and what documents a patient should bring. It does not book appointments, change records or send anything on its own.</p>\n<p>\"The receptionist stays in charge of the conversation,\" a Euro AI product manager told Washington Today. \"The assistant's job is to make sure the 30 messages she would have typed by hand are already waiting for her at eight in the morning, in the right language, with the right name and the right date.\"</p>\n<p>Euro AI is part of PETIC Holding, which owns this publication.</p>\n<h2 id=\"what-ships-on-day-one\">What ships on day one</h2>\n<p>The launch version comes with 20 reminder templates covering first visits, follow-ups, laboratory results, vaccinations and rescheduling, and a bilingual glossary of about 200 clinical and administrative terms that each clinic can edit to match its own house style. A clinic chooses whether reminders go out in Modern Standard Arabic or in a Gulf register, and whether dates appear in the Gregorian calendar, the Hijri calendar or both.</p>\n<p>An audit log records which drafts were accepted, which were edited before sending and which were discarded. The company said it chose to log edits rather than acceptances because the edits show what the assistant is getting wrong. The log stays in the clinic's own database, not on Euro AI's servers, and the studio said its staff can see aggregate counts but not message text.</p>\n<p>The assistant connects to a clinic's scheduling system through a read-only integration. The first connector is to Clinic Manager, the outpatient EMR developed elsewhere in the group, with connectors to two widely used third-party systems planned for early 2027. Euro AI declined to name them until the integrations are complete.</p>\n<h2 id=\"the-measure-the-company-has-set-itself\">The measure the company has set itself</h2>\n<p>Euro AI has set a public target for the pilot: at least 80 per cent of drafts sent without edits after one month of use in each of the three clinics. It said it will publish the figure, clinic by clinic, in January. The share is currently \"in the low seventies\" across the three sites, according to the product manager, with most edits concerning the choice of honorific and the wording of instructions for fasting before blood tests.</p>\n<p>The three pilot clinics are a general practice, a dental clinic and a paediatric clinic, all in Doha. All three have agreed to be named once the pilot ends, the company said. Washington Today has not independently verified the pilot figures.</p>\n<h2 id=\"why-a-front-desk\">Why a front desk</h2>\n<p>Appointment reminders are a modest place to start, and the company said that is the point. A clinic front desk in Qatar deals with patients in at least two languages, often a third, and sends dozens of near-identical messages a day. The task is narrow, the cost of an error is low because a person signs off every message, and the measure of success is visible on a single screen.</p>\n<p>It is also a market that already pays for software. Scheduling and reminder tools in Qatar run from a few hundred to a few thousand riyals a month, and no-show rates at outpatient clinics in the Gulf are routinely reported in the range of 15 to 30 per cent. Euro AI has not claimed a reduction in no-shows. It said it will report that figure only once it has six months of data from clinics that were already sending reminders before the pilot, so that the comparison means something.</p>\n<h2 id=\"pricing-and-data\">Pricing and data</h2>\n<p>Pricing for the general release has not been announced. Within the group, the company said, the assistant is provided at a flat QAR 1,000 a month per clinic, with a QAR 10,000 setup fee that covers the glossary, the templates and two days of training for front-desk staff. It would not say whether outside clinics will pay the same.</p>\n<p>Patient data stays in Qatar, the statement said. The assistant runs on infrastructure hosted in the country, and drafts are generated from the appointment record alone, without access to clinical notes. The company said it will publish a data-processing agreement before selling to clinics outside the group.</p>\n<h2 id=\"what-happens-next\">What happens next</h2>\n<p>Euro AI will publish the pilot's edit rates in January, and said it will publish evaluation scores for every release of the assistant alongside its release notes. The third-party connectors and the first sales outside the group are both planned for the first quarter of 2027. Washington Today will report the pilot results when they appear and will ask the three clinics for their own account.</p>\n",
+   "bodyHtml": "<p>DOHA, 20 November 2026. Euro AI, the applied-AI studio inside PETIC Holding, has launched a front-desk assistant for outpatient clinics that drafts appointment reminders and routine replies in Arabic and English, with every message approved by a receptionist before it leaves the building. The product is live in three pilot clinics in Doha, the company said in a statement, and will be sold to clinics outside the group from the first quarter of 2027.</p>\n<p>The assistant reads the day's appointment list from the clinic's scheduling system, drafts a reminder for each patient in the language recorded on the patient's file, and proposes replies to the three questions a front desk is asked most often: whether the clinic is open, whether a particular doctor is available, and what documents a patient should bring. It does not book appointments, change records or send anything on its own.</p>\n<p>\"The receptionist stays in charge of the conversation,\" a Euro AI product manager told Washington Today. \"The assistant's job is to make sure the 30 messages she would have typed by hand are already waiting for her at eight in the morning, in the right language, with the right name and the right date.\"</p>\n<p>Euro AI is part of PETIC Holding, which owns this publication.</p>\n<h2 id=\"what-ships-on-day-one\">What ships on day one</h2>\n<p>The launch version comes with 20 reminder templates covering first visits, follow-ups, laboratory results, vaccinations and rescheduling, and a bilingual glossary of about 200 clinical and administrative terms that each clinic can edit to match its own house style. A clinic chooses whether reminders go out in Modern Standard Arabic or in a Gulf register, and whether dates appear in the Gregorian calendar, the Hijri calendar or both.</p>\n<p>An audit log records which drafts were accepted, which were edited before sending and which were discarded. The company said it chose to log edits rather than acceptances because the edits show what the assistant is getting wrong. The log stays in the clinic's own database, not on Euro AI's servers, and the studio said its staff can see aggregate counts but not message text.</p>\n<p>The assistant connects to a clinic's scheduling system through a read-only integration. The first connector is to Clinic Manager, the outpatient EMR developed elsewhere in the group, with connectors to two widely used third-party systems planned for early 2027. Euro AI declined to name them until the integrations are complete.</p>\n<h2 id=\"the-measure-the-company-has-set-itself\">The measure the company has set itself</h2>\n<p>Euro AI has set a public target for the pilot: at least 80 per cent of drafts sent without edits after one month of use in each of the three clinics. It said it will publish the figure, clinic by clinic, in January. The share is currently \"in the low seventies\" across the three sites, according to the product manager, with most edits concerning the choice of honorific and the wording of instructions for fasting before blood tests.</p>\n<p>The three pilot clinics are a general practice, a dental clinic and a paediatric clinic, all in Doha. All three have agreed to be named once the pilot ends, the company said. Washington Today has not independently verified the pilot figures.</p>\n<h2 id=\"why-a-front-desk\">Why a front desk</h2>\n<p>Appointment reminders are a modest place to start, and the company said that is the point. A clinic front desk in Qatar deals with patients in at least two languages, often a third, and sends dozens of near-identical messages a day. The task is narrow, the cost of an error is low because a person signs off every message, and the measure of success is visible on a single screen.</p>\n<p>It is also a market that already pays for software. Scheduling and reminder tools in Qatar run from a few hundred to a few thousand riyals a month, and no-show rates at outpatient clinics in the Gulf are routinely reported in the range of 15 to 30 per cent. Euro AI has not claimed a reduction in no-shows. It said it will report that figure only once it has six months of data from clinics that were already sending reminders before the pilot, so that the comparison means something.</p>\n<h2 id=\"pricing-and-data\">Pricing and data</h2>\n<p>Pricing for the general release has not been announced. Within the group, the company said, the assistant is provided at a flat QAR 1,000 a month per clinic, with a QAR 10,000 setup fee that covers the glossary, the templates and two days of training for front-desk staff. It would not say whether outside clinics will pay the same.</p>\n<p>Patient data stays in Qatar, the statement said. The assistant runs on infrastructure hosted in the country, and drafts are generated from the appointment record alone, without access to clinical notes. The company said it will publish a data-processing agreement before selling to clinics outside the group.</p>\n<h2 id=\"what-happens-next\">What happens next</h2>\n<p>Euro AI will publish the pilot's edit rates in January, and said it will publish evaluation scores for every release of the assistant alongside its release notes. The third-party connectors and the first sales outside the group are both planned for the first quarter of 2027. Washington Today will report the pilot results when they appear and will ask the three clinics for their own account.</p>\n",
    "wordCount": 865,
    "sources": [
     {
-     "title": "Euro AI product statement, 10 December 2026",
+     "title": "Euro AI product statement, 20 November 2026",
      "url": "https://example.com/euro-ai/front-desk-assistant",
      "publisher": "Euro AI"
     },
@@ -4939,17 +4939,17 @@
     {
      "label": "Reminder templates at launch",
      "value": "20",
-     "source": "Euro AI product statement, 10 December 2026"
+     "source": "Euro AI product statement, 20 November 2026"
     },
     {
      "label": "Terms in the bilingual glossary",
      "value": "About 200",
-     "source": "Euro AI product statement, 10 December 2026"
+     "source": "Euro AI product statement, 20 November 2026"
     },
     {
      "label": "Pilot clinics in Doha",
      "value": "3",
-     "source": "Euro AI product statement, 10 December 2026"
+     "source": "Euro AI product statement, 20 November 2026"
     }
    ],
    "seoTitle": "Euro AI launches bilingual front-desk assistant for clinics",
@@ -4978,8 +4978,8 @@
    "isEditorsPick": false,
    "isBreaking": false,
    "readingMinutes": 4,
-   "publishedAt": "2026-12-09T05:00:00.000Z",
-   "updatedAt": "2026-12-09T05:00:00.000Z",
+   "publishedAt": "2026-11-19T07:45:00.000Z",
+   "updatedAt": "2026-11-19T07:45:00.000Z",
    "reviewScore": null,
    "reviewVerdict": null,
    "isSample": true,
@@ -5015,13 +5015,13 @@
    "tags": [
     {
      "slug": "sample-content",
-     "name": "Sample Content",
-     "nameAr": null
+     "name": "Sample content",
+     "nameAr": "محتوى نموذجي"
     },
     {
      "slug": "artificial-intelligence",
-     "name": "Artificial Intelligence",
-     "nameAr": null
+     "name": "Artificial intelligence",
+     "nameAr": "الذكاء الاصطناعي"
     }
    ],
    "companies": [
@@ -5032,11 +5032,11 @@
     }
    ],
    "viewCount": 553,
-   "bodyHtml": "<p>DOHA, 9 December 2026. Euro AI, the applied-AI studio inside PETIC Holding, has opened a permanent office in Doha and hired a four-person Arabic natural-language team, the company said on 9 December, taking the studio from five people to nine a day before it launches its first product.</p>\n<p>The new team is made up of a computational linguist, two engineers who have worked on Arabic language models, and a reviewer who speaks Gulf Arabic and has worked on a clinic front desk. Euro AI said the four will write and check every Arabic test case the studio uses before a model is allowed near a customer, and will maintain the bilingual glossaries its products ship with.</p>\n<p>\"We could have built the product with English-speaking engineers and a translation step at the end. That is how most software in this region is made, and it is why most of it reads badly in Arabic,\" the studio's head of engineering told Washington Today. \"Hiring the language team before the launch rather than after it is the most expensive decision we have made, and the one we are most sure of.\"</p>\n<p>Euro AI is part of PETIC Holding, which owns this publication.</p>\n<h2 id=\"the-office\">The office</h2>\n<p>The studio has taken about 180 square metres in a commercial building in Doha's business district, with room for 14 desks. Until now its staff had worked from space borrowed from other companies in the group. The company would not disclose the rent, but said the lease runs for three years with an option to take an adjoining unit.</p>\n<p>The choice of Doha over a larger regional technology hub was made for three reasons, the company said: its first customers are clinics and trading companies in Qatar, its products are required to keep customer data inside the country, and the group that owns it is based there. It has no plans for a second office.</p>\n<h2 id=\"why-a-language-team-of-four-in-a-company-of-nine\">Why a language team of four in a company of nine</h2>\n<p>Four of nine people working on language rather than models or product is an unusual ratio for an AI studio. Euro AI said the ratio reflects where it expects the difficulty to be. Its first product, a front-desk assistant for clinics, drafts appointment reminders and replies in Arabic and English, and the company has said the Arabic side of that work is slower, because fewer people can write and judge good Arabic test cases and those who can are in demand.</p>\n<p>Half of the studio's 500-case evaluation set is in Arabic, and every Arabic case is checked by a person rather than by a translation score. The new team will own that set, grow it from the edits receptionists make to drafts during the pilot, and build the dialect-aware drafting the company has promised for 2027.</p>\n<p>Recruiting took four months, the company said, and two of the four hires relocated to Doha from elsewhere in the region. It declined to say what it pays, but said the language roles are on the same scale as its engineering roles, which it described as a deliberate signal.</p>\n<h2 id=\"context\">Context</h2>\n<p>Qatar has set out a national ambition for artificial intelligence and for Arabic language technology in particular, and the region's larger research centres have published Arabic language models and benchmarks over the past several years. Small commercial teams building Arabic-first products remain rare, however, and most Arabic support in business software is still produced by translating an English product after the fact.</p>\n<p>Euro AI's bet is that a studio its size can compete on care rather than scale: narrow products, bilingual from the first line, tested in the harder language first. Whether clinics and trading companies will pay for that care is the question its first year will answer.</p>\n<h2 id=\"what-happens-next\">What happens next</h2>\n<p>The front-desk assistant launches on 10 December in three Doha clinics. The company plans to grow to 14 people by the end of 2027, with the additions split between the language team and customer support, and said it does not intend to raise outside capital next year. Washington Today will report the pilot results when Euro AI publishes them in January.</p>\n",
+   "bodyHtml": "<p>DOHA, 19 November 2026. Euro AI, the applied-AI studio inside PETIC Holding, has opened a permanent office in Doha and hired a four-person Arabic natural-language team, the company said on 9 December, taking the studio from five people to nine a day before it launches its first product.</p>\n<p>The new team is made up of a computational linguist, two engineers who have worked on Arabic language models, and a reviewer who speaks Gulf Arabic and has worked on a clinic front desk. Euro AI said the four will write and check every Arabic test case the studio uses before a model is allowed near a customer, and will maintain the bilingual glossaries its products ship with.</p>\n<p>\"We could have built the product with English-speaking engineers and a translation step at the end. That is how most software in this region is made, and it is why most of it reads badly in Arabic,\" the studio's head of engineering told Washington Today. \"Hiring the language team before the launch rather than after it is the most expensive decision we have made, and the one we are most sure of.\"</p>\n<p>Euro AI is part of PETIC Holding, which owns this publication.</p>\n<h2 id=\"the-office\">The office</h2>\n<p>The studio has taken about 180 square metres in a commercial building in Doha's business district, with room for 14 desks. Until now its staff had worked from space borrowed from other companies in the group. The company would not disclose the rent, but said the lease runs for three years with an option to take an adjoining unit.</p>\n<p>The choice of Doha over a larger regional technology hub was made for three reasons, the company said: its first customers are clinics and trading companies in Qatar, its products are required to keep customer data inside the country, and the group that owns it is based there. It has no plans for a second office.</p>\n<h2 id=\"why-a-language-team-of-four-in-a-company-of-nine\">Why a language team of four in a company of nine</h2>\n<p>Four of nine people working on language rather than models or product is an unusual ratio for an AI studio. Euro AI said the ratio reflects where it expects the difficulty to be. Its first product, a front-desk assistant for clinics, drafts appointment reminders and replies in Arabic and English, and the company has said the Arabic side of that work is slower, because fewer people can write and judge good Arabic test cases and those who can are in demand.</p>\n<p>Half of the studio's 500-case evaluation set is in Arabic, and every Arabic case is checked by a person rather than by a translation score. The new team will own that set, grow it from the edits receptionists make to drafts during the pilot, and build the dialect-aware drafting the company has promised for 2027.</p>\n<p>Recruiting took four months, the company said, and two of the four hires relocated to Doha from elsewhere in the region. It declined to say what it pays, but said the language roles are on the same scale as its engineering roles, which it described as a deliberate signal.</p>\n<h2 id=\"context\">Context</h2>\n<p>Qatar has set out a national ambition for artificial intelligence and for Arabic language technology in particular, and the region's larger research centres have published Arabic language models and benchmarks over the past several years. Small commercial teams building Arabic-first products remain rare, however, and most Arabic support in business software is still produced by translating an English product after the fact.</p>\n<p>Euro AI's bet is that a studio its size can compete on care rather than scale: narrow products, bilingual from the first line, tested in the harder language first. Whether clinics and trading companies will pay for that care is the question its first year will answer.</p>\n<h2 id=\"what-happens-next\">What happens next</h2>\n<p>The front-desk assistant launches on 10 December in three Doha clinics. The company plans to grow to 14 people by the end of 2027, with the additions split between the language team and customer support, and said it does not intend to raise outside capital next year. Washington Today will report the pilot results when Euro AI publishes them in January.</p>\n",
    "wordCount": 686,
    "sources": [
     {
-     "title": "Euro AI company statement, 9 December 2026",
+     "title": "Euro AI company statement, 19 November 2026",
      "url": "https://example.com/euro-ai/news/doha-office",
      "publisher": "Euro AI"
     },
@@ -5050,17 +5050,17 @@
     {
      "label": "Headcount after the hires",
      "value": "9",
-     "source": "Euro AI company statement, 9 December 2026"
+     "source": "Euro AI company statement, 19 November 2026"
     },
     {
      "label": "People on the Arabic language team",
      "value": "4",
-     "source": "Euro AI company statement, 9 December 2026"
+     "source": "Euro AI company statement, 19 November 2026"
     },
     {
      "label": "Planned headcount by end of 2027",
      "value": "14",
-     "source": "Euro AI company statement, 9 December 2026"
+     "source": "Euro AI company statement, 19 November 2026"
     }
    ],
    "seoTitle": "Euro AI opens Doha office, hires first Arabic NLP team",
@@ -5089,8 +5089,8 @@
    "isEditorsPick": false,
    "isBreaking": false,
    "readingMinutes": 4,
-   "publishedAt": "2026-12-23T05:00:00.000Z",
-   "updatedAt": "2026-12-23T05:00:00.000Z",
+   "publishedAt": "2026-11-30T06:10:00.000Z",
+   "updatedAt": "2026-11-30T06:10:00.000Z",
    "reviewScore": null,
    "reviewVerdict": null,
    "isSample": true,
@@ -5126,13 +5126,13 @@
    "tags": [
     {
      "slug": "sample-content",
-     "name": "Sample Content",
-     "nameAr": null
+     "name": "Sample content",
+     "nameAr": "محتوى نموذجي"
     },
     {
      "slug": "artificial-intelligence",
-     "name": "Artificial Intelligence",
-     "nameAr": null
+     "name": "Artificial intelligence",
+     "nameAr": "الذكاء الاصطناعي"
     }
    ],
    "companies": [
@@ -5143,7 +5143,7 @@
     }
    ],
    "viewCount": 424,
-   "bodyHtml": "<p>DOHA, 23 December 2026. Euro AI has published the first public evaluation results for its clinic front-desk assistant, and has included the categories in which the product fails alongside the figure in which it passes. The assistant scored 91 per cent on the studio's 500-case bilingual test set, the company said on 23 December: 92 per cent on the English cases and 90 per cent on the Arabic ones.</p>\n<p>The report, attached to the release notes for version 1.2 of the assistant, is the first time the Doha studio has published scores rather than describing its method. It breaks the 45 failing cases down by language and by type, and names the two categories that account for most of the Arabic misses: instructions to patients about fasting before blood tests, and feminine grammatical forms where a patient's record does not state a gender.</p>\n<p>\"We said we would publish the scores with every release, and the first one is never flattering,\" a Euro AI product manager told Washington Today. \"Ninety-one is above the mark we set ourselves before we started, which was 90. It is not a number anyone here is celebrating.\"</p>\n<p>Euro AI is part of PETIC Holding, which owns this publication.</p>\n<h2 id=\"what-the-test-set-contains\">What the test set contains</h2>\n<p>The set holds 500 cases, half in Arabic and half in English, each built from the kind of message a clinic front desk sends: a reminder for a first visit, a follow-up, a laboratory result, a vaccination, a rescheduling, or a reply to a question about opening hours, a doctor's availability or documents to bring. Each case has an input, an expected outcome written by someone who has done the job, and a list of what every acceptable answer must and must not contain.</p>\n<p>About 200 of the cases turn on medical and administrative terms, the report says, drawn from the glossary the assistant ships with: the names of common tests and vaccinations, instructions that must be given before them, and the words clinics in Doha actually use for appointment, follow-up and referral, which are not always the dictionary words. Roughly a fifth of the set is made up of deliberately broken inputs, where the correct answer is for the assistant to decline and ask a question.</p>\n<h2 id=\"where-it-failed\">Where it failed</h2>\n<p>Of the 45 failures, 25 were in Arabic and 20 in English. In Arabic, nine concerned fasting instructions, where the model shortened a polite, multi-clause instruction into something terser than the clinic wanted; seven concerned feminine forms, where the model guessed a gender from a name instead of asking; four were honorifics; and three were dates where the Hijri equivalent was a day out. In English, most failures were replies about a doctor's availability that were more definite than the record justified.</p>\n<p>Euro AI said the fasting failures will be addressed with templates in the next release, and that the feminine-form failures will not be fixed by better guessing. \"If the record does not say, the assistant should ask. We would rather lose those seven points than have it address a patient wrongly,\" the product manager said. The report compares the results with the previous internal release, which scored 86 per cent, and attributes most of the gain to glossary changes made with the pilot clinics.</p>\n<h2 id=\"what-washington-today-checked\">What Washington Today checked</h2>\n<p>Euro AI published the 45 failing cases in full, with the model's answer and the reviewer's note on each. Washington Today read all 45 and a sample of 50 passing cases. The failures are described accurately in the report, and the reviewer notes are specific. The passing cases we read passed on the criteria stated. We have not run the set ourselves, and the 455 passing cases are otherwise the company's account.</p>\n<h2 id=\"context\">Context</h2>\n<p>Public benchmarks for Arabic language models exist, but most test general ability rather than a specific job, and few are built around Gulf usage. Small companies publishing their own task-specific evaluation results, with failures itemised, remain unusual in the region and elsewhere. Euro AI's report is modest in scale, but it sets a standard the studio will now be held to with each release.</p>\n<h2 id=\"what-happens-next\">What happens next</h2>\n<p>Euro AI said the test set, with patient details synthetic, will be released under a licence to other teams in the third quarter of 2027, for use with the evaluation toolkit the studio already sells. The next scores are due with the January release, together with the clinic-by-clinic unedited-draft rates from the pilot. Washington Today will compare them with this month's figures when they appear.</p>\n",
+   "bodyHtml": "<p>DOHA, 30 November 2026. Euro AI has published the first public evaluation results for its clinic front-desk assistant, and has included the categories in which the product fails alongside the figure in which it passes. The assistant scored 91 per cent on the studio's 500-case bilingual test set, the company said on 23 December: 92 per cent on the English cases and 90 per cent on the Arabic ones.</p>\n<p>The report, attached to the release notes for version 1.2 of the assistant, is the first time the Doha studio has published scores rather than describing its method. It breaks the 45 failing cases down by language and by type, and names the two categories that account for most of the Arabic misses: instructions to patients about fasting before blood tests, and feminine grammatical forms where a patient's record does not state a gender.</p>\n<p>\"We said we would publish the scores with every release, and the first one is never flattering,\" a Euro AI product manager told Washington Today. \"Ninety-one is above the mark we set ourselves before we started, which was 90. It is not a number anyone here is celebrating.\"</p>\n<p>Euro AI is part of PETIC Holding, which owns this publication.</p>\n<h2 id=\"what-the-test-set-contains\">What the test set contains</h2>\n<p>The set holds 500 cases, half in Arabic and half in English, each built from the kind of message a clinic front desk sends: a reminder for a first visit, a follow-up, a laboratory result, a vaccination, a rescheduling, or a reply to a question about opening hours, a doctor's availability or documents to bring. Each case has an input, an expected outcome written by someone who has done the job, and a list of what every acceptable answer must and must not contain.</p>\n<p>About 200 of the cases turn on medical and administrative terms, the report says, drawn from the glossary the assistant ships with: the names of common tests and vaccinations, instructions that must be given before them, and the words clinics in Doha actually use for appointment, follow-up and referral, which are not always the dictionary words. Roughly a fifth of the set is made up of deliberately broken inputs, where the correct answer is for the assistant to decline and ask a question.</p>\n<h2 id=\"where-it-failed\">Where it failed</h2>\n<p>Of the 45 failures, 25 were in Arabic and 20 in English. In Arabic, nine concerned fasting instructions, where the model shortened a polite, multi-clause instruction into something terser than the clinic wanted; seven concerned feminine forms, where the model guessed a gender from a name instead of asking; four were honorifics; and three were dates where the Hijri equivalent was a day out. In English, most failures were replies about a doctor's availability that were more definite than the record justified.</p>\n<p>Euro AI said the fasting failures will be addressed with templates in the next release, and that the feminine-form failures will not be fixed by better guessing. \"If the record does not say, the assistant should ask. We would rather lose those seven points than have it address a patient wrongly,\" the product manager said. The report compares the results with the previous internal release, which scored 86 per cent, and attributes most of the gain to glossary changes made with the pilot clinics.</p>\n<h2 id=\"what-washington-today-checked\">What Washington Today checked</h2>\n<p>Euro AI published the 45 failing cases in full, with the model's answer and the reviewer's note on each. Washington Today read all 45 and a sample of 50 passing cases. The failures are described accurately in the report, and the reviewer notes are specific. The passing cases we read passed on the criteria stated. We have not run the set ourselves, and the 455 passing cases are otherwise the company's account.</p>\n<h2 id=\"context\">Context</h2>\n<p>Public benchmarks for Arabic language models exist, but most test general ability rather than a specific job, and few are built around Gulf usage. Small companies publishing their own task-specific evaluation results, with failures itemised, remain unusual in the region and elsewhere. Euro AI's report is modest in scale, but it sets a standard the studio will now be held to with each release.</p>\n<h2 id=\"what-happens-next\">What happens next</h2>\n<p>Euro AI said the test set, with patient details synthetic, will be released under a licence to other teams in the third quarter of 2027, for use with the evaluation toolkit the studio already sells. The next scores are due with the January release, together with the clinic-by-clinic unedited-draft rates from the pilot. Washington Today will compare them with this month's figures when they appear.</p>\n",
    "wordCount": 752,
    "sources": [
     {
@@ -5200,8 +5200,8 @@
    "isEditorsPick": false,
    "isBreaking": false,
    "readingMinutes": 4,
-   "publishedAt": "2026-12-29T05:00:00.000Z",
-   "updatedAt": "2026-12-29T05:00:00.000Z",
+   "publishedAt": "2026-12-02T04:30:00.000Z",
+   "updatedAt": "2026-12-02T04:30:00.000Z",
    "reviewScore": null,
    "reviewVerdict": null,
    "isSample": true,
@@ -5237,13 +5237,13 @@
    "tags": [
     {
      "slug": "sample-content",
-     "name": "Sample Content",
-     "nameAr": null
+     "name": "Sample content",
+     "nameAr": "محتوى نموذجي"
     },
     {
      "slug": "artificial-intelligence",
-     "name": "Artificial Intelligence",
-     "nameAr": null
+     "name": "Artificial intelligence",
+     "nameAr": "الذكاء الاصطناعي"
     }
    ],
    "companies": [
@@ -5254,11 +5254,11 @@
     }
    ],
    "viewCount": 857,
-   "bodyHtml": "<p>DOHA, 29 December 2026. Euro AI has published a roadmap for 2027 that spends the first three months of the year finishing the front-desk assistant it launched in December rather than adding to it, takes its invoice reader out of early access in the second quarter, and ends the year with ten clinics on its books and a decision on whether to sell outside the group that owns it.</p>\n<p>The plan, released on the studio's site on 29 December, is organised by quarter and lists a measurable target for each. The company said it will revisit the document at the end of every quarter and mark each item as shipped, slipped or dropped, with a sentence on why. \"A roadmap nobody checks against what shipped is marketing,\" the studio's head of product told Washington Today. \"We would rather be seen missing a date than not be seen at all.\"</p>\n<p>Euro AI is part of PETIC Holding, which owns this publication.</p>\n<h2 id=\"first-quarter-finish-what-exists\">First quarter: finish what exists</h2>\n<p>The first quarter has one headline target: the share of front-desk drafts sent without edits must reach 80 per cent in each of the three Doha pilot clinics before any new feature is added to the assistant. The figure stood in the low seventies at launch, with most edits concerning honorifics and fasting instructions. The company said it will publish the clinic-by-clinic figures in January and monthly after that.</p>\n<p>Two further items sit in the quarter. The assistant's connectors to two third-party scheduling systems, promised at launch, are due by the end of March; Euro AI still declines to name the systems. And evaluation scores will be published with every release, a practice the studio began in December with its first public results on Arabic medical terms.</p>\n<h2 id=\"second-quarter-the-invoice-reader-goes-on-sale\">Second quarter: the invoice reader goes on sale</h2>\n<p>The studio's second product, a document reader that turns supplier invoices into structured rows for an accountant to check, has been in early access with two trading companies in the group since November. The roadmap moves it to general availability in the second quarter, with a published price list and a self-serve sign-up for firms processing up to a few hundred invoices a month.</p>\n<p>Euro AI said the early-access period had been spent on the unglamorous cases: stamped invoices, handwritten amendments, and invoices that switch between Arabic and English line by line. The reader's current policy is to flag any field it is not confident about rather than fill it in, and the company said the general-availability version will add batch correction, so that a supplier's recurring formatting quirk can be fixed once rather than invoice by invoice.</p>\n<h2 id=\"third-quarter-the-two-languages-done-better\">Third quarter: the two languages, done better</h2>\n<p>The third quarter adds no language. Instead it promises to do Arabic and English better: dialect-aware drafts for clinics whose patients write in Gulf Arabic rather than Modern Standard Arabic, a Hijri date alongside the Gregorian one in every reminder by default, and a review of the glossary with each pilot clinic. The company's statement is unusually frank that this is slower work than a feature list suggests, \"because it needs people who speak the language, not more model capacity\".</p>\n<p>The studio also plans to release its 500-case test set, with patient details synthetic, under licence in the quarter, for use with the evaluation toolkit it began selling to other small teams in December. A hosted option for the toolkit, requested by teams without an operations engineer, is listed as \"under consideration\" with no date.</p>\n<h2 id=\"fourth-quarter-ten-clinics-and-a-decision\">Fourth quarter: ten clinics and a decision</h2>\n<p>The plan ends the year with ten clinics using the front-desk assistant, up from three, and a board decision on selling it to clinics outside the group. The company said the decision will rest on three numbers it intends to publish: the unedited-draft rate, the share of clinics that renew after the first year, and a no-show comparison for clinics that were already sending reminders before they adopted the assistant.</p>\n<p>Headcount is planned to grow from nine to 14 over the year, with the additions split between the Arabic language team and customer support. The studio said it does not intend to raise outside capital in 2027.</p>\n<h2 id=\"what-the-roadmap-leaves-open\">What the roadmap leaves open</h2>\n<p>The plan gives no prices for the general release of the front-desk assistant, no names for the third-party connectors and no date for the data-processing agreement the company said it would publish before selling outside the group. Asked about the omissions, the head of product said all three depend on the pilot results due in January, and that the roadmap would be amended then.</p>\n<p>Washington Today will check the plan against what ships at the end of each quarter and report the differences.</p>\n",
+   "bodyHtml": "<p>DOHA, 2 December 2026. Euro AI has published a roadmap for 2027 that spends the first three months of the year finishing the front-desk assistant it launched in December rather than adding to it, takes its invoice reader out of early access in the second quarter, and ends the year with ten clinics on its books and a decision on whether to sell outside the group that owns it.</p>\n<p>The plan, released on the studio's site on 29 December, is organised by quarter and lists a measurable target for each. The company said it will revisit the document at the end of every quarter and mark each item as shipped, slipped or dropped, with a sentence on why. \"A roadmap nobody checks against what shipped is marketing,\" the studio's head of product told Washington Today. \"We would rather be seen missing a date than not be seen at all.\"</p>\n<p>Euro AI is part of PETIC Holding, which owns this publication.</p>\n<h2 id=\"first-quarter-finish-what-exists\">First quarter: finish what exists</h2>\n<p>The first quarter has one headline target: the share of front-desk drafts sent without edits must reach 80 per cent in each of the three Doha pilot clinics before any new feature is added to the assistant. The figure stood in the low seventies at launch, with most edits concerning honorifics and fasting instructions. The company said it will publish the clinic-by-clinic figures in January and monthly after that.</p>\n<p>Two further items sit in the quarter. The assistant's connectors to two third-party scheduling systems, promised at launch, are due by the end of March; Euro AI still declines to name the systems. And evaluation scores will be published with every release, a practice the studio began in December with its first public results on Arabic medical terms.</p>\n<h2 id=\"second-quarter-the-invoice-reader-goes-on-sale\">Second quarter: the invoice reader goes on sale</h2>\n<p>The studio's second product, a document reader that turns supplier invoices into structured rows for an accountant to check, has been in early access with two trading companies in the group since November. The roadmap moves it to general availability in the second quarter, with a published price list and a self-serve sign-up for firms processing up to a few hundred invoices a month.</p>\n<p>Euro AI said the early-access period had been spent on the unglamorous cases: stamped invoices, handwritten amendments, and invoices that switch between Arabic and English line by line. The reader's current policy is to flag any field it is not confident about rather than fill it in, and the company said the general-availability version will add batch correction, so that a supplier's recurring formatting quirk can be fixed once rather than invoice by invoice.</p>\n<h2 id=\"third-quarter-the-two-languages-done-better\">Third quarter: the two languages, done better</h2>\n<p>The third quarter adds no language. Instead it promises to do Arabic and English better: dialect-aware drafts for clinics whose patients write in Gulf Arabic rather than Modern Standard Arabic, a Hijri date alongside the Gregorian one in every reminder by default, and a review of the glossary with each pilot clinic. The company's statement is unusually frank that this is slower work than a feature list suggests, \"because it needs people who speak the language, not more model capacity\".</p>\n<p>The studio also plans to release its 500-case test set, with patient details synthetic, under licence in the quarter, for use with the evaluation toolkit it began selling to other small teams in December. A hosted option for the toolkit, requested by teams without an operations engineer, is listed as \"under consideration\" with no date.</p>\n<h2 id=\"fourth-quarter-ten-clinics-and-a-decision\">Fourth quarter: ten clinics and a decision</h2>\n<p>The plan ends the year with ten clinics using the front-desk assistant, up from three, and a board decision on selling it to clinics outside the group. The company said the decision will rest on three numbers it intends to publish: the unedited-draft rate, the share of clinics that renew after the first year, and a no-show comparison for clinics that were already sending reminders before they adopted the assistant.</p>\n<p>Headcount is planned to grow from nine to 14 over the year, with the additions split between the Arabic language team and customer support. The studio said it does not intend to raise outside capital in 2027.</p>\n<h2 id=\"what-the-roadmap-leaves-open\">What the roadmap leaves open</h2>\n<p>The plan gives no prices for the general release of the front-desk assistant, no names for the third-party connectors and no date for the data-processing agreement the company said it would publish before selling outside the group. Asked about the omissions, the head of product said all three depend on the pilot results due in January, and that the roadmap would be amended then.</p>\n<p>Washington Today will check the plan against what ships at the end of each quarter and report the differences.</p>\n",
    "wordCount": 782,
    "sources": [
     {
-     "title": "Euro AI roadmap statement, 29 December 2026",
+     "title": "Euro AI roadmap statement, 2 December 2026",
      "url": "https://example.com/euro-ai/roadmap-2027",
      "publisher": "Euro AI"
     },
@@ -5272,17 +5272,17 @@
     {
      "label": "Quarters in the plan",
      "value": "4",
-     "source": "Euro AI roadmap statement, 29 December 2026"
+     "source": "Euro AI roadmap statement, 2 December 2026"
     },
     {
      "label": "Clinics targeted by end of 2027",
      "value": "10",
-     "source": "Euro AI roadmap statement, 29 December 2026"
+     "source": "Euro AI roadmap statement, 2 December 2026"
     },
     {
      "label": "Planned headcount by end of 2027",
      "value": "14, from 9",
-     "source": "Euro AI roadmap statement, 29 December 2026"
+     "source": "Euro AI roadmap statement, 2 December 2026"
     }
    ],
    "seoTitle": "Euro AI's 2027 roadmap: ten clinics, invoice reader, Arabic",
@@ -5311,8 +5311,8 @@
    "isEditorsPick": true,
    "isBreaking": false,
    "readingMinutes": 5,
-   "publishedAt": "2026-12-15T05:00:00.000Z",
-   "updatedAt": "2026-12-15T05:00:00.000Z",
+   "publishedAt": "2026-11-23T04:30:00.000Z",
+   "updatedAt": "2026-11-23T04:30:00.000Z",
    "reviewScore": null,
    "reviewVerdict": null,
    "isSample": true,
@@ -5348,13 +5348,13 @@
    "tags": [
     {
      "slug": "sample-content",
-     "name": "Sample Content",
-     "nameAr": null
+     "name": "Sample content",
+     "nameAr": "محتوى نموذجي"
     },
     {
      "slug": "artificial-intelligence",
-     "name": "Artificial Intelligence",
-     "nameAr": null
+     "name": "Artificial intelligence",
+     "nameAr": "الذكاء الاصطناعي"
     }
    ],
    "companies": [
@@ -5422,8 +5422,8 @@
    "isEditorsPick": false,
    "isBreaking": false,
    "readingMinutes": 4,
-   "publishedAt": "2026-12-22T05:00:00.000Z",
-   "updatedAt": "2026-12-22T05:00:00.000Z",
+   "publishedAt": "2026-11-27T04:30:00.000Z",
+   "updatedAt": "2026-11-27T04:30:00.000Z",
    "reviewScore": null,
    "reviewVerdict": null,
    "isSample": true,
@@ -5459,13 +5459,13 @@
    "tags": [
     {
      "slug": "sample-content",
-     "name": "Sample Content",
-     "nameAr": null
+     "name": "Sample content",
+     "nameAr": "محتوى نموذجي"
     },
     {
      "slug": "artificial-intelligence",
-     "name": "Artificial Intelligence",
-     "nameAr": null
+     "name": "Artificial intelligence",
+     "nameAr": "الذكاء الاصطناعي"
     }
    ],
    "companies": [
@@ -5480,7 +5480,7 @@
    "wordCount": 789,
    "sources": [
     {
-     "title": "Washington Today interview transcript, Doha, 18 December 2026",
+     "title": "Washington Today interview transcript, Doha, 24 November 2026",
      "url": "https://example.com/washington-today/interviews/euro-ai-arabic-first",
      "publisher": "Washington Today"
     },
@@ -5504,7 +5504,7 @@
     {
      "label": "People on the Arabic language team",
      "value": "4 of 9",
-     "source": "Euro AI company statement, 9 December 2026"
+     "source": "Euro AI company statement, 19 November 2026"
     }
    ],
    "seoTitle": "A Euro AI engineer on building for Arabic before English",
@@ -5533,8 +5533,8 @@
    "isEditorsPick": false,
    "isBreaking": false,
    "readingMinutes": 4,
-   "publishedAt": "2026-12-17T05:00:00.000Z",
-   "updatedAt": "2026-12-17T05:00:00.000Z",
+   "publishedAt": "2026-11-25T06:10:00.000Z",
+   "updatedAt": "2026-11-25T06:10:00.000Z",
    "reviewScore": null,
    "reviewVerdict": null,
    "isSample": true,
@@ -5570,13 +5570,13 @@
    "tags": [
     {
      "slug": "sample-content",
-     "name": "Sample Content",
-     "nameAr": null
+     "name": "Sample content",
+     "nameAr": "محتوى نموذجي"
     },
     {
      "slug": "artificial-intelligence",
-     "name": "Artificial Intelligence",
-     "nameAr": null
+     "name": "Artificial intelligence",
+     "nameAr": "الذكاء الاصطناعي"
     }
    ],
    "companies": [
@@ -5644,8 +5644,8 @@
    "isEditorsPick": false,
    "isBreaking": false,
    "readingMinutes": 5,
-   "publishedAt": "2026-12-24T05:00:00.000Z",
-   "updatedAt": "2026-12-24T05:00:00.000Z",
+   "publishedAt": "2026-12-01T07:45:00.000Z",
+   "updatedAt": "2026-12-01T07:45:00.000Z",
    "reviewScore": null,
    "reviewVerdict": null,
    "isSample": false,
@@ -5682,22 +5682,22 @@
     {
      "slug": "arabic",
      "name": "Arabic",
-     "nameAr": null
+     "nameAr": "اللغة العربية"
     },
     {
      "slug": "rtl",
-     "name": "Rtl",
-     "nameAr": null
+     "name": "Right-to-left",
+     "nameAr": "الكتابة من اليمين إلى اليسار"
     },
     {
      "slug": "bilingual-software",
-     "name": "Bilingual Software",
-     "nameAr": null
+     "name": "Bilingual software",
+     "nameAr": "البرمجيات ثنائية اللغة"
     },
     {
      "slug": "gulf",
      "name": "Gulf",
-     "nameAr": null
+     "nameAr": "الخليج"
     }
    ],
    "companies": [
@@ -5800,8 +5800,8 @@
    "isEditorsPick": false,
    "isBreaking": false,
    "readingMinutes": 6,
-   "publishedAt": "2026-12-24T05:00:00.000Z",
-   "updatedAt": "2026-12-24T05:00:00.000Z",
+   "publishedAt": "2026-12-01T07:45:00.000Z",
+   "updatedAt": "2026-12-01T07:45:00.000Z",
    "reviewScore": null,
    "reviewVerdict": null,
    "isSample": false,
@@ -5838,22 +5838,22 @@
     {
      "slug": "arabic",
      "name": "Arabic",
-     "nameAr": null
+     "nameAr": "اللغة العربية"
     },
     {
      "slug": "rtl",
-     "name": "Rtl",
-     "nameAr": null
+     "name": "Right-to-left",
+     "nameAr": "الكتابة من اليمين إلى اليسار"
     },
     {
      "slug": "bilingual-software",
-     "name": "Bilingual Software",
-     "nameAr": null
+     "name": "Bilingual software",
+     "nameAr": "البرمجيات ثنائية اللغة"
     },
     {
      "slug": "gulf",
      "name": "Gulf",
-     "nameAr": null
+     "nameAr": "الخليج"
     }
    ],
    "companies": [
@@ -5956,8 +5956,8 @@
    "isEditorsPick": false,
    "isBreaking": false,
    "readingMinutes": 5,
-   "publishedAt": "2026-12-29T05:00:00.000Z",
-   "updatedAt": "2026-12-29T05:00:00.000Z",
+   "publishedAt": "2026-12-02T06:10:00.000Z",
+   "updatedAt": "2026-12-02T06:10:00.000Z",
    "reviewScore": null,
    "reviewVerdict": null,
    "isSample": false,
@@ -5993,23 +5993,23 @@
    "tags": [
     {
      "slug": "mental-health",
-     "name": "Mental Health",
-     "nameAr": null
+     "name": "Mental health",
+     "nameAr": "الصحة النفسية"
     },
     {
      "slug": "collaborative-care",
-     "name": "Collaborative Care",
-     "nameAr": null
+     "name": "Collaborative care",
+     "nameAr": "الرعاية التعاونية"
     },
     {
      "slug": "electronic-medical-records",
-     "name": "Electronic Medical Records",
-     "nameAr": null
+     "name": "Electronic medical records",
+     "nameAr": "السجلات الطبية الإلكترونية"
     },
     {
      "slug": "primary-care",
-     "name": "Primary Care",
-     "nameAr": null
+     "name": "Primary care",
+     "nameAr": "الرعاية الأولية"
     }
    ],
    "companies": [
@@ -6107,8 +6107,8 @@
    "isEditorsPick": false,
    "isBreaking": false,
    "readingMinutes": 6,
-   "publishedAt": "2026-12-29T05:00:00.000Z",
-   "updatedAt": "2026-12-29T05:00:00.000Z",
+   "publishedAt": "2026-12-02T06:10:00.000Z",
+   "updatedAt": "2026-12-02T06:10:00.000Z",
    "reviewScore": null,
    "reviewVerdict": null,
    "isSample": false,
@@ -6144,23 +6144,23 @@
    "tags": [
     {
      "slug": "mental-health",
-     "name": "Mental Health",
-     "nameAr": null
+     "name": "Mental health",
+     "nameAr": "الصحة النفسية"
     },
     {
      "slug": "collaborative-care",
-     "name": "Collaborative Care",
-     "nameAr": null
+     "name": "Collaborative care",
+     "nameAr": "الرعاية التعاونية"
     },
     {
      "slug": "electronic-medical-records",
-     "name": "Electronic Medical Records",
-     "nameAr": null
+     "name": "Electronic medical records",
+     "nameAr": "السجلات الطبية الإلكترونية"
     },
     {
      "slug": "primary-care",
-     "name": "Primary Care",
-     "nameAr": null
+     "name": "Primary care",
+     "nameAr": "الرعاية الأولية"
     }
    ],
    "companies": [
@@ -6258,8 +6258,8 @@
    "isEditorsPick": false,
    "isBreaking": false,
    "readingMinutes": 5,
-   "publishedAt": "2026-12-17T05:00:00.000Z",
-   "updatedAt": "2026-12-17T05:00:00.000Z",
+   "publishedAt": "2026-11-25T07:45:00.000Z",
+   "updatedAt": "2026-11-25T07:45:00.000Z",
    "reviewScore": null,
    "reviewVerdict": null,
    "isSample": false,
@@ -6296,22 +6296,22 @@
     {
      "slug": "web-summit",
      "name": "Web Summit",
-     "nameAr": null
+     "nameAr": "Web Summit"
     },
     {
      "slug": "startups",
      "name": "Startups",
-     "nameAr": null
+     "nameAr": "الشركات الناشئة"
     },
     {
      "slug": "qatar",
      "name": "Qatar",
-     "nameAr": null
+     "nameAr": "قطر"
     },
     {
      "slug": "events",
      "name": "Events",
-     "nameAr": null
+     "nameAr": "فعاليات"
     }
    ],
    "companies": [],
@@ -6403,8 +6403,8 @@
    "isEditorsPick": false,
    "isBreaking": false,
    "readingMinutes": 6,
-   "publishedAt": "2026-12-17T05:00:00.000Z",
-   "updatedAt": "2026-12-17T05:00:00.000Z",
+   "publishedAt": "2026-11-25T07:45:00.000Z",
+   "updatedAt": "2026-11-25T07:45:00.000Z",
    "reviewScore": null,
    "reviewVerdict": null,
    "isSample": false,
@@ -6441,22 +6441,22 @@
     {
      "slug": "web-summit",
      "name": "Web Summit",
-     "nameAr": null
+     "nameAr": "Web Summit"
     },
     {
      "slug": "startups",
      "name": "Startups",
-     "nameAr": null
+     "nameAr": "الشركات الناشئة"
     },
     {
      "slug": "qatar",
      "name": "Qatar",
-     "nameAr": null
+     "nameAr": "قطر"
     },
     {
      "slug": "events",
      "name": "Events",
-     "nameAr": null
+     "nameAr": "فعاليات"
     }
    ],
    "companies": [],
@@ -6548,8 +6548,8 @@
    "isEditorsPick": true,
    "isBreaking": false,
    "readingMinutes": 5,
-   "publishedAt": "2026-12-31T05:00:00.000Z",
-   "updatedAt": "2026-12-31T05:00:00.000Z",
+   "publishedAt": "2026-12-04T06:10:00.000Z",
+   "updatedAt": "2026-12-04T06:10:00.000Z",
    "reviewScore": null,
    "reviewVerdict": null,
    "isSample": false,
@@ -6585,23 +6585,23 @@
    "tags": [
     {
      "slug": "buying-guide",
-     "name": "Buying Guide",
-     "nameAr": null
+     "name": "Buying guide",
+     "nameAr": "دليل الشراء"
     },
     {
      "slug": "clinic-software",
-     "name": "Clinic Software",
-     "nameAr": null
+     "name": "Clinic software",
+     "nameAr": "برمجيات العيادات"
     },
     {
      "slug": "healthcare-data",
-     "name": "Healthcare Data",
-     "nameAr": null
+     "name": "Healthcare data",
+     "nameAr": "البيانات الصحية"
     },
     {
      "slug": "qatar",
      "name": "Qatar",
-     "nameAr": null
+     "nameAr": "قطر"
     }
    ],
    "companies": [],
@@ -6683,8 +6683,8 @@
    "isEditorsPick": true,
    "isBreaking": false,
    "readingMinutes": 5,
-   "publishedAt": "2026-12-31T05:00:00.000Z",
-   "updatedAt": "2026-12-31T05:00:00.000Z",
+   "publishedAt": "2026-12-04T06:10:00.000Z",
+   "updatedAt": "2026-12-04T06:10:00.000Z",
    "reviewScore": null,
    "reviewVerdict": null,
    "isSample": false,
@@ -6720,23 +6720,23 @@
    "tags": [
     {
      "slug": "buying-guide",
-     "name": "Buying Guide",
-     "nameAr": null
+     "name": "Buying guide",
+     "nameAr": "دليل الشراء"
     },
     {
      "slug": "clinic-software",
-     "name": "Clinic Software",
-     "nameAr": null
+     "name": "Clinic software",
+     "nameAr": "برمجيات العيادات"
     },
     {
      "slug": "healthcare-data",
-     "name": "Healthcare Data",
-     "nameAr": null
+     "name": "Healthcare data",
+     "nameAr": "البيانات الصحية"
     },
     {
      "slug": "qatar",
      "name": "Qatar",
-     "nameAr": null
+     "nameAr": "قطر"
     }
    ],
    "companies": [],
@@ -6818,8 +6818,8 @@
    "isEditorsPick": false,
    "isBreaking": false,
    "readingMinutes": 6,
-   "publishedAt": "2027-01-14T05:00:00.000Z",
-   "updatedAt": "2027-01-14T05:00:00.000Z",
+   "publishedAt": "2026-12-10T04:30:00.000Z",
+   "updatedAt": "2026-12-10T04:30:00.000Z",
    "reviewScore": null,
    "reviewVerdict": null,
    "isSample": false,
@@ -6855,23 +6855,23 @@
    "tags": [
     {
      "slug": "e-e-a-t",
-     "name": "E E A T",
-     "nameAr": null
+     "name": "E-E-A-T",
+     "nameAr": "معايير E-E-A-T"
     },
     {
      "slug": "seo",
-     "name": "Seo",
-     "nameAr": null
+     "name": "SEO",
+     "nameAr": "تحسين محركات البحث"
     },
     {
      "slug": "news-publishing",
-     "name": "News Publishing",
-     "nameAr": null
+     "name": "News publishing",
+     "nameAr": "النشر الإخباري"
     },
     {
      "slug": "structured-data",
-     "name": "Structured Data",
-     "nameAr": null
+     "name": "Structured data",
+     "nameAr": "البيانات المهيكلة"
     }
    ],
    "companies": [],
@@ -6958,8 +6958,8 @@
    "isEditorsPick": true,
    "isBreaking": false,
    "readingMinutes": 7,
-   "publishedAt": "2026-12-10T05:00:00.000Z",
-   "updatedAt": "2026-12-10T05:00:00.000Z",
+   "publishedAt": "2026-11-20T09:20:00.000Z",
+   "updatedAt": "2026-11-20T09:20:00.000Z",
    "reviewScore": null,
    "reviewVerdict": null,
    "isSample": false,
@@ -6996,22 +6996,22 @@
     {
      "slug": "startups",
      "name": "Startups",
-     "nameAr": null
+     "nameAr": "الشركات الناشئة"
     },
     {
      "slug": "qatar",
      "name": "Qatar",
-     "nameAr": null
+     "nameAr": "قطر"
     },
     {
      "slug": "qfc",
-     "name": "Qfc",
-     "nameAr": null
+     "name": "QFC",
+     "nameAr": "مركز قطر للمال"
     },
     {
      "slug": "venture-capital",
-     "name": "Venture Capital",
-     "nameAr": null
+     "name": "Venture capital",
+     "nameAr": "رأس المال المغامر"
     }
    ],
    "companies": [],
@@ -7108,8 +7108,8 @@
    "isEditorsPick": false,
    "isBreaking": false,
    "readingMinutes": 6,
-   "publishedAt": "2026-12-22T05:00:00.000Z",
-   "updatedAt": "2026-12-22T05:00:00.000Z",
+   "publishedAt": "2026-11-27T06:10:00.000Z",
+   "updatedAt": "2026-11-27T06:10:00.000Z",
    "reviewScore": null,
    "reviewVerdict": null,
    "isSample": false,
@@ -7146,27 +7146,27 @@
     {
      "slug": "qatar",
      "name": "Qatar",
-     "nameAr": null
+     "nameAr": "قطر"
     },
     {
      "slug": "consumer-protection",
-     "name": "Consumer Protection",
-     "nameAr": null
+     "name": "Consumer protection",
+     "nameAr": "حماية المستهلك"
     },
     {
      "slug": "pdppl",
-     "name": "Pdppl",
-     "nameAr": null
+     "name": "Data protection law",
+     "nameAr": "قانون حماية البيانات الشخصية"
     },
     {
      "slug": "clinic-billing",
-     "name": "Clinic Billing",
-     "nameAr": null
+     "name": "Clinic billing",
+     "nameAr": "فوترة العيادات"
     },
     {
      "slug": "arabic",
      "name": "Arabic",
-     "nameAr": null
+     "nameAr": "اللغة العربية"
     }
    ],
    "companies": [
@@ -7264,8 +7264,8 @@
    "isEditorsPick": false,
    "isBreaking": false,
    "readingMinutes": 5,
-   "publishedAt": "2026-12-30T05:00:00.000Z",
-   "updatedAt": "2026-12-30T05:00:00.000Z",
+   "publishedAt": "2026-12-03T06:10:00.000Z",
+   "updatedAt": "2026-12-03T06:10:00.000Z",
    "reviewScore": null,
    "reviewVerdict": null,
    "isSample": false,
@@ -7301,18 +7301,18 @@
    "tags": [
     {
      "slug": "whatsapp",
-     "name": "Whatsapp",
-     "nameAr": null
+     "name": "WhatsApp",
+     "nameAr": "واتساب"
     },
     {
      "slug": "patient-communication",
-     "name": "Patient Communication",
-     "nameAr": null
+     "name": "Patient communication",
+     "nameAr": "التواصل مع المرضى"
     },
     {
      "slug": "meta-business-platform",
      "name": "Meta Business Platform",
-     "nameAr": null
+     "nameAr": "منصة Meta للأعمال"
     }
    ],
    "companies": [],
@@ -7394,8 +7394,8 @@
    "isEditorsPick": false,
    "isBreaking": false,
    "readingMinutes": 6,
-   "publishedAt": "2026-12-30T05:00:00.000Z",
-   "updatedAt": "2026-12-30T05:00:00.000Z",
+   "publishedAt": "2026-12-03T06:10:00.000Z",
+   "updatedAt": "2026-12-03T06:10:00.000Z",
    "reviewScore": null,
    "reviewVerdict": null,
    "isSample": false,
@@ -7431,18 +7431,18 @@
    "tags": [
     {
      "slug": "whatsapp",
-     "name": "Whatsapp",
-     "nameAr": null
+     "name": "WhatsApp",
+     "nameAr": "واتساب"
     },
     {
      "slug": "patient-communication",
-     "name": "Patient Communication",
-     "nameAr": null
+     "name": "Patient communication",
+     "nameAr": "التواصل مع المرضى"
     },
     {
      "slug": "meta-business-platform",
      "name": "Meta Business Platform",
-     "nameAr": null
+     "nameAr": "منصة Meta للأعمال"
     }
    ],
    "companies": [],
@@ -7524,8 +7524,8 @@
    "isEditorsPick": false,
    "isBreaking": false,
    "readingMinutes": 7,
-   "publishedAt": "2027-01-13T05:00:00.000Z",
-   "updatedAt": "2027-01-13T05:00:00.000Z",
+   "publishedAt": "2026-12-09T04:30:00.000Z",
+   "updatedAt": "2026-12-09T04:30:00.000Z",
    "reviewScore": null,
    "reviewVerdict": null,
    "isSample": false,
@@ -7562,22 +7562,22 @@
     {
      "slug": "east-africa",
      "name": "East Africa",
-     "nameAr": null
+     "nameAr": "شرق أفريقيا"
     },
     {
      "slug": "qatar",
      "name": "Qatar",
-     "nameAr": null
+     "nameAr": "قطر"
     },
     {
      "slug": "manufacturing",
      "name": "Manufacturing",
-     "nameAr": null
+     "nameAr": "التصنيع"
     },
     {
      "slug": "trade",
      "name": "Trade",
-     "nameAr": null
+     "nameAr": "التجارة"
     }
    ],
    "companies": [
@@ -7655,8 +7655,8 @@
    "isEditorsPick": false,
    "isBreaking": false,
    "readingMinutes": 6,
-   "publishedAt": "2026-12-15T05:00:00.000Z",
-   "updatedAt": "2026-12-15T05:00:00.000Z",
+   "publishedAt": "2026-11-23T06:10:00.000Z",
+   "updatedAt": "2026-11-23T06:10:00.000Z",
    "reviewScore": null,
    "reviewVerdict": null,
    "isSample": false,
@@ -7692,23 +7692,23 @@
    "tags": [
     {
      "slug": "electronic-medical-records",
-     "name": "Electronic Medical Records",
-     "nameAr": null
+     "name": "Electronic medical records",
+     "nameAr": "السجلات الطبية الإلكترونية"
     },
     {
      "slug": "clinical-decision-support",
-     "name": "Clinical Decision Support",
-     "nameAr": null
+     "name": "Clinical decision support",
+     "nameAr": "دعم القرار السريري"
     },
     {
      "slug": "interoperability",
      "name": "Interoperability",
-     "nameAr": null
+     "nameAr": "التشغيل البيني"
     },
     {
      "slug": "digital-health",
-     "name": "Digital Health",
-     "nameAr": null
+     "name": "Digital health",
+     "nameAr": "الصحة الرقمية"
     }
    ],
    "companies": [],
@@ -7858,7 +7858,7 @@
    "seoDescription": "ما تغطيه «واشنطن توداي»، ومن يملكها، وكيف تُحرَّر، وكيف تتواصل مع غرفة الأخبار.",
    "showInFooter": true,
    "sortOrder": 10,
-   "updatedAt": "2026-12-10T11:59:24.004Z"
+   "updatedAt": "2026-12-10T12:07:29.976Z"
   },
   {
    "slug": "about",
@@ -7870,7 +7870,7 @@
    "seoDescription": "What Washington Today covers, who owns it, how it is edited, and how to reach the newsroom.",
    "showInFooter": true,
    "sortOrder": 10,
-   "updatedAt": "2026-12-10T11:59:24.004Z"
+   "updatedAt": "2026-12-10T12:07:29.976Z"
   },
   {
    "slug": "contact",
@@ -7882,7 +7882,7 @@
    "seoDescription": "كيف تصل إلى غرفة أخبار «واشنطن توداي» للمعلومات والتصحيحات والشراكات والاستفسارات الإعلامية.",
    "showInFooter": false,
    "sortOrder": 70,
-   "updatedAt": "2026-12-10T11:59:24.004Z"
+   "updatedAt": "2026-12-10T12:07:29.976Z"
   },
   {
    "slug": "contact",
@@ -7894,7 +7894,7 @@
    "seoDescription": "How to reach the Washington Today newsroom for tips, corrections, partnerships and media inquiries.",
    "showInFooter": false,
    "sortOrder": 70,
-   "updatedAt": "2026-12-10T11:59:24.004Z"
+   "updatedAt": "2026-12-10T12:07:29.976Z"
   },
   {
    "slug": "corrections",
@@ -7906,7 +7906,7 @@
    "seoDescription": "كيف تتعامل «واشنطن توداي» مع الأخطاء: كيف تبلّغ عن خطأ، وبأي سرعة نستجيب، وكيف تظهر التصحيحات على المقال.",
    "showInFooter": true,
    "sortOrder": 40,
-   "updatedAt": "2026-12-10T11:59:24.004Z"
+   "updatedAt": "2026-12-10T12:07:29.976Z"
   },
   {
    "slug": "corrections",
@@ -7918,7 +7918,7 @@
    "seoDescription": "How Washington Today handles errors: how to report one, how quickly we respond, and how corrections appear on the article.",
    "showInFooter": true,
    "sortOrder": 40,
-   "updatedAt": "2026-12-10T11:59:24.004Z"
+   "updatedAt": "2026-12-10T12:07:29.976Z"
   },
   {
    "slug": "editorial-standards",
@@ -7930,7 +7930,7 @@
    "seoDescription": "كيف تستند «واشنطن توداي» إلى المصادر وتحرّر وتصنّف وتصحّح صحافتها، بما في ذلك تغطية الشركات المملوكة لناشرها واستخدام أدوات الذكاء الاصطناعي.",
    "showInFooter": true,
    "sortOrder": 20,
-   "updatedAt": "2026-12-10T11:59:24.004Z"
+   "updatedAt": "2026-12-10T12:07:29.976Z"
   },
   {
    "slug": "editorial-standards",
@@ -7942,7 +7942,7 @@
    "seoDescription": "How Washington Today sources, edits, labels and corrects its journalism, including coverage of companies owned by its publisher and the use of AI tools.",
    "showInFooter": true,
    "sortOrder": 20,
-   "updatedAt": "2026-12-10T11:59:24.004Z"
+   "updatedAt": "2026-12-10T12:07:29.976Z"
   },
   {
    "slug": "ownership",
@@ -7954,7 +7954,7 @@
    "seoDescription": "«واشنطن توداي» مملوكة لمجموعة أعمال تملك أيضاً شركات تكنولوجية. تُدرج هذه الصفحة الشركات المرتبطة وتوضح قواعد الإفصاح.",
    "showInFooter": true,
    "sortOrder": 30,
-   "updatedAt": "2026-12-10T11:59:24.004Z"
+   "updatedAt": "2026-12-10T12:07:29.976Z"
   },
   {
    "slug": "ownership",
@@ -7966,7 +7966,7 @@
    "seoDescription": "Washington Today is owned by a business group that also owns technology companies. This page lists the connected companies and explains the disclosure rules.",
    "showInFooter": true,
    "sortOrder": 30,
-   "updatedAt": "2026-12-10T11:59:24.004Z"
+   "updatedAt": "2026-12-10T12:07:29.976Z"
   },
   {
    "slug": "privacy",
@@ -7978,7 +7978,7 @@
    "seoDescription": "ما تجمعه «واشنطن توداي» من القراء والمشتركين ومستخدمي النماذج، ومدة الاحتفاظ به، وكيف تطلب الوصول إليه أو حذفه.",
    "showInFooter": true,
    "sortOrder": 50,
-   "updatedAt": "2026-12-10T11:59:24.004Z"
+   "updatedAt": "2026-12-10T12:07:29.976Z"
   },
   {
    "slug": "privacy",
@@ -7990,7 +7990,7 @@
    "seoDescription": "What Washington Today collects from readers, subscribers and form users, how long it is kept, and how to ask for access or deletion.",
    "showInFooter": true,
    "sortOrder": 50,
-   "updatedAt": "2026-12-10T11:59:24.004Z"
+   "updatedAt": "2026-12-10T12:07:29.976Z"
   },
   {
    "slug": "submit-a-story",
@@ -8002,7 +8002,7 @@
    "seoDescription": "كيف تقترح قصة أو ترسل بياناً صحفياً أو تكتب رسالة إلى محرر «واشنطن توداي»، وما نحتاج إليه للنظر فيها.",
    "showInFooter": false,
    "sortOrder": 80,
-   "updatedAt": "2026-12-10T11:59:24.004Z"
+   "updatedAt": "2026-12-10T12:07:29.976Z"
   },
   {
    "slug": "submit-a-story",
@@ -8014,7 +8014,7 @@
    "seoDescription": "How to pitch a story, send a press release or write a letter to the editor of Washington Today, and what we need to consider it.",
    "showInFooter": false,
    "sortOrder": 80,
-   "updatedAt": "2026-12-10T11:59:24.004Z"
+   "updatedAt": "2026-12-10T12:07:29.976Z"
   },
   {
    "slug": "terms",
@@ -8026,7 +8026,7 @@
    "seoDescription": "شروط استخدام «واشنطن توداي»: حقوق النشر والاقتباس، والمساهمات والمراجعات، وإخلاء المسؤولية، والقانون الحاكم.",
    "showInFooter": true,
    "sortOrder": 60,
-   "updatedAt": "2026-12-10T11:59:24.004Z"
+   "updatedAt": "2026-12-10T12:07:29.976Z"
   },
   {
    "slug": "terms",
@@ -8038,7 +8038,7 @@
    "seoDescription": "Terms for using Washington Today: copyright and quotation, submissions and reviews, disclaimers and governing law.",
    "showInFooter": true,
    "sortOrder": 60,
-   "updatedAt": "2026-12-10T11:59:24.004Z"
+   "updatedAt": "2026-12-10T12:07:29.976Z"
   }
  ],
  "socialPosts": [],

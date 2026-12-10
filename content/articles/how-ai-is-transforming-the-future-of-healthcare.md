@@ -13,7 +13,7 @@ companies: []
 disclosure: none
 cover: null
 status: draft
-published_at: 2026-12-09T08:00:00+03:00
+published_at: 2026-11-19T07:30:00+03:00
 is_featured: true
 is_editors_pick: false
 seo_title: How AI is changing healthcare, by the evidence

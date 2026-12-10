@@ -14,7 +14,7 @@ disclosure: owned
 disclosure_note: LA EDEL and Clinic Manager are built by the publisher's group, which owns this publication.
 cover: null
 status: draft
-published_at: 2026-12-24T08:00:00+03:00
+published_at: 2026-12-01T10:45:00+03:00
 is_featured: false
 is_editors_pick: false
 seo_title: The case for bilingual software in the Gulf

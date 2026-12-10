@@ -14,14 +14,14 @@ disclosure: owned
 disclosure_note: "Euro AI is part of the publisher's group."
 cover: null
 status: draft
-published_at: 2026-12-09T08:00:00+03:00
+published_at: 2026-11-19T10:45:00+03:00
 is_featured: false
 is_editors_pick: false
 is_sample: true
 seo_title: "Euro AI opens Doha office, hires first Arabic NLP team"
 seo_description: "Euro AI has opened a Doha office and hired a four-person Arabic natural-language team, taking the applied-AI studio to nine people ahead of its first product launch."
 sources:
-  - title: Euro AI company statement, 9 December 2026
+  - title: Euro AI company statement, 19 November 2026
     url: https://example.com/euro-ai/news/doha-office
     publisher: Euro AI
   - title: Euro AI careers page
@@ -30,18 +30,18 @@ sources:
 key_facts:
   - label: Headcount after the hires
     value: "9"
-    source: Euro AI company statement, 9 December 2026
+    source: Euro AI company statement, 19 November 2026
   - label: People on the Arabic language team
     value: "4"
-    source: Euro AI company statement, 9 December 2026
+    source: Euro AI company statement, 19 November 2026
   - label: Planned headcount by end of 2027
     value: "14"
-    source: Euro AI company statement, 9 December 2026
+    source: Euro AI company statement, 19 November 2026
 review_notes: |
   SAMPLE CONTENT for demonstration only; replace with verified reporting before launch.
   Office, headcount, team composition and quotations are illustrative pending the owner's real Euro AI reference material.
 ---
-DOHA, 9 December 2026. Euro AI, the applied-AI studio inside PETIC Holding, has opened a permanent office in Doha and hired a four-person Arabic natural-language team, the company said on 9 December, taking the studio from five people to nine a day before it launches its first product.
+DOHA, 19 November 2026. Euro AI, the applied-AI studio inside PETIC Holding, has opened a permanent office in Doha and hired a four-person Arabic natural-language team, the company said on 9 December, taking the studio from five people to nine a day before it launches its first product.
 
 The new team is made up of a computational linguist, two engineers who have worked on Arabic language models, and a reviewer who speaks Gulf Arabic and has worked on a clinic front desk. Euro AI said the four will write and check every Arabic test case the studio uses before a model is allowed near a customer, and will maintain the bilingual glossaries its products ship with.
 

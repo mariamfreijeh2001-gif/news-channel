@@ -14,7 +14,7 @@ disclosure: owned
 disclosure_note: Clinic Manager is built by the publisher's group, which owns this publication.
 cover: null
 status: draft
-published_at: 2026-12-10T08:00:00+03:00
+published_at: 2026-11-20T09:10:00+03:00
 is_featured: false
 is_editors_pick: false
 seo_title: One database per clinic or one for all? Multi-tenancy explained

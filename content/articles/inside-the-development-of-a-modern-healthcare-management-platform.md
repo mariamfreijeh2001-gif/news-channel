@@ -19,7 +19,7 @@ cover:
   credit: Clinic Manager
   license: Company asset
 status: draft
-published_at: 2026-12-16T08:00:00+03:00
+published_at: 2026-11-24T07:30:00+03:00
 is_featured: false
 is_editors_pick: false
 seo_title: Inside the build of a clinic EMR for Qatar

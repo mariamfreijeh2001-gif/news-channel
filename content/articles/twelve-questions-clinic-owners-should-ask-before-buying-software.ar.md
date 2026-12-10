@@ -15,7 +15,7 @@ disclosure: none
 disclosure_note: "شركات في المجموعة التي تملك هذه المطبوعة تطوّر برمجيات للعيادات. لا يذكر هذا الدليل أي منتج بالاسم، وكُتب لينطبق على أي مورّد، بما في ذلك مورّدو المجموعة."
 cover: null
 status: draft
-published_at: 2026-12-31T08:00:00+03:00
+published_at: 2026-12-04T09:10:00+03:00
 is_featured: false
 is_editors_pick: true
 seo_title: "12 سؤالاً قبل شراء برمجيات العيادة"
