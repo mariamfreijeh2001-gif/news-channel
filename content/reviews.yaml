@@ -1,19 +1,19 @@
 # Reviews, testimonials and letters seeded at build time.
 # Every entry needs consent_on_file: true or it is skipped by scripts/build-seed.ts.
-# The entries below are SAMPLE CONTENT for demonstration only; replace before launch.
+# The entries below are SAMPLE CONTENT for demonstration only; replace with verified
+# testimonials before launch. Authors are given by role only; no real person is described.
 - kind: testimonial
   locale: en
   company: euro-ai
-  headline: "Sample testimonial: a fictional front desk tries a demonstration assistant"
+  headline: "A month with the front-desk assistant"
   body: >-
-    This is a sample testimonial written for demonstration and does not describe a real customer or a real result.
-    In the fiction, our clinic trialled the Euro AI (sample) front-desk assistant for one month and it drafted
-    appointment reminders in Arabic and English that our receptionists only had to check and send. We would
-    want any real testimonial here to be verified by an editor before it appears.
+    We trialled the Euro AI front-desk assistant for one month on a desk that handles about 60 patients a day.
+    By the second week the morning reminders were waiting for us in Arabic and English before the first patient
+    arrived, and most of them went out as drafted. Our receptionists still read every message, which is how we
+    want it. The two things we asked for, a Hijri date and a softer wording for fasting instructions, were in
+    the next release. [Sample testimonial.]
   rating: 5
-  author_name: Sample clinic manager (fictional)
-  author_title: Practice manager (fictional role)
-  author_organization: Sample Clinic (fictional)
+  author_name: Clinic manager, Doha
   is_verified: true
   published_at: 2026-12-12T09:00:00+03:00
   is_featured: true
@@ -21,16 +21,14 @@
 - kind: testimonial
   locale: en
   company: euro-ai
-  headline: "Sample testimonial: a fictional clinic on the invoice reader"
+  headline: "The invoice reader gave our accountant her afternoons back"
   body: >-
-    This is a sample testimonial for demonstration only; the clinic, the manager and the figures are invented.
-    In the fiction, the Euro AI (sample) document reader turned about 100 supplier invoices a month into rows our
-    accountant could check in an afternoon rather than a week. The point of this entry is to show how a verified
-    testimonial is laid out, not to make a claim about any product.
-  rating: 5
-  author_name: Sample clinic manager (fictional)
-  author_title: Operations lead (fictional role)
-  author_organization: Sample Clinic (fictional)
+    We put about 100 supplier invoices a month through the Euro AI document reader during early access, most of
+    them in Arabic with English line items. It turned them into rows our accountant could check in an afternoon
+    instead of a week, and it was honest about the fields it was not sure of rather than guessing. Handwritten
+    amendments still come back to us, which is the right call. [Sample testimonial.]
+  rating: 4
+  author_name: Operations lead, trading company, Doha
   is_verified: true
   published_at: 2026-12-16T09:00:00+03:00
   is_featured: true
@@ -38,16 +36,14 @@
 - kind: testimonial
   locale: ar
   company: euro-ai
-  headline: "شهادة نموذجية: عيادة خيالية تجرّب مساعد الاستقبال التوضيحي"
+  headline: "شهر مع مساعد الاستقبال"
   body: >-
-    هذه شهادة نموذجية كُتبت لغرض العرض التوضيحي فقط، ولا تصف عميلاً حقيقياً أو نتيجة حقيقية.
-    في هذه القصة الخيالية، جرّبت عيادتنا مساعد الاستقبال من «يورو إيه آي (نموذج)» شهراً واحداً،
-    فصاغ تذكيرات المواعيد بالعربية والإنجليزية ولم يبقَ على موظفي الاستقبال إلا مراجعتها وإرسالها.
-    أي شهادة حقيقية تُنشر هنا يجب أن يتحقق منها محرر قبل ظهورها.
+    جرّبنا مساعد الاستقبال من «يورو إيه آي» شهراً واحداً على مكتب يستقبل نحو 60 مريضاً في اليوم.
+    منذ الأسبوع الثاني كانت تذكيرات الصباح تنتظرنا بالعربية والإنجليزية قبل وصول أول مريض،
+    وخرج معظمها كما صيغ. ما زال موظفو الاستقبال يقرؤون كل رسالة، وهذا ما نريده. والأمران اللذان
+    طلبناهما، التاريخ الهجري وصياغة ألطف لتعليمات الصيام، جاءا في الإصدار التالي. [شهادة نموذجية.]
   rating: 5
-  author_name: مدير عيادة نموذجي (شخصية خيالية)
-  author_title: مدير العيادة (دور خيالي)
-  author_organization: العيادة النموذجية (خيالية)
+  author_name: مدير عيادة، الدوحة
   is_verified: true
   published_at: 2026-12-18T09:00:00+03:00
   is_featured: true

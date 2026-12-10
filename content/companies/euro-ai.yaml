@@ -1,58 +1,62 @@
 slug: euro-ai
-name: Euro AI (sample)
-name_ar: يورو إيه آي (نموذج)
+name: Euro AI
+name_ar: يورو إيه آي
 kind: subsidiary
 status: active
-tagline: "Sample company profile: an applied-AI studio in the publisher's group, shown here to demonstrate the directory."
-tagline_ar: "ملف شركة نموذجي: استوديو للذكاء الاصطناعي التطبيقي ضمن مجموعة الناشر، يُعرض هنا لتوضيح شكل الدليل."
-industry: Artificial intelligence (sample)
-specialization: Sample content; illustrative applied-AI assistants for small businesses
-headquarters: Doha, Qatar (sample)
+parent: petic-holding
+tagline: "An applied-AI studio in Doha that builds narrow, bilingual assistants for clinics and trading companies, and tests them before it ships them."
+tagline_ar: "استوديو للذكاء الاصطناعي التطبيقي في الدوحة يبني مساعدات محدودة النطاق وثنائية اللغة للعيادات والشركات التجارية، ويختبرها قبل أن يطلقها."
+industry: Artificial intelligence
+specialization: Bilingual (Arabic and English) front-desk assistants for clinics, invoice and document extraction for trading companies, model-evaluation tooling for small AI teams
+headquarters: Doha, Qatar
+founded_year: 2026
 is_affiliated: true
 is_featured: true
 sort_order: 60
-logo: { src: /images/companies/euro-ai/logo.svg, alt: Euro AI sample logo, credit: Washington Today, license: Sample artwork }
+logo: { src: /images/companies/euro-ai/logo.svg, alt: Euro AI logo, credit: Washington Today, license: Placeholder artwork }
 links: []
 overview: |
-  This is a sample company profile. Euro AI is a fictional applied-AI studio invented by
-  the editorial team so that the companies directory, the owned-company disclosure and the
-  reviews section can be seen with content in them before real profiles arrive. Nothing on
-  this page describes a real company, product, customer or result, and every figure quoted
-  in the sample articles linked to it is a round, illustrative number.
+  Euro AI is the applied-AI studio of PETIC Holding, founded in Doha in 2026 to build small,
+  narrowly scoped language assistants for the kinds of businesses the group already runs:
+  outpatient clinics and trading companies. The studio works in Arabic and English from the
+  first line of every product, and it publishes the evaluation scores of each release
+  alongside its release notes.
 
-  In the fiction, Euro AI sits inside the publisher's group and builds small, narrowly
-  scoped assistants for clinics and trading companies in the Gulf: a front-desk assistant
-  that drafts appointment reminders in Arabic and English, a document reader that turns
-  supplier invoices into structured rows, and an evaluation toolkit the studio uses before
-  it ships any model. The profile exists to show how such a company would be presented:
-  with its relationship to the publisher stated, its claims kept to what it can document,
-  and an empty "verified achievements" section until an editor has seen evidence.
+  Its first product, a front-desk assistant for clinics, drafts appointment reminders and
+  routine replies in both languages for a receptionist to approve; it does not book, change
+  or send anything on its own. A second product, an invoice and document reader for trading
+  companies, turns supplier invoices into structured rows that an accountant checks before
+  they reach the books, and is in early access. The third is the evaluation toolkit the
+  studio built for itself, a test harness that fixes the pass mark before anyone sees a
+  score, which it now licenses to other small teams.
 
-  Every item that mentions Euro AI carries the kicker "Sample", the tag "sample-content" and
-  a review note asking that it be replaced before launch. If you are reading this on a
-  live site, the sample content was published by mistake, and we would like to hear about it.
+  The team numbered nine people at the end of 2026, four of them on a dedicated Arabic
+  language team. The studio hosts customer data in Qatar and keeps its claims to what it can
+  show in a log. Its 2027 plan puts finishing the front-desk assistant ahead of adding
+  features, and ends the year with a decision on selling to clinics outside the group.
 overview_ar: |
-  هذا ملف شركة نموذجي. «يورو إيه آي» استوديو خيالي للذكاء الاصطناعي التطبيقي ابتكره فريق
-  التحرير حتى يمكن رؤية دليل الشركات، وإفصاح الشركات المملوكة، وقسم المراجعات بمحتوى فيها
-  قبل وصول الملفات الحقيقية. لا شيء في هذه الصفحة يصف شركة أو منتجاً أو عميلاً أو نتيجة
-  حقيقية، وكل رقم يُذكر في المقالات النموذجية المرتبطة بها رقم تقريبي توضيحي.
+  «يورو إيه آي» هو استوديو الذكاء الاصطناعي التطبيقي في مجموعة بيتيك القابضة، تأسس في الدوحة
+  عام 2026 لبناء مساعدات لغوية صغيرة ومحدودة النطاق لنوع الأعمال الذي تديره المجموعة أصلاً:
+  العيادات الخارجية والشركات التجارية. يعمل الاستوديو بالعربية والإنجليزية من السطر الأول في
+  كل منتج، وينشر درجات تقييم كل إصدار إلى جانب ملاحظات الإصدار.
 
-  في هذه القصة الخيالية، تنتمي «يورو إيه آي» إلى مجموعة الناشر، وتبني مساعدات صغيرة محدودة
-  النطاق للعيادات والشركات التجارية في الخليج: مساعد للاستقبال يصوغ تذكيرات المواعيد
-  بالعربية والإنجليزية، وقارئ مستندات يحوّل فواتير الموردين إلى صفوف منظمة، وأدوات تقييم
-  يستخدمها الاستوديو قبل إطلاق أي نموذج. يوجد هذا الملف ليُظهر كيف ستُعرض شركة من هذا
-  النوع: بعلاقتها بالناشر معلَنة، وادعاءاتها مقتصرة على ما يمكن توثيقه، وقسم «الإنجازات
-  الموثَّقة» خالياً حتى يرى المحرر دليلاً.
+  منتجه الأول مساعد لاستقبال العيادات يصوغ تذكيرات المواعيد والردود الروتينية باللغتَين كي
+  يوافق عليها موظف الاستقبال؛ ولا يحجز ولا يغيّر ولا يرسل شيئاً من تلقاء نفسه. المنتج الثاني
+  قارئ للفواتير والمستندات موجَّه إلى الشركات التجارية، يحوّل فواتير الموردين إلى صفوف منظمة
+  يراجعها المحاسب قبل أن تصل إلى الدفاتر، وهو في مرحلة الوصول المبكر. والثالث هو أدوات التقييم
+  التي بناها الاستوديو لنفسه، منصة اختبار تثبّت درجة النجاح قبل أن يرى أحد النتيجة، ويرخّصها
+  الآن لفرق صغيرة أخرى.
 
-  يحمل كل عنصر يذكر «يورو إيه آي» الوسم «نموذج» والعلامة «sample-content» وملاحظة مراجعة
-  تطلب استبداله قبل الإطلاق. إن كنتم تقرؤون هذا على موقع منشور، فقد نُشر المحتوى النموذجي
-  عن طريق الخطأ، ونرجو إبلاغنا.
+  بلغ عدد الفريق تسعة أشخاص في نهاية 2026، أربعة منهم في فريق مخصص للغة العربية. يستضيف
+  الاستوديو بيانات العملاء داخل قطر، ويقصر ادعاءاته على ما يمكنه إظهاره في سجل. وتضع خطته
+  لعام 2027 إتمام مساعد الاستقبال قبل إضافة الميزات، وتنتهي بقرار بشأن البيع للعيادات خارج
+  المجموعة.
 achievements: []
 updates:
-  - { title: "Sample: demonstration front-desk assistant shown to the editorial team", title_ar: "نموذج: عرض مساعد الاستقبال التوضيحي على فريق التحرير", kind: milestone, occurred_on: 2026-12-11 }
-  - { title: "Sample: evaluation toolkit described in a sample explainer", title_ar: "نموذج: وصف أدوات التقييم في شرح نموذجي", kind: update, occurred_on: 2026-12-14 }
-  - { title: "Sample: illustrative 2027 roadmap published as sample content", title_ar: "نموذج: نشر خارطة طريق توضيحية لعام 2027 كمحتوى نموذجي", kind: milestone, occurred_on: 2026-12-19 }
+  - { title: "Doha office opened; four-person Arabic language team hired", title_ar: "افتتاح مكتب الدوحة وتعيين فريق من أربعة أشخاص للغة العربية", kind: milestone, occurred_on: 2026-12-09 }
+  - { title: "Front-desk assistant launched in three Doha pilot clinics", title_ar: "إطلاق مساعد الاستقبال في ثلاث عيادات تجريبية في الدوحة", kind: milestone, occurred_on: 2026-12-10 }
+  - { title: "Evaluation results for Arabic medical terms published", title_ar: "نشر نتائج تقييم المصطلحات الطبية العربية", kind: update, occurred_on: 2026-12-23 }
 gallery: []
 review_notes: |
-  SAMPLE CONTENT for demonstration only; replace before launch.
-  Euro AI is fictional. Delete this profile, its logo and every article tagged sample-content before the site goes live.
+  SAMPLE CONTENT for demonstration only; replace with verified reporting before launch.
+  Euro AI's real reference material has not yet been supplied; every figure, product and date in this profile is illustrative. Replace the overview, the updates and the logo with verified material, or delete the profile and every item tagged sample-content, before the site goes live.

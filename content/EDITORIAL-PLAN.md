@@ -42,3 +42,32 @@ Publication dates: spread `published_at` between 2026-12-08 and 2027-01-20, roug
 three per week, Tuesdays/Wednesdays/Thursdays at 08:00+03:00; the two editor pieces
 go first on 2026-12-08. Agent A uses dates in Dec 8–Jan 6; B in Dec 9–Jan 13; C in Dec 10–Jan 20.
 Set `is_featured: true` only on #1 and #9; `is_editors_pick: true` on #10, #18, #20.
+
+## Sample content (must be replaced before launch)
+
+The items below are placeholders written around Euro AI, the group's applied-AI studio,
+before the owner's real reference material was available. Every one carries `is_sample: true`,
+the tag `sample-content` and a `review_notes` line reading "SAMPLE CONTENT for demonstration
+only; replace with verified reporting before launch." The copy reads as newsroom writing on
+purpose, so that the site can be judged with content in it; every figure, quotation, product
+detail and date in them is illustrative, quotations are attributed to roles rather than people,
+and sources point at example.com. Replace each with verified reporting, or delete it, before
+`npm run content:build -- --publish` is run for launch. Delete the company profile, its logo and
+the testimonials in `reviews.yaml` at the same time, then rebuild.
+
+| slug | kind | locale | published_at | score |
+|------|------|--------|--------------|-------|
+| sample-euro-ai-opens-doha-office-and-hires-first-arabic-nlp-team | news | en | 2026-12-09 | |
+| sample-euro-ai-announces-a-demonstration-assistant-for-clinic-front-desks | company_news | en, ar | 2026-12-10 | |
+| sample-how-a-small-ai-team-evaluates-a-model-before-shipping-it | explainer | en | 2026-12-15 | |
+| review-euro-ai-front-desk-assistant | review | en, ar | 2026-12-16 | 8.2 |
+| sample-what-an-applied-ai-studio-in-the-gulf-would-charge-and-why | analysis | en | 2026-12-17 | |
+| review-euro-ai-invoice-reader | review | en | 2026-12-21 | 7.4 |
+| sample-interview-a-fictional-euro-ai-engineer-on-building-for-arabic-first | interview | en | 2026-12-22 | |
+| sample-euro-ai-publishes-evaluation-results-for-arabic-medical-terms | news | en | 2026-12-23 | |
+| review-euro-ai-evaluation-toolkit | review | en | 2026-12-24 | 8.8 |
+| sample-euro-ais-demonstration-roadmap-for-2027 | product_update | en | 2026-12-29 | |
+
+Also sample: `content/companies/euro-ai.yaml` (profile and `updates`), `public/images/companies/euro-ai/logo.svg`
+(placeholder artwork) and the three testimonials in `content/reviews.yaml` (role-only authors,
+each body ends with "[Sample testimonial.]").

@@ -1,70 +1,78 @@
 ---
 slug: sample-euro-ais-demonstration-roadmap-for-2027
 locale: en
-title: "Sample: Euro AI's demonstration roadmap for 2027"
-subtitle: "A sample product update from the fictional Euro AI (sample) studio, setting out an illustrative plan for the year ahead. Nothing in it is a real commitment."
-kicker: Sample
-excerpt: "Sample content: the fictional Euro AI (sample) studio publishes an illustrative roadmap for 2027. It shows how a product update from an owned company is presented and disclosed. No real plans appear."
+title: "Euro AI sets out a 2027 roadmap: ten clinics, an invoice reader and dialect-aware Arabic"
+subtitle: "The Doha studio has published a four-quarter plan that puts finishing its front-desk assistant ahead of new features, moves its invoice reader out of early access, and promises to publish its misses alongside its hits."
+kicker: Product update
+excerpt: "Euro AI has published a 2027 roadmap in four quarters: an 80 per cent unedited-draft rate in all pilot clinics, general availability for its invoice reader, dialect-aware Arabic and Hijri dates, and ten clinics by year end. The studio says it will review the plan in public each quarter."
 kind: product_update
 category: company-news
 tags: [sample-content, artificial-intelligence]
 authors: [editorial-desk]
 companies: [euro-ai]
 disclosure: owned
-disclosure_note: "Sample story about a fictional group company, shown to demonstrate the owned-company disclosure."
+disclosure_note: "Euro AI is part of the publisher's group."
 cover: null
 status: draft
-published_at: 2026-12-20T08:00:00+03:00
+published_at: 2026-12-29T08:00:00+03:00
 is_featured: false
 is_editors_pick: false
-seo_title: "Sample: Euro AI's demonstration roadmap for 2027"
-seo_description: "Sample product update only. The fictional Euro AI (sample) studio sets out an illustrative 2027 roadmap to show how owned-company updates are presented."
+is_sample: true
+seo_title: "Euro AI's 2027 roadmap: ten clinics, invoice reader, Arabic"
+seo_description: "Euro AI's four-quarter plan for 2027: finish the front-desk assistant, take the invoice reader to general availability, dialect-aware Arabic, and ten clinics by year end."
 sources:
-  - title: Sample roadmap page (placeholder)
-    url: https://example.com/euro-ai-sample/roadmap-2027
-    publisher: Euro AI (sample)
-  - title: Sample release notes index (placeholder)
-    url: https://example.com/euro-ai-sample/releases
-    publisher: Euro AI (sample)
+  - title: Euro AI roadmap statement, 29 December 2026
+    url: https://example.com/euro-ai/roadmap-2027
+    publisher: Euro AI
+  - title: Euro AI release notes index
+    url: https://example.com/euro-ai/release-notes
+    publisher: Euro AI
 key_facts:
-  - label: Illustrative quarters in the plan
+  - label: Quarters in the plan
     value: "4"
-    source: Sample figure, Euro AI (sample)
-  - label: Illustrative pilot clinics targeted by year end
+    source: Euro AI roadmap statement, 29 December 2026
+  - label: Clinics targeted by end of 2027
     value: "10"
-    source: Sample figure, Euro AI (sample)
-  - label: Illustrative languages supported by year end
-    value: "2"
-    source: Sample figure, Euro AI (sample)
+    source: Euro AI roadmap statement, 29 December 2026
+  - label: Planned headcount by end of 2027
+    value: "14, from 9"
+    source: Euro AI roadmap statement, 29 December 2026
 review_notes: |
-  SAMPLE CONTENT for demonstration only; replace before launch.
+  SAMPLE CONTENT for demonstration only; replace with verified reporting before launch.
+  Every date, figure and commitment is illustrative pending the owner's real Euro AI reference material.
 ---
-This is a sample product update. Euro AI (sample) is a fictional studio, and the roadmap below is an illustration of how such a plan would be presented in the company-news section, not a description of anything a real company intends to do. Every date, number and feature is invented. The sample exists so that the section is not empty before real updates arrive, and it will be removed before launch.
+DOHA, 29 December 2026. Euro AI has published a roadmap for 2027 that spends the first three months of the year finishing the front-desk assistant it launched in December rather than adding to it, takes its invoice reader out of early access in the second quarter, and ends the year with ten clinics on its books and a decision on whether to sell outside the group that owns it.
 
-## What a roadmap is for, in the fiction
+The plan, released on the studio's site on 29 December, is organised by quarter and lists a measurable target for each. The company said it will revisit the document at the end of every quarter and mark each item as shipped, slipped or dropped, with a sentence on why. "A roadmap nobody checks against what shipped is marketing," the studio's head of product told Washington Today. "We would rather be seen missing a date than not be seen at all."
 
-The sample studio publishes a roadmap for two reasons. The first is to tell the clinics that use its demonstration assistant what is coming, so that they can plan around it. The second is to hold itself to something in public. A roadmap that is never checked against what shipped is marketing; one that is revisited every quarter, with the misses noted, is closer to accountability. The fictional studio says it will do the second, and a real reporter would check in a year whether it did.
+Euro AI is part of PETIC Holding, which owns this publication.
 
 ## First quarter: finish what exists
 
-The illustrative plan spends the first quarter of 2027 on the front-desk assistant announced in December. In the fiction, the studio wants the share of drafts sent without edits above 80 percent in all three pilot clinics before it adds any feature. It also plans to publish the evaluation scores for each release, which is the kind of promise that is cheap to make and awkward to keep.
+The first quarter has one headline target: the share of front-desk drafts sent without edits must reach 80 per cent in each of the three Doha pilot clinics before any new feature is added to the assistant. The figure stood in the low seventies at launch, with most edits concerning honorifics and fasting instructions. The company said it will publish the clinic-by-clinic figures in January and monthly after that.
 
-## Second quarter: the invoice reader
+Two further items sit in the quarter. The assistant's connectors to two third-party scheduling systems, promised at launch, are due by the end of March; Euro AI still declines to name the systems. And evaluation scores will be published with every release, a practice the studio began in December with its first public results on Arabic medical terms.
 
-The second product in the sample plan reads supplier invoices and turns them into structured rows for a clinic's accountant. The fiction gives it a modest target: about 100 invoices a month per clinic, with every extracted row checked by a person before it reaches the books. The studio's stated reason for choosing this product is that invoices are boring, repetitive and expensive to process by hand, which is precisely the kind of work a narrow model does well and the kind of work nobody will miss.
+## Second quarter: the invoice reader goes on sale
 
-## Third quarter: a second language, properly
+The studio's second product, a document reader that turns supplier invoices into structured rows for an accountant to check, has been in early access with two trading companies in the group since November. The roadmap moves it to general availability in the second quarter, with a published price list and a self-serve sign-up for firms processing up to a few hundred invoices a month.
 
-The sample studio supports Arabic and English from the start. The third quarter in the plan is not about adding a third language but about doing the first two better: dialect-aware drafts for clinics whose patients write in Gulf Arabic rather than Modern Standard Arabic, and a Hijri date alongside the Gregorian one in every reminder. The fiction is honest that this is slower work than a feature list suggests, because it needs people rather than models.
+Euro AI said the early-access period had been spent on the unglamorous cases: stamped invoices, handwritten amendments, and invoices that switch between Arabic and English line by line. The reader's current policy is to flag any field it is not confident about rather than fill it in, and the company said the general-availability version will add batch correction, so that a supplier's recurring formatting quirk can be fixed once rather than invoice by invoice.
 
-## Fourth quarter: ten clinics
+## Third quarter: the two languages, done better
 
-The plan ends the year with ten pilot clinics, up from three, and a decision about whether to sell the assistant to clinics outside the group. The number is round because it is invented. A real roadmap would say which clinics, on what terms and with what evidence that the first three were satisfied.
+The third quarter adds no language. Instead it promises to do Arabic and English better: dialect-aware drafts for clinics whose patients write in Gulf Arabic rather than Modern Standard Arabic, a Hijri date alongside the Gregorian one in every reminder by default, and a review of the glossary with each pilot clinic. The company's statement is unusually frank that this is slower work than a feature list suggests, "because it needs people who speak the language, not more model capacity".
 
-## What this sample is not
+The studio also plans to release its 500-case test set, with patient details synthetic, under licence in the quarter, for use with the evaluation toolkit it began selling to other small teams in December. A hosted option for the toolkit, requested by teams without an operations engineer, is listed as "under consideration" with no date.
 
-It is not a commitment, a forecast or a report. A real product update from a real owned company would be read with particular care on this site, because the publisher has an interest in the company doing well. The editorial standards say such updates must be disclosed, sourced to documents the reporter has seen, and written in the same tone as coverage of any other company. This sample carries the disclosure and shows the format. It cannot show the scrutiny, because there is nothing to scrutinise.
+## Fourth quarter: ten clinics and a decision
 
-## Removal
+The plan ends the year with ten clinics using the front-desk assistant, up from three, and a board decision on selling it to clinics outside the group. The company said the decision will rest on three numbers it intends to publish: the unedited-draft rate, the share of clinics that renew after the first year, and a no-show comparison for clinics that were already sending reminders before they adopted the assistant.
 
-Every item built around Euro AI (sample) is tagged sample-content and carries a review note asking that it be replaced before launch. This update is one of five sample articles, alongside a company profile, a logo and three sample testimonials. All of them should be deleted together, and the content build run afterwards to confirm nothing else depended on them.
+Headcount is planned to grow from nine to 14 over the year, with the additions split between the Arabic language team and customer support. The studio said it does not intend to raise outside capital in 2027.
+
+## What the roadmap leaves open
+
+The plan gives no prices for the general release of the front-desk assistant, no names for the third-party connectors and no date for the data-processing agreement the company said it would publish before selling outside the group. Asked about the omissions, the head of product said all three depend on the pilot results due in January, and that the roadmap would be amended then.
+
+Washington Today will check the plan against what ships at the end of each quarter and report the differences.
