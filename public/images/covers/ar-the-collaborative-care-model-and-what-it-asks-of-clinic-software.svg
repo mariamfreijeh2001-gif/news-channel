@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" direction="rtl" role="img" aria-label="تقنيات الرعاية الصحية">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#11473a"/>
+      <stop offset="1" stop-color="#1f7a5c"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <circle cx="374" cy="293" r="112" fill="none" stroke="#ffffff" stroke-opacity="0.200" stroke-width="4"/><circle cx="374" cy="293" r="224" fill="none" stroke="#ffffff" stroke-opacity="0.182" stroke-width="3"/><circle cx="374" cy="293" r="336" fill="none" stroke="#ffffff" stroke-opacity="0.164" stroke-width="3"/><circle cx="374" cy="293" r="448" fill="none" stroke="#ffffff" stroke-opacity="0.146" stroke-width="3"/><circle cx="374" cy="293" r="560" fill="none" stroke="#ffffff" stroke-opacity="0.128" stroke-width="3"/><circle cx="374" cy="293" r="672" fill="none" stroke="#ffffff" stroke-opacity="0.110" stroke-width="3"/><circle cx="374" cy="293" r="784" fill="none" stroke="#ffffff" stroke-opacity="0.092" stroke-width="3"/><circle cx="374" cy="293" r="56" fill="#ffffff" fill-opacity="0.16"/>
+  <rect x="1588" y="0" width="12" height="900" fill="#8a1538"/>
+  <text x="1516" y="86" font-family="Arial, Helvetica, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="28" font-weight="700" fill="#ffffff" fill-opacity="0.7" text-anchor="start">تقنيات الرعاية الصحية</text>
+  <text x="84" y="86" font-family="Arial, Helvetica, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="24" font-weight="600" fill="#ffffff" fill-opacity="0.7" text-anchor="end">واشنطن توداي</text>
+</svg>
