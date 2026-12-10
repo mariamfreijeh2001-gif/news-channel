@@ -1,5 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="480" height="96" viewBox="0 0 480 96" role="img" aria-label="واشنطن توداي" direction="rtl">
   <title>واشنطن توداي</title>
-  <rect x="472" y="12" width="8" height="72" fill="#8a1538"/>
-  <text x="454" y="64" text-anchor="end" font-family="'Noto Kufi Arabic', 'Noto Naskh Arabic', serif" font-size="52" font-weight="600" fill="#121212">واشنطن توداي</text>
+  <rect x="408" y="12" width="72" height="72" fill="#8a1538"/>
+  <text x="444" y="70" text-anchor="middle" font-family="'Instrument Sans', 'Helvetica Neue', Arial, sans-serif" font-size="38" font-weight="700" letter-spacing="-2.5" fill="#ffffff">WT</text>
+  <text x="388" y="66" text-anchor="end" direction="rtl" font-family="'Noto Kufi Arabic', 'Tajawal', sans-serif" font-size="48" font-weight="700" fill="#111111">واشنطن <tspan fill="#8a1538">توداي</tspan></text>
 </svg>

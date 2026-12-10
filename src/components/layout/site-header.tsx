@@ -1,68 +1,113 @@
 import { getLocale, getTranslations } from 'next-intl/server';
+import { Search } from 'lucide-react';
 import { Link } from '@/i18n/navigation';
-import type { Locale, MenuItem, SiteSettings } from '@/lib/content/types';
+import type { ArticleSummary, Locale, MenuItem, SiteSettings } from '@/lib/content/types';
 import { formatDate } from '@/lib/utils';
 import { LanguageSwitch } from './language-switch';
 import { MobileMenu } from './mobile-menu';
+import { NavLinks } from './nav-links';
 import { SearchForm } from './search-form';
+import { Ticker } from './ticker';
 import { Wordmark } from './wordmark';
 
-export async function SiteHeader({ settings, menu }: { settings: SiteSettings; menu: MenuItem[] }) {
+/**
+ * Site header in three rows: a dark utility bar (date, edition, trending
+ * ticker, language, newsletter, subscribe), the white brand row (logo and
+ * search) and the sticky section navigation.
+ */
+export async function SiteHeader({
+  settings,
+  menu,
+  latest = [],
+}: {
+  settings: SiteSettings;
+  menu: MenuItem[];
+  latest?: ArticleSummary[];
+}) {
   const locale = (await getLocale()) as Locale;
   const t = await getTranslations('site');
   const name = locale === 'ar' ? settings.nameAr : settings.name;
   const tagline = locale === 'ar' ? settings.taglineAr : settings.tagline;
-  const today = formatDate(new Date(), locale, 'masthead');
+  const now = new Date();
+  const today = formatDate(now, locale, 'masthead');
+  const edition = locale === 'ar' ? t('edition') : settings.edition;
 
   return (
-    <header className="bg-paper">
-      {/* Top bar: date, edition, utilities */}
-      <div className="container-site flex items-center justify-between gap-4 border-b border-rule py-2 font-sans text-meta text-muted">
-        <div className="flex items-center gap-3">
-          <time dateTime={new Date().toISOString().slice(0, 10)}>{today}</time>
-          <span className="hidden sm:inline" aria-hidden="true">
-            ·
-          </span>
-          <span className="hidden sm:inline">{locale === 'ar' ? 'طبعة الدوحة' : settings.edition}</span>
+    <>
+      <header className="bg-paper">
+        {/* Row 1: utility bar */}
+        <div className="on-dark bg-header text-white">
+          <div className="container-site flex h-9 items-center gap-4 font-sans text-xs">
+            <div className="flex flex-none items-center gap-2 text-white/75">
+              <time dateTime={now.toISOString().slice(0, 10)} className="whitespace-nowrap">
+                {today}
+              </time>
+              <span className="hidden text-white/30 lg:inline" aria-hidden="true">
+                |
+              </span>
+              <span className="hidden whitespace-nowrap lg:inline">{edition}</span>
+            </div>
+            <div className="hidden min-w-0 flex-1 md:flex">
+              <Ticker items={latest} label={t('trending')} />
+            </div>
+            <div className="ms-auto flex flex-none items-center gap-3 sm:gap-4">
+              <LanguageSwitch className="text-xs text-white hover:text-accent-soft" />
+              <Link
+                href="/newsletter"
+                className="hidden font-medium text-white/80 hover:text-white sm:inline"
+              >
+                {t('newsletter')}
+              </Link>
+              <Link
+                href="/newsletter"
+                className="bg-accent px-2.5 py-1 font-bold text-white hover:bg-accent-deep"
+              >
+                {t('subscribe')}
+              </Link>
+            </div>
+          </div>
         </div>
-        <div className="flex items-center gap-4">
-          <LanguageSwitch />
-          <Link href="/newsletter" className="hidden text-ink hover:text-accent sm:inline">
-            {t('newsletter')}
-          </Link>
+
+        {/* Row 2: brand */}
+        <div className="container-site flex items-center justify-between gap-6 py-3 md:py-4">
+          <div className="min-w-0">
+            <Link href="/" className="inline-block" aria-label={name}>
+              <Wordmark locale={locale} name={name} />
+            </Link>
+            <p className="mt-1 hidden font-sans text-meta text-muted lg:block">{tagline}</p>
+          </div>
+          <div className="hidden md:block">
+            <SearchForm placeholder={t('searchPlaceholder')} label={t('search')} />
+          </div>
+        </div>
+      </header>
+
+      {/* Row 3: sticky section navigation. Kept outside <header> because a
+          sticky element only sticks within its parent's box. */}
+      <nav
+        aria-label={t('sections')}
+        className="sticky top-0 z-40 border-y border-rule-strong bg-paper"
+      >
+        <div className="container-site flex items-center gap-3">
+          <MobileMenu
+            items={menu}
+            label={t('menu')}
+            close={t('close')}
+            searchPlaceholder={t('searchPlaceholder')}
+            searchLabel={t('search')}
+            subscribe={t('subscribe')}
+            newsletter={t('newsletter')}
+          />
+          <NavLinks items={menu} />
           <Link
-            href="/newsletter"
-            className="bg-ink px-3 py-1 font-semibold text-paper hover:bg-accent"
+            href="/search"
+            className="-me-2 flex-none p-2 text-ink hover:text-accent md:hidden"
+            aria-label={t('search')}
           >
-            {t('subscribe')}
+            <Search className="h-4 w-4" aria-hidden="true" />
           </Link>
-        </div>
-      </div>
-
-      {/* Masthead */}
-      <div className="container-site py-6 text-center md:py-8">
-        <Link href="/" className="inline-block" aria-label={name}>
-          <Wordmark locale={locale} name={name} />
-        </Link>
-        <p className="mt-2 font-serif text-base italic text-muted">{tagline}</p>
-      </div>
-
-      {/* Navigation */}
-      <nav aria-label={t('sections')} className="border-y border-ink">
-        <div className="container-site flex items-center gap-2">
-          <MobileMenu items={menu} label={t('menu')} close={t('close')} />
-          <ul className="hidden min-w-0 flex-1 flex-wrap items-center justify-center gap-x-4 gap-y-0 py-1.5 font-sans text-[0.75rem] font-semibold uppercase tracking-[0.06em] md:flex xl:gap-x-5 xl:text-[0.8125rem] xl:tracking-kicker">
-            {menu.map((item) => (
-              <li key={item.href} className="shrink-0">
-                <Link href={item.href} className="headline-link inline-block whitespace-nowrap py-1.5">
-                  {locale === 'ar' ? item.labelAr || item.label : item.label}
-                </Link>
-              </li>
-            ))}
-          </ul>
-          <SearchForm placeholder={t('searchPlaceholder')} label={t('search')} />
         </div>
       </nav>
-    </header>
+    </>
   );
 }

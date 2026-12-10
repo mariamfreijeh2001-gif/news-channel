@@ -1,8 +1,15 @@
 'use client';
 import { useLocale } from 'next-intl';
 import { usePathname, Link } from '@/i18n/navigation';
+import { cn } from '@/lib/utils';
 
-export function LanguageSwitch({ hrefOverride }: { hrefOverride?: string }) {
+export function LanguageSwitch({
+  hrefOverride,
+  className,
+}: {
+  hrefOverride?: string;
+  className?: string;
+}) {
   const locale = useLocale();
   const pathname = usePathname();
   const target = locale === 'ar' ? 'en' : 'ar';
@@ -12,7 +19,8 @@ export function LanguageSwitch({ hrefOverride }: { hrefOverride?: string }) {
       locale={target}
       hrefLang={target}
       lang={target}
-      className="font-sans text-meta font-semibold text-ink hover:text-accent"
+      dir={target === 'ar' ? 'rtl' : 'ltr'}
+      className={cn('font-sans text-meta font-semibold text-ink hover:text-accent', className)}
       style={{ fontFamily: target === 'ar' ? 'var(--font-arabic-sans)' : 'var(--font-sans)' }}
     >
       {target === 'ar' ? 'العربية' : 'English'}

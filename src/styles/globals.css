@@ -2,22 +2,26 @@
 
 /* ---------------------------------------------------------------------------
    Washington Today design tokens
-   A newspaper-inspired system: ink on paper, one maroon accent, hairline
-   rules instead of cards, a serif for editorial voice and a grotesque for
-   wayfinding. Arabic swaps the families and enlarges the text slightly.
+   A news-portal system: ink on white, one maroon accent, a red "live" tone
+   for breaking/trending labels, a near-black header and footer, hairline
+   rules instead of cards. Headlines are set in a bold grotesque; the serif
+   is kept for article body text. Arabic swaps the families (kufi for
+   headlines, naskh for body) and enlarges the text slightly.
 --------------------------------------------------------------------------- */
 @theme {
-  --color-paper: #f7f5f0;
-  --color-paper-deep: #efece4;
+  --color-paper: #ffffff;
+  --color-paper-deep: #f4f4f5;
   --color-surface: #ffffff;
-  --color-ink: #121212;
-  --color-ink-soft: #3a3a3a;
-  --color-muted: #6b6760;
-  --color-rule: #d9d5ce;
-  --color-rule-strong: #b9b3a8;
+  --color-ink: #111111;
+  --color-ink-soft: #333333;
+  --color-muted: #63636b;
+  --color-rule: #e4e4e7;
+  --color-rule-strong: #c8c8cc;
   --color-accent: #8a1538;
   --color-accent-deep: #6a0f2b;
-  --color-accent-soft: #f3e4e9;
+  --color-accent-soft: #f6e7ec;
+  --color-live: #c8102e;
+  --color-header: #0b0f19;
   --color-data: #1f4e79;
   --color-success: #1f6b45;
   --color-warning: #8a5a00;
@@ -101,6 +105,10 @@
   html[dir='rtl'] .tracking-kicker {
     letter-spacing: 0;
   }
+  html[dir='rtl'] .font-display {
+    font-family: var(--font-arabic-sans);
+    letter-spacing: 0;
+  }
 }
 
 @utility font-serif {
@@ -108,6 +116,12 @@
 }
 @utility font-sans {
   font-family: var(--font-sans);
+}
+/* Headline sans: bold grotesque with tight tracking (kufi in Arabic). */
+@utility font-display {
+  font-family: var(--font-sans);
+  font-weight: 700;
+  letter-spacing: -0.01em;
 }
 @utility tracking-kicker {
   letter-spacing: 0.08em;
@@ -313,6 +327,124 @@
     height: 0;
   }
 
+  /* Section navigation: uppercase bold links with a 3px accent underline on
+     hover and on the current section. */
+  .nav-link {
+    position: relative;
+    display: inline-block;
+    padding-block: 0.75rem;
+    font-family: var(--font-sans);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    white-space: nowrap;
+    color: var(--color-ink);
+    text-decoration: none;
+  }
+  html[dir='rtl'] .nav-link {
+    font-family: var(--font-arabic-sans);
+    letter-spacing: 0;
+    font-size: 0.8125rem;
+  }
+  .nav-link::after {
+    content: '';
+    position: absolute;
+    inset-inline: 0;
+    bottom: -1px;
+    height: 3px;
+    background: var(--color-accent);
+    transform: scaleY(0);
+    transform-origin: bottom;
+    transition: transform 120ms ease-out;
+  }
+  .nav-link:hover {
+    color: var(--color-accent);
+  }
+  .nav-link:hover::after,
+  .nav-link[aria-current='page']::after {
+    transform: scaleY(1);
+  }
+  .nav-link[aria-current='page'] {
+    color: var(--color-accent);
+  }
+
+  /* Trending ticker: a marquee of the latest headlines. The list is rendered
+     twice so a -50% translate loops seamlessly; RTL animates the other way. */
+  .ticker {
+    display: flex;
+    align-items: center;
+    min-width: 0;
+    overflow: hidden;
+  }
+  .ticker-viewport {
+    flex: 1 1 auto;
+    min-width: 0;
+    overflow: hidden;
+    mask-image: linear-gradient(to right, transparent, #000 1.5rem, #000 calc(100% - 1.5rem), transparent);
+  }
+  .ticker-track {
+    display: flex;
+    width: max-content;
+    animation: ticker-ltr 60s linear infinite;
+  }
+  html[dir='rtl'] .ticker-track {
+    animation-name: ticker-rtl;
+  }
+  .ticker:hover .ticker-track,
+  .ticker:focus-within .ticker-track {
+    animation-play-state: paused;
+  }
+  .ticker-item {
+    display: inline-flex;
+    align-items: center;
+    white-space: nowrap;
+    padding-inline-end: 1.5rem;
+  }
+  .ticker-item::before {
+    content: '';
+    display: inline-block;
+    width: 5px;
+    height: 5px;
+    border-radius: 999px;
+    background: var(--color-live);
+    margin-inline-end: 0.75rem;
+    flex: none;
+  }
+  @keyframes ticker-ltr {
+    from {
+      transform: translateX(0);
+    }
+    to {
+      transform: translateX(-50%);
+    }
+  }
+  @keyframes ticker-rtl {
+    from {
+      transform: translateX(0);
+    }
+    to {
+      transform: translateX(50%);
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .ticker-viewport {
+      mask-image: none;
+    }
+    .ticker-track {
+      animation: none;
+      width: auto;
+    }
+    .ticker-item:not(:first-child) {
+      display: none;
+    }
+    .ticker-item {
+      overflow: hidden;
+      text-overflow: ellipsis;
+      max-width: 100%;
+    }
+  }
+
   /* Reading progress bar */
   .reading-progress {
     position: fixed;
@@ -346,4 +478,30 @@
       font-size: 11pt;
     }
   }
+}
+
+/* ---------------------------------------------------------------------------
+   Dark surfaces (header utility bar, footer). Unlayered so they win over the
+   utility classes used inside shared components such as the newsletter form.
+--------------------------------------------------------------------------- */
+.on-dark input {
+  color: #ffffff;
+}
+.on-dark input::placeholder {
+  color: #a1a1aa;
+}
+.on-dark .border-ink {
+  border-color: rgba(255, 255, 255, 0.35);
+}
+.on-dark .text-accent {
+  color: var(--color-accent-soft);
+}
+.on-dark .text-accent:hover {
+  color: #ffffff;
+}
+.on-dark .text-success {
+  color: #86efac;
+}
+.on-dark .text-danger {
+  color: #fca5a5;
 }
