@@ -863,7 +863,7 @@ The calendar's original soft-launch date of Tuesday 8 December 2026 is two days 
 |---|---|---|---|
 | Types | `npm run typecheck` | Whole project | 0 errors |
 | Lint | `npm run lint` | ESLint, Next rules | 0 problems |
-| Content build | `npm run content:build` | Zod validation and editorial rules over all content; covers; bundle; seed SQL | 24 articles, 7 companies plus one clearly labelled sample profile (sample content to be replaced), 2 authors, 8 pages, 3 newsletters, 0 reviews (28 articles and 16 pages after the Arabic drafts were added later the same day) |
+| Content build | `npm run content:build` | Zod validation and editorial rules over all content; covers; bundle; seed SQL | 40 articles (34 English, 6 Arabic; 24 real drafts and 10 labelled sample items including 3 scored reviews), 7 companies plus one clearly labelled sample profile (sample content to be replaced), 2 authors, 16 pages, 3 newsletters, 3 sample testimonials (counts as of 10 December 2026, after the news-portal restyle) |
 | Unit tests | `npm run test` | `tests/unit/home.test.ts` (homepage builder), `request.test.ts` (spam heuristics, in-memory rate limiter, referrer parsing), `seed.test.ts` (bundle integrity, owned share per month), `utils.test.ts` | 26 tests in 4 files passed |
 | End-to-end | `npm run test:e2e` | `tests/e2e/smoke.spec.ts`: 7 smoke tests over the public site in seed mode on port 3100 (`playwright.config.ts`) | 7 passed |
 | Build | `npm run build` | Production build | 42 pages |
