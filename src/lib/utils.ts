@@ -79,3 +79,62 @@ export function slugify(input: string): string {
 export function readingTimeLabel(minutes: number, locale: Locale): string {
   return locale === 'ar' ? `${minutes} دقائق قراءة` : `${minutes} min read`;
 }
+
+const relativeFormatters = new Map<string, Intl.RelativeTimeFormat>();
+function relativeFormatter(locale: Locale) {
+  let f = relativeFormatters.get(locale);
+  if (!f) {
+    f = new Intl.RelativeTimeFormat(locale === 'ar' ? 'ar' : 'en-GB', { numeric: 'auto', style: 'long' });
+    relativeFormatters.set(locale, f);
+  }
+  return f;
+}
+
+/**
+ * Newsroom-style timestamp: "3 hours ago" / "منذ ٣ ساعات" for anything in the
+ * last seven days, otherwise the short date. Future-dated (scheduled) items
+ * also fall back to the date so the homepage never says "in 2 days".
+ */
+export function relativeTime(iso: string | Date, locale: Locale, now: Date = new Date()): string {
+  const d = typeof iso === 'string' ? new Date(iso) : iso;
+  const ms = now.getTime() - d.getTime();
+  if (Number.isNaN(ms)) return '';
+  const minutes = Math.round(ms / 60_000);
+  if (ms < 0 || minutes >= 7 * 24 * 60) return formatDate(d, locale, 'short');
+  const rtf = relativeFormatter(locale);
+  if (minutes < 1) return locale === 'ar' ? 'الآن' : 'Just now';
+  if (minutes < 60) return rtf.format(-minutes, 'minute');
+  const hours = Math.round(minutes / 60);
+  if (hours < 24) return rtf.format(-hours, 'hour');
+  const days = Math.round(hours / 24);
+  return rtf.format(-days, 'day');
+}
+
+/** Review score as it appears in a badge: one decimal, Latin digits in both editions. */
+export function formatScore(score: number | null | undefined): string | null {
+  if (score == null || Number.isNaN(score)) return null;
+  const clamped = Math.min(10, Math.max(0, score));
+  return clamped.toFixed(1);
+}
+
+/** First letter of a name for avatar placeholders. */
+export function initial(name: string | null | undefined): string {
+  const trimmed = (name ?? '').trim();
+  return trimmed ? Array.from(trimmed)[0]!.toUpperCase() : '·';
+}
+
+/**
+ * Removes repeated articles (by id) while keeping the first occurrence's order.
+ * Stops after `limit` items so later blocks can still use what was not taken;
+ * every item returned is added to `seen`.
+ */
+export function uniqueArticles<T extends { id: string }>(items: (T | null | undefined)[], seen: Set<string> = new Set(), limit = Infinity): T[] {
+  const out: T[] = [];
+  for (const a of items) {
+    if (out.length >= limit) break;
+    if (!a || seen.has(a.id)) continue;
+    seen.add(a.id);
+    out.push(a);
+  }
+  return out;
+}

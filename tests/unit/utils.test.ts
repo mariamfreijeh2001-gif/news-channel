@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { absoluteUrl, articlePath, localePath, pick, slugify, truncate, stripHtml } from '@/lib/utils';
+import { absoluteUrl, articlePath, formatScore, localePath, pick, relativeTime, slugify, truncate, stripHtml, uniqueArticles } from '@/lib/utils';
 
 describe('locale paths', () => {
   it('leaves English unprefixed and prefixes Arabic', () => {
@@ -41,5 +41,35 @@ describe('text helpers', () => {
   });
   it('strips tags and collapses whitespace', () => {
     expect(stripHtml('<p>Hello <b>world</b></p>\n<p>again</p>')).toBe('Hello world again');
+  });
+});
+
+describe('relativeTime', () => {
+  const now = new Date('2026-12-10T12:00:00Z');
+  it('speaks in hours and days within a week', () => {
+    expect(relativeTime('2026-12-10T09:00:00Z', 'en', now)).toBe('3 hours ago');
+    expect(relativeTime('2026-12-10T11:50:00Z', 'en', now)).toBe('10 minutes ago');
+    expect(relativeTime('2026-12-08T12:00:00Z', 'en', now)).toBe('2 days ago');
+    expect(relativeTime('2026-12-10T09:00:00Z', 'ar', now)).toContain('ساعات');
+  });
+  it('falls back to the short date when older than a week or in the future', () => {
+    expect(relativeTime('2026-11-20T12:00:00Z', 'en', now)).toBe('20 Nov 2026');
+    expect(relativeTime('2026-12-20T12:00:00Z', 'en', now)).toBe('20 Dec 2026');
+  });
+  it('formats review scores with one decimal', () => {
+    expect(formatScore(8.5)).toBe('8.5');
+    expect(formatScore(9)).toBe('9.0');
+    expect(formatScore(null)).toBeNull();
+    expect(formatScore(12)).toBe('10.0');
+  });
+});
+
+describe('uniqueArticles', () => {
+  it('de-duplicates, honours the limit and only marks taken items as seen', () => {
+    const seen = new Set<string>(['a']);
+    const items = [{ id: 'a' }, { id: 'b' }, { id: 'b' }, { id: 'c' }, { id: 'd' }];
+    expect(uniqueArticles(items, seen, 2).map((x) => x.id)).toEqual(['b', 'c']);
+    expect(seen.has('d')).toBe(false);
+    expect(uniqueArticles(items, seen).map((x) => x.id)).toEqual(['d']);
   });
 });
