@@ -82,6 +82,10 @@ function summaryFromView(r: Row): ArticleSummary {
     tags: (r.tags ?? []).map((t: Row) => ({ slug: t.slug, name: t.name, nameAr: t.name_ar })),
     companies: (r.companies ?? []).map((c: Row) => ({ slug: c.slug, name: c.name, isAffiliated: c.is_affiliated })),
     viewCount: Number(r.view_count ?? 0),
+    // numeric(3,1) arrives as a string from PostgREST.
+    reviewScore: r.review_score == null ? null : Number(r.review_score),
+    reviewVerdict: r.review_verdict ?? null,
+    isSample: Boolean(r.is_sample),
   };
 }
 
@@ -210,7 +214,7 @@ export class SupabaseRepository implements ContentRepository {
   private async hydrate(row: Row): Promise<Article> {
     const summary = summaryFromView(row);
     const [{ data: full }, { data: corrections }, { data: siblings }, { data: curated }] = await Promise.all([
-      this.client.from('articles').select('body_html, word_count, seo_title, seo_description, canonical_url, noindex, sources, key_facts, last_corrected_at, og:media!articles_og_media_id_fkey(url)').eq('id', row.id).single(),
+      this.client.from('articles').select('body_html, word_count, seo_title, seo_description, canonical_url, noindex, sources, key_facts, last_corrected_at, review_pros, review_cons, og:media!articles_og_media_id_fkey(url)').eq('id', row.id).single(),
       this.client.from('corrections').select('note, note_ar, corrected_at').eq('article_id', row.id).order('corrected_at', { ascending: false }),
       this.client.from('published_articles').select('locale, slug').eq('translation_group_id', row.translation_group_id).neq('id', row.id),
       this.client.from('article_related').select('related_id, position').eq('article_id', row.id).order('position'),
@@ -236,6 +240,8 @@ export class SupabaseRepository implements ContentRepository {
       canonicalUrl: full?.canonical_url,
       noindex: full?.noindex ?? false,
       lastCorrectedAt: full?.last_corrected_at,
+      reviewPros: Array.isArray(full?.review_pros) ? (full.review_pros as string[]) : [],
+      reviewCons: Array.isArray(full?.review_cons) ? (full.review_cons as string[]) : [],
       corrections: (corrections ?? []).map((c: Row) => ({ note: c.note, noteAr: c.note_ar, correctedAt: c.corrected_at })),
       translations: (siblings ?? []).map((s: Row) => ({ locale: s.locale, slug: s.slug })),
       related,

@@ -1,11 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1067" viewBox="0 0 1600 1067" direction="ltr">
-  <rect width="1600" height="1067" fill="#f7f5f0"/>
-  <line x1="374" y1="0" x2="374" y2="1067" stroke="#d9d5ce" stroke-width="1"/><line x1="666" y1="0" x2="666" y2="1067" stroke="#d9d5ce" stroke-width="1"/><line x1="619" y1="0" x2="619" y2="1067" stroke="#d9d5ce" stroke-width="1"/><line x1="1122" y1="0" x2="1122" y2="1067" stroke="#d9d5ce" stroke-width="1"/>
-  <line x1="120" y1="360" x2="1480" y2="360" stroke="#121212" stroke-width="2"/>
-  <rect x="1220" y="261" width="75" height="75" fill="#8a1538"/>
-  <rect x="64" y="0" width="14" height="1067" fill="#8a1538"/>
-  <text x="120" y="150" font-family="'Instrument Sans', 'Helvetica Neue', Arial, sans-serif" font-size="32" letter-spacing="3" fill="#8a1538" text-anchor="start">EXPLAINER</text>
-  <text x="120" y="760" font-family="'Newsreader', 'Iowan Old Style', Georgia, serif" font-size="420" font-weight="500" fill="#121212" text-anchor="start">N</text>
-  <text x="120" y="957" font-family="'Instrument Sans', 'Helvetica Neue', Arial, sans-serif" font-size="30" fill="#6b6760" text-anchor="start">Healthcare Technology</text>
-  <text x="1480" y="957" font-family="'Newsreader', 'Iowan Old Style', Georgia, serif" font-size="40" font-weight="600" fill="#121212" text-anchor="end">Washington Today</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" direction="ltr" role="img" aria-label="Healthcare Technology">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#11473a"/>
+      <stop offset="1" stop-color="#1f7a5c"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <circle cx="881" cy="410" r="109" fill="none" stroke="#ffffff" stroke-opacity="0.200" stroke-width="4"/><circle cx="881" cy="410" r="218" fill="none" stroke="#ffffff" stroke-opacity="0.182" stroke-width="3"/><circle cx="881" cy="410" r="327" fill="none" stroke="#ffffff" stroke-opacity="0.164" stroke-width="3"/><circle cx="881" cy="410" r="436" fill="none" stroke="#ffffff" stroke-opacity="0.146" stroke-width="3"/><circle cx="881" cy="410" r="545" fill="none" stroke="#ffffff" stroke-opacity="0.128" stroke-width="3"/><circle cx="881" cy="410" r="654" fill="none" stroke="#ffffff" stroke-opacity="0.110" stroke-width="3"/><circle cx="881" cy="410" r="763" fill="none" stroke="#ffffff" stroke-opacity="0.092" stroke-width="3"/><circle cx="881" cy="410" r="55" fill="#ffffff" fill-opacity="0.16"/>
+  <rect x="0" y="0" width="12" height="900" fill="#8a1538"/>
+  <text x="84" y="86" font-family="Arial, Helvetica, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="28" font-weight="700" letter-spacing="4" fill="#ffffff" fill-opacity="0.7" text-anchor="start">HEALTHCARE TECHNOLOGY</text>
+  <text x="1516" y="86" font-family="Arial, Helvetica, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="24" font-weight="600" fill="#ffffff" fill-opacity="0.7" text-anchor="end">Washington Today</text>
 </svg>

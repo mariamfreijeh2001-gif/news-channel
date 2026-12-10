@@ -1,11 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1067" viewBox="0 0 1600 1067" direction="rtl">
-  <rect width="1600" height="1067" fill="#f7f5f0"/>
-  <line x1="840" y1="0" x2="840" y2="1067" stroke="#d9d5ce" stroke-width="1"/><line x1="807" y1="0" x2="807" y2="1067" stroke="#d9d5ce" stroke-width="1"/><line x1="765" y1="0" x2="765" y2="1067" stroke="#d9d5ce" stroke-width="1"/><line x1="332" y1="0" x2="332" y2="1067" stroke="#d9d5ce" stroke-width="1"/>
-  <line x1="120" y1="302" x2="1480" y2="302" stroke="#121212" stroke-width="2"/>
-  <rect x="215" y="187" width="91" height="91" fill="#8a1538"/>
-  <rect x="1522" y="0" width="14" height="1067" fill="#8a1538"/>
-  <text x="1480" y="150" font-family="'Noto Kufi Arabic', 'Tajawal', sans-serif" font-size="32" fill="#8a1538" text-anchor="start">دليل الشراء</text>
-  <text x="1480" y="682" font-family="'Noto Naskh Arabic', 'Amiri', serif" font-size="320" font-weight="500" fill="#121212" text-anchor="start">اثنا</text>
-  <text x="1480" y="957" font-family="'Noto Kufi Arabic', 'Tajawal', sans-serif" font-size="30" fill="#6b6760" text-anchor="start">تقنيات الرعاية الصحية</text>
-  <text x="120" y="957" font-family="'Noto Naskh Arabic', 'Amiri', serif" font-size="40" font-weight="600" fill="#121212" text-anchor="end">واشنطن توداي</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" direction="rtl" role="img" aria-label="تقنيات الرعاية الصحية">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#11473a"/>
+      <stop offset="1" stop-color="#1f7a5c"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <circle cx="501" cy="452" r="85" fill="none" stroke="#ffffff" stroke-opacity="0.200" stroke-width="4"/><circle cx="501" cy="452" r="170" fill="none" stroke="#ffffff" stroke-opacity="0.182" stroke-width="3"/><circle cx="501" cy="452" r="255" fill="none" stroke="#ffffff" stroke-opacity="0.164" stroke-width="3"/><circle cx="501" cy="452" r="340" fill="none" stroke="#ffffff" stroke-opacity="0.146" stroke-width="3"/><circle cx="501" cy="452" r="425" fill="none" stroke="#ffffff" stroke-opacity="0.128" stroke-width="3"/><circle cx="501" cy="452" r="510" fill="none" stroke="#ffffff" stroke-opacity="0.110" stroke-width="3"/><circle cx="501" cy="452" r="43" fill="#ffffff" fill-opacity="0.16"/>
+  <rect x="1588" y="0" width="12" height="900" fill="#8a1538"/>
+  <text x="1516" y="86" font-family="Arial, Helvetica, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="28" font-weight="700" fill="#ffffff" fill-opacity="0.7" text-anchor="start">تقنيات الرعاية الصحية</text>
+  <text x="84" y="86" font-family="Arial, Helvetica, 'Liberation Sans', 'DejaVu Sans', sans-serif" font-size="24" font-weight="600" fill="#ffffff" fill-opacity="0.7" text-anchor="end">واشنطن توداي</text>
 </svg>

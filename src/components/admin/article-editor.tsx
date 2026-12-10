@@ -60,6 +60,11 @@ export function ArticleEditor({ article, defaults, options, canPublish, history,
     noindex: article?.noindex ?? false,
     sources: JSON.stringify(article?.sources ?? [], null, 2),
     keyFacts: JSON.stringify(article?.key_facts ?? [], null, 2),
+    reviewScore: article?.review_score == null ? '' : String(article.review_score),
+    reviewVerdict: article?.review_verdict ?? '',
+    reviewPros: ((article?.review_pros as string[] | undefined) ?? []).join('\n'),
+    reviewCons: ((article?.review_cons as string[] | undefined) ?? []).join('\n'),
+    isSample: article?.is_sample ?? false,
     authorIds: article ? [...(article.article_authors as Row[])].sort((a, b) => a.position - b.position).map((a) => a.author_id) : (defaults?.authorIds ?? []),
     tagIds: article ? (article.article_tags as Row[]).map((t) => t.tag_id) : [],
     companyIds: article ? (article.article_companies as Row[]).map((c) => c.company_id) : [],
@@ -121,6 +126,9 @@ export function ArticleEditor({ article, defaults, options, canPublish, history,
   if (sourceCount === 0 && form.kind !== 'opinion') warnings.push('No sources listed. Add at least one primary source before submitting.');
   if (form.kind === 'opinion' && form.disclosure === 'none' && affiliatedChosen) warnings.push('Opinion about an owned company must be disclosed.');
   if (!cover) warnings.push('No cover image. A cover is required for social previews and Google Discover.');
+  if (form.kind === 'review' && !(form.reviewScore ?? '').trim()) warnings.push('A review needs a score out of 10.');
+  if (form.kind === 'review' && !(form.reviewVerdict ?? '').trim()) warnings.push('A review needs a one-line verdict.');
+  if (form.isSample) warnings.push('Marked as sample content: it is labelled on the page and cannot be published.');
   if (form.seoDescription && form.seoDescription.length > 160) warnings.push('Meta description over 160 characters.');
 
   function save(after?: (id: string) => void) {
@@ -288,6 +296,28 @@ export function ArticleEditor({ article, defaults, options, canPublish, history,
           </div>
         </details>
 
+        {form.kind === 'review' ? (
+          <details className="border border-rule p-3" open>
+            <summary className="cursor-pointer text-sm font-semibold">Review score and verdict</summary>
+            <div className="mt-3 grid gap-4 md:grid-cols-3">
+              <Field label="Score (0–10, one decimal)" hint="The reviewer's own; never supplied by the company reviewed.">
+                <input className={input} type="number" min={0} max={10} step={0.1} inputMode="decimal" value={form.reviewScore ?? ''} onChange={(e) => set('reviewScore', e.target.value)} />
+              </Field>
+              <Field label={`Verdict (${(form.reviewVerdict ?? '').length}/140)`} hint="One line shown beside the score.">
+                <input className={input} maxLength={140} value={form.reviewVerdict ?? ''} onChange={(e) => set('reviewVerdict', e.target.value)} dir={dir} />
+              </Field>
+            </div>
+            <div className="mt-3 grid gap-4 md:grid-cols-2">
+              <Field label="Pros (one per line)">
+                <textarea className={input} rows={5} value={form.reviewPros ?? ''} onChange={(e) => set('reviewPros', e.target.value)} dir={dir} />
+              </Field>
+              <Field label="Cons (one per line)">
+                <textarea className={input} rows={5} value={form.reviewCons ?? ''} onChange={(e) => set('reviewCons', e.target.value)} dir={dir} />
+              </Field>
+            </div>
+          </details>
+        ) : null}
+
         <AiPanel
           articleId={form.id || undefined}
           locale={form.locale}
@@ -425,6 +455,7 @@ export function ArticleEditor({ article, defaults, options, canPublish, history,
           <Field label="Disclosure note" hint="Shown to readers in the disclosure box.">
             <input className={input} value={form.disclosureNote ?? ''} onChange={(e) => set('disclosureNote', e.target.value)} />
           </Field>
+          <label className="flex items-center gap-2 text-sm"><input type="checkbox" checked={Boolean(form.isSample)} onChange={(e) => set('isSample', e.target.checked)} /> Sample content (demonstration only; labelled on the page, never publishable)</label>
           {canPublish ? (
             <div className="space-y-1 text-sm">
               <label className="flex items-center gap-2"><input type="checkbox" checked={Boolean(form.isFeatured)} onChange={(e) => set('isFeatured', e.target.checked)} /> Featured (homepage lead candidate)</label>

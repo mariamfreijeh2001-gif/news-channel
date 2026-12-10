@@ -81,6 +81,49 @@ export function articleLd(article: Article, settings: SiteSettings): JsonLd {
   };
 }
 
+/**
+ * schema.org Review for editorial product reviews (kind "review"). The item
+ * reviewed is the first linked company (as a SoftwareApplication, which is
+ * what the group's products are) or, failing that, a Product named from the
+ * headline. Returns undefined for anything that is not a scored review.
+ */
+export function reviewLd(article: Article, settings: SiteSettings): JsonLd | undefined {
+  if (article.kind !== 'review' || article.reviewScore == null) return undefined;
+  const url = absoluteUrl(articlePath(article), article.locale);
+  const company = article.companies[0];
+  const noteList = (items: string[] | undefined) =>
+    items?.length ? { '@type': 'ItemList', itemListElement: items.map((name, i) => ({ '@type': 'ListItem', position: i + 1, name })) } : undefined;
+  return {
+    '@type': 'Review',
+    '@id': `${url}#review`,
+    url,
+    mainEntityOfPage: { '@type': 'WebPage', '@id': url },
+    name: article.title.slice(0, 110),
+    headline: article.title.slice(0, 110),
+    reviewBody: article.reviewVerdict ?? article.excerpt ?? undefined,
+    description: article.excerpt ?? undefined,
+    datePublished: article.publishedAt,
+    dateModified: article.updatedAt,
+    inLanguage: article.locale,
+    image: article.cover?.url ? absoluteUrl(article.cover.url) : undefined,
+    author: article.authors.map((a) => ({
+      '@type': a.slug === 'editorial-desk' ? 'Organization' : 'Person',
+      name: a.name,
+      url: absoluteUrl(`/authors/${a.slug}`, article.locale),
+    })),
+    publisher: { '@id': `${absoluteUrl('/')}#organization` },
+    itemReviewed: company
+      ? { '@type': 'SoftwareApplication', name: company.name, url: absoluteUrl(`/companies/${company.slug}`, article.locale), applicationCategory: 'BusinessApplication', operatingSystem: 'Web' }
+      : { '@type': 'Product', name: article.title.replace(/^(review|مراجعة)\s*[:：-]\s*/i, '').slice(0, 110) },
+    reviewRating: { '@type': 'Rating', ratingValue: article.reviewScore, bestRating: 10, worstRating: 0 },
+    positiveNotes: noteList(article.reviewPros),
+    negativeNotes: noteList(article.reviewCons),
+    ...(article.disclosure === 'owned' && company
+      ? { creditText: `Disclosure: ${settings.ownedDisclosure}` }
+      : {}),
+  };
+}
+
 export function breadcrumbLd(items: { name: string; path: string }[], locale: Locale): JsonLd {
   return {
     '@type': 'BreadcrumbList',

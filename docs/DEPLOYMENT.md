@@ -10,6 +10,7 @@ Target stack: **Vercel** (Next.js 16), **Supabase** (Postgres, Auth, Storage), *
    supabase db push
    ```
    Or paste each file in `supabase/migrations/` into the SQL editor, in filename order. The set was verified to apply cleanly on a fresh Postgres 16 (`npm run db:check`, 34 tables).
+   Migration `20261210000100_reviews_and_samples.sql` adds the `review` article kind, the `review_score` / `review_verdict` / `review_pros` / `review_cons` / `is_sample` columns and re-creates the `published_articles` view. It must run on its own (not pasted together with a later statement that inserts `kind = 'review'`): Postgres cannot use a new enum value in the transaction that added it, which is also why the seed is applied as a separate step.
 3. Load the launch content: run `npm run content:build` locally, then apply `supabase/seed.sql` (SQL editor or `psql "$DATABASE_URL" -f supabase/seed.sql`). Articles are inserted as **drafts** so the editor publishes each one deliberately. Use `npm run content:build -- --publish` only for a preview project.
 4. Authentication: enable Email (password and magic link) under Authentication → Providers. Set the Site URL to `https://washingtontoday.net` and add `https://washingtontoday.net/admin/auth/callback` to the redirect allow list.
 5. Storage: the `media` bucket is created by migration 1300. Confirm it is public-read in the dashboard.

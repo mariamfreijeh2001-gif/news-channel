@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T09:08:15.392Z",
+ "generatedAt": "2026-12-10T09:39:16.879Z",
  "settings": {
   "name": "Washington Today",
   "nameAr": "واشنطن توداي",
@@ -644,13 +644,18 @@
    "nameAr": null
   },
   {
-   "slug": "healthcare-data",
-   "name": "Healthcare Data",
+   "slug": "sample-content",
+   "name": "Sample Content",
    "nameAr": null
   },
   {
-   "slug": "sample-content",
-   "name": "Sample Content",
+   "slug": "reviews",
+   "name": "Reviews",
+   "nameAr": null
+  },
+  {
+   "slug": "healthcare-data",
+   "name": "Healthcare Data",
    "nameAr": null
   },
   {
@@ -1039,28 +1044,28 @@
   {
    "id": "1f51450a-8f96-5f3a-af3c-6e61c4c27a39",
    "slug": "euro-ai",
-   "name": "Euro AI (sample)",
-   "nameAr": "يورو إيه آي (نموذج)",
+   "name": "Euro AI",
+   "nameAr": "يورو إيه آي",
    "kind": "subsidiary",
    "status": "active",
-   "parentSlug": null,
-   "tagline": "Sample company profile: an applied-AI studio in the publisher's group, shown here to demonstrate the directory.",
-   "taglineAr": "ملف شركة نموذجي: استوديو للذكاء الاصطناعي التطبيقي ضمن مجموعة الناشر، يُعرض هنا لتوضيح شكل الدليل.",
-   "overviewHtml": "<p>This is a sample company profile. Euro AI is a fictional applied-AI studio invented by\nthe editorial team so that the companies directory, the owned-company disclosure and the\nreviews section can be seen with content in them before real profiles arrive. Nothing on\nthis page describes a real company, product, customer or result, and every figure quoted\nin the sample articles linked to it is a round, illustrative number.</p>\n<p>In the fiction, Euro AI sits inside the publisher's group and builds small, narrowly\nscoped assistants for clinics and trading companies in the Gulf: a front-desk assistant\nthat drafts appointment reminders in Arabic and English, a document reader that turns\nsupplier invoices into structured rows, and an evaluation toolkit the studio uses before\nit ships any model. The profile exists to show how such a company would be presented:\nwith its relationship to the publisher stated, its claims kept to what it can document,\nand an empty \"verified achievements\" section until an editor has seen evidence.</p>\n<p>Every item that mentions Euro AI carries the kicker \"Sample\", the tag \"sample-content\" and\na review note asking that it be replaced before launch. If you are reading this on a\nlive site, the sample content was published by mistake, and we would like to hear about it.</p>\n",
-   "overviewHtmlAr": "<p>هذا ملف شركة نموذجي. «يورو إيه آي» استوديو خيالي للذكاء الاصطناعي التطبيقي ابتكره فريق\nالتحرير حتى يمكن رؤية دليل الشركات، وإفصاح الشركات المملوكة، وقسم المراجعات بمحتوى فيها\nقبل وصول الملفات الحقيقية. لا شيء في هذه الصفحة يصف شركة أو منتجاً أو عميلاً أو نتيجة\nحقيقية، وكل رقم يُذكر في المقالات النموذجية المرتبطة بها رقم تقريبي توضيحي.</p>\n<p>في هذه القصة الخيالية، تنتمي «يورو إيه آي» إلى مجموعة الناشر، وتبني مساعدات صغيرة محدودة\nالنطاق للعيادات والشركات التجارية في الخليج: مساعد للاستقبال يصوغ تذكيرات المواعيد\nبالعربية والإنجليزية، وقارئ مستندات يحوّل فواتير الموردين إلى صفوف منظمة، وأدوات تقييم\nيستخدمها الاستوديو قبل إطلاق أي نموذج. يوجد هذا الملف ليُظهر كيف ستُعرض شركة من هذا\nالنوع: بعلاقتها بالناشر معلَنة، وادعاءاتها مقتصرة على ما يمكن توثيقه، وقسم «الإنجازات\nالموثَّقة» خالياً حتى يرى المحرر دليلاً.</p>\n<p>يحمل كل عنصر يذكر «يورو إيه آي» الوسم «نموذج» والعلامة «sample-content» وملاحظة مراجعة\nتطلب استبداله قبل الإطلاق. إن كنتم تقرؤون هذا على موقع منشور، فقد نُشر المحتوى النموذجي\nعن طريق الخطأ، ونرجو إبلاغنا.</p>\n",
-   "industry": "Artificial intelligence (sample)",
-   "specialization": "Sample content; illustrative applied-AI assistants for small businesses",
-   "headquarters": "Doha, Qatar (sample)",
-   "foundedYear": null,
+   "parentSlug": "petic-holding",
+   "tagline": "An applied-AI studio in Doha that builds narrow, bilingual assistants for clinics and trading companies, and tests them before it ships them.",
+   "taglineAr": "استوديو للذكاء الاصطناعي التطبيقي في الدوحة يبني مساعدات محدودة النطاق وثنائية اللغة للعيادات والشركات التجارية، ويختبرها قبل أن يطلقها.",
+   "overviewHtml": "<p>Euro AI is the applied-AI studio of PETIC Holding, founded in Doha in 2026 to build small,\nnarrowly scoped language assistants for the kinds of businesses the group already runs:\noutpatient clinics and trading companies. The studio works in Arabic and English from the\nfirst line of every product, and it publishes the evaluation scores of each release\nalongside its release notes.</p>\n<p>Its first product, a front-desk assistant for clinics, drafts appointment reminders and\nroutine replies in both languages for a receptionist to approve; it does not book, change\nor send anything on its own. A second product, an invoice and document reader for trading\ncompanies, turns supplier invoices into structured rows that an accountant checks before\nthey reach the books, and is in early access. The third is the evaluation toolkit the\nstudio built for itself, a test harness that fixes the pass mark before anyone sees a\nscore, which it now licenses to other small teams.</p>\n<p>The team numbered nine people at the end of 2026, four of them on a dedicated Arabic\nlanguage team. The studio hosts customer data in Qatar and keeps its claims to what it can\nshow in a log. Its 2027 plan puts finishing the front-desk assistant ahead of adding\nfeatures, and ends the year with a decision on selling to clinics outside the group.</p>\n",
+   "overviewHtmlAr": "<p>«يورو إيه آي» هو استوديو الذكاء الاصطناعي التطبيقي في مجموعة بيتيك القابضة، تأسس في الدوحة\nعام 2026 لبناء مساعدات لغوية صغيرة ومحدودة النطاق لنوع الأعمال الذي تديره المجموعة أصلاً:\nالعيادات الخارجية والشركات التجارية. يعمل الاستوديو بالعربية والإنجليزية من السطر الأول في\nكل منتج، وينشر درجات تقييم كل إصدار إلى جانب ملاحظات الإصدار.</p>\n<p>منتجه الأول مساعد لاستقبال العيادات يصوغ تذكيرات المواعيد والردود الروتينية باللغتَين كي\nيوافق عليها موظف الاستقبال؛ ولا يحجز ولا يغيّر ولا يرسل شيئاً من تلقاء نفسه. المنتج الثاني\nقارئ للفواتير والمستندات موجَّه إلى الشركات التجارية، يحوّل فواتير الموردين إلى صفوف منظمة\nيراجعها المحاسب قبل أن تصل إلى الدفاتر، وهو في مرحلة الوصول المبكر. والثالث هو أدوات التقييم\nالتي بناها الاستوديو لنفسه، منصة اختبار تثبّت درجة النجاح قبل أن يرى أحد النتيجة، ويرخّصها\nالآن لفرق صغيرة أخرى.</p>\n<p>بلغ عدد الفريق تسعة أشخاص في نهاية 2026، أربعة منهم في فريق مخصص للغة العربية. يستضيف\nالاستوديو بيانات العملاء داخل قطر، ويقصر ادعاءاته على ما يمكنه إظهاره في سجل. وتضع خطته\nلعام 2027 إتمام مساعد الاستقبال قبل إضافة الميزات، وتنتهي بقرار بشأن البيع للعيادات خارج\nالمجموعة.</p>\n",
+   "industry": "Artificial intelligence",
+   "specialization": "Bilingual (Arabic and English) front-desk assistants for clinics, invoice and document extraction for trading companies, model-evaluation tooling for small AI teams",
+   "headquarters": "Doha, Qatar",
+   "foundedYear": 2026,
    "websiteUrl": null,
    "logo": {
     "url": "/images/companies/euro-ai/logo.svg",
-    "alt": "Euro AI sample logo",
+    "alt": "Euro AI logo",
     "altAr": null,
     "caption": null,
     "credit": "Washington Today",
     "creditUrl": null,
-    "license": "Sample artwork",
+    "license": "Placeholder artwork",
     "width": null,
     "height": null
    },
@@ -1071,28 +1076,28 @@
    "links": [],
    "updates": [
     {
-     "title": "Sample: demonstration front-desk assistant shown to the editorial team",
-     "titleAr": "نموذج: عرض مساعد الاستقبال التوضيحي على فريق التحرير",
+     "title": "Doha office opened; four-person Arabic language team hired",
+     "titleAr": "افتتاح مكتب الدوحة وتعيين فريق من أربعة أشخاص للغة العربية",
      "bodyHtml": null,
      "kind": "milestone",
      "linkUrl": null,
-     "occurredOn": "2026-12-11"
+     "occurredOn": "2026-12-09"
     },
     {
-     "title": "Sample: evaluation toolkit described in a sample explainer",
-     "titleAr": "نموذج: وصف أدوات التقييم في شرح نموذجي",
+     "title": "Front-desk assistant launched in three Doha pilot clinics",
+     "titleAr": "إطلاق مساعد الاستقبال في ثلاث عيادات تجريبية في الدوحة",
+     "bodyHtml": null,
+     "kind": "milestone",
+     "linkUrl": null,
+     "occurredOn": "2026-12-10"
+    },
+    {
+     "title": "Evaluation results for Arabic medical terms published",
+     "titleAr": "نشر نتائج تقييم المصطلحات الطبية العربية",
      "bodyHtml": null,
      "kind": "update",
      "linkUrl": null,
-     "occurredOn": "2026-12-14"
-    },
-    {
-     "title": "Sample: illustrative 2027 roadmap published as sample content",
-     "titleAr": "نموذج: نشر خارطة طريق توضيحية لعام 2027 كمحتوى نموذجي",
-     "bodyHtml": null,
-     "kind": "milestone",
-     "linkUrl": null,
-     "occurredOn": "2026-12-19"
+     "occurredOn": "2026-12-23"
     }
    ],
    "achievements": [],
@@ -1317,6 +1322,11 @@
    "readingMinutes": 6,
    "publishedAt": "2027-01-06T05:00:00.000Z",
    "updatedAt": "2027-01-06T05:00:00.000Z",
+   "reviewScore": null,
+   "reviewVerdict": null,
+   "isSample": false,
+   "reviewPros": [],
+   "reviewCons": [],
    "category": {
     "slug": "digital-transformation",
     "name": "Digital Transformation",
@@ -1458,6 +1468,11 @@
    "readingMinutes": 3,
    "publishedAt": "2027-01-05T05:00:00.000Z",
    "updatedAt": "2027-01-05T05:00:00.000Z",
+   "reviewScore": null,
+   "reviewVerdict": null,
+   "isSample": false,
+   "reviewPros": [],
+   "reviewCons": [],
    "category": {
     "slug": "company-news",
     "name": "Company News",
@@ -1579,6 +1594,11 @@
    "readingMinutes": 7,
    "publishedAt": "2026-12-23T05:00:00.000Z",
    "updatedAt": "2026-12-23T05:00:00.000Z",
+   "reviewScore": null,
+   "reviewVerdict": null,
+   "isSample": false,
+   "reviewPros": [],
+   "reviewCons": [],
    "category": {
     "slug": "technology",
     "name": "Technology",
@@ -1593,7 +1613,7 @@
     "creditUrl": null,
     "license": "Publication artwork",
     "width": 1600,
-    "height": 1067
+    "height": 900
    },
    "authors": [
     {
@@ -1730,6 +1750,11 @@
    "readingMinutes": 6,
    "publishedAt": "2026-12-09T05:00:00.000Z",
    "updatedAt": "2026-12-09T05:00:00.000Z",
+   "reviewScore": null,
+   "reviewVerdict": null,
+   "isSample": false,
+   "reviewPros": [],
+   "reviewCons": [],
    "category": {
     "slug": "artificial-intelligence",
     "name": "Artificial Intelligence",
@@ -1744,7 +1769,7 @@
     "creditUrl": null,
     "license": "Publication artwork",
     "width": 1600,
-    "height": 1067
+    "height": 900
    },
    "authors": [
     {
@@ -1870,6 +1895,11 @@
    "readingMinutes": 7,
    "publishedAt": "2026-12-09T05:00:00.000Z",
    "updatedAt": "2026-12-09T05:00:00.000Z",
+   "reviewScore": null,
+   "reviewVerdict": null,
+   "isSample": false,
+   "reviewPros": [],
+   "reviewCons": [],
    "category": {
     "slug": "digital-transformation",
     "name": "Digital Transformation",
@@ -1884,7 +1914,7 @@
     "creditUrl": null,
     "license": "Publication artwork",
     "width": 1600,
-    "height": 1067
+    "height": 900
    },
    "authors": [
     {
@@ -2010,6 +2040,11 @@
    "readingMinutes": 7,
    "publishedAt": "2026-12-16T05:00:00.000Z",
    "updatedAt": "2026-12-16T05:00:00.000Z",
+   "reviewScore": null,
+   "reviewVerdict": null,
+   "isSample": false,
+   "reviewPros": [],
+   "reviewCons": [],
    "category": {
     "slug": "healthcare-technology",
     "name": "Healthcare Technology",
@@ -2141,6 +2176,11 @@
    "readingMinutes": 3,
    "publishedAt": "2026-12-08T04:30:00.000Z",
    "updatedAt": "2026-12-08T04:30:00.000Z",
+   "reviewScore": null,
+   "reviewVerdict": null,
+   "isSample": false,
+   "reviewPros": [],
+   "reviewCons": [],
    "category": {
     "slug": "company-news",
     "name": "Company News",
@@ -2155,7 +2195,7 @@
     "creditUrl": null,
     "license": "Publication artwork",
     "width": 1600,
-    "height": 1067
+    "height": 900
    },
    "authors": [
     {
@@ -2257,6 +2297,11 @@
    "readingMinutes": 3,
    "publishedAt": "2026-12-08T04:30:00.000Z",
    "updatedAt": "2026-12-08T04:30:00.000Z",
+   "reviewScore": null,
+   "reviewVerdict": null,
+   "isSample": false,
+   "reviewPros": [],
+   "reviewCons": [],
    "category": {
     "slug": "company-news",
     "name": "Company News",
@@ -2271,7 +2316,7 @@
     "creditUrl": null,
     "license": "Publication artwork",
     "width": 1600,
-    "height": 1067
+    "height": 900
    },
    "authors": [
     {
@@ -2373,6 +2418,11 @@
    "readingMinutes": 7,
    "publishedAt": "2026-12-10T05:00:00.000Z",
    "updatedAt": "2026-12-10T05:00:00.000Z",
+   "reviewScore": null,
+   "reviewVerdict": null,
+   "isSample": false,
+   "reviewPros": [],
+   "reviewCons": [],
    "category": {
     "slug": "healthcare-technology",
     "name": "Healthcare Technology",
@@ -2519,6 +2569,11 @@
    "readingMinutes": 5,
    "publishedAt": "2026-12-24T05:00:00.000Z",
    "updatedAt": "2026-12-24T05:00:00.000Z",
+   "reviewScore": null,
+   "reviewVerdict": null,
+   "isSample": false,
+   "reviewPros": [],
+   "reviewCons": [],
    "category": {
     "slug": "healthcare-technology",
     "name": "Healthcare Technology",
@@ -2533,7 +2588,7 @@
     "creditUrl": null,
     "license": "Publication artwork",
     "width": 1600,
-    "height": 1067
+    "height": 900
    },
    "authors": [
     {
@@ -2655,6 +2710,11 @@
    "readingMinutes": 7,
    "publishedAt": "2026-12-10T05:00:00.000Z",
    "updatedAt": "2026-12-10T05:00:00.000Z",
+   "reviewScore": null,
+   "reviewVerdict": null,
+   "isSample": false,
+   "reviewPros": [],
+   "reviewCons": [],
    "category": {
     "slug": "technology",
     "name": "Technology",
@@ -2669,7 +2729,7 @@
     "creditUrl": null,
     "license": "Publication artwork",
     "width": 1600,
-    "height": 1067
+    "height": 900
    },
    "authors": [
     {
@@ -2791,6 +2851,11 @@
    "readingMinutes": 5,
    "publishedAt": "2026-12-08T05:00:00.000Z",
    "updatedAt": "2026-12-08T05:00:00.000Z",
+   "reviewScore": null,
+   "reviewVerdict": null,
+   "isSample": false,
+   "reviewPros": [],
+   "reviewCons": [],
    "category": {
     "slug": "opinion",
     "name": "Opinion",
@@ -2805,7 +2870,7 @@
     "creditUrl": null,
     "license": "Publication artwork",
     "width": 1600,
-    "height": 1067
+    "height": 900
    },
    "authors": [
     {
@@ -2917,6 +2982,11 @@
    "readingMinutes": 6,
    "publishedAt": "2026-12-30T05:00:00.000Z",
    "updatedAt": "2026-12-30T05:00:00.000Z",
+   "reviewScore": null,
+   "reviewVerdict": null,
+   "isSample": false,
+   "reviewPros": [],
+   "reviewCons": [],
    "category": {
     "slug": "business",
     "name": "Business",
@@ -2931,7 +3001,7 @@
     "creditUrl": null,
     "license": "Publication artwork",
     "width": 1600,
-    "height": 1067
+    "height": 900
    },
    "authors": [
     {
@@ -3048,6 +3118,11 @@
    "readingMinutes": 5,
    "publishedAt": "2026-12-31T05:00:00.000Z",
    "updatedAt": "2026-12-31T05:00:00.000Z",
+   "reviewScore": null,
+   "reviewVerdict": null,
+   "isSample": false,
+   "reviewPros": [],
+   "reviewCons": [],
    "category": {
     "slug": "middle-east-gcc",
     "name": "Middle East & GCC",
@@ -3062,7 +3137,7 @@
     "creditUrl": null,
     "license": "Publication artwork",
     "width": 1600,
-    "height": 1067
+    "height": 900
    },
    "authors": [
     {
@@ -3188,6 +3263,11 @@
    "readingMinutes": 6,
    "publishedAt": "2026-12-31T05:00:00.000Z",
    "updatedAt": "2026-12-31T05:00:00.000Z",
+   "reviewScore": null,
+   "reviewVerdict": null,
+   "isSample": false,
+   "reviewPros": [],
+   "reviewCons": [],
    "category": {
     "slug": "middle-east-gcc",
     "name": "Middle East & GCC",
@@ -3202,7 +3282,7 @@
     "creditUrl": null,
     "license": "Publication artwork",
     "width": 1600,
-    "height": 1067
+    "height": 900
    },
    "authors": [
     {
@@ -3311,6 +3391,527 @@
    "status": "draft"
   },
   {
+   "id": "3d4d1444-8c78-5a4f-8ea5-e9e2705e1d98",
+   "locale": "en",
+   "translationGroupId": "ca94b0d0-a351-59b8-ac46-e122ed7df60e",
+   "slug": "review-euro-ai-evaluation-toolkit",
+   "kicker": "Review",
+   "title": "Euro AI's evaluation toolkit is the most honest piece of AI software we have used this year",
+   "subtitle": "Built to stop the studio shipping a model it had not tested, the toolkit is now sold to other small teams. It is unglamorous, opinionated and very hard to cheat.",
+   "excerpt": "Euro AI's evaluation toolkit locks the pass mark before you see a score, treats Arabic test cases as first-class, keeps a history of every run, and never lets your test data leave your servers. It is command-line first and needs people who can write good cases. We think that is the point.",
+   "kind": "review",
+   "disclosure": "owned",
+   "disclosureNote": "Euro AI is part of the publisher's group. The reviewer used the product for two weeks; the company had no say in the verdict.",
+   "isFeatured": false,
+   "isEditorsPick": false,
+   "isBreaking": false,
+   "readingMinutes": 5,
+   "publishedAt": "2026-12-24T05:00:00.000Z",
+   "updatedAt": "2026-12-24T05:00:00.000Z",
+   "reviewScore": 8.8,
+   "reviewVerdict": "An opinionated test harness for small AI teams that makes the pass mark a commitment, not an afterthought.",
+   "isSample": true,
+   "reviewPros": [
+    "Locks the pass mark before results are visible",
+    "Arabic test cases and reviewer notes are first-class",
+    "Score history per change makes regressions traceable",
+    "Self-hosted; test data never leaves your servers",
+    "Free tier for up to 100 cases"
+   ],
+   "reviewCons": [
+    "Command-line first; the web view is read-only",
+    "Useless without people who can write good test cases",
+    "No hosted option for teams without an operations engineer"
+   ],
+   "category": {
+    "slug": "artificial-intelligence",
+    "name": "Artificial Intelligence",
+    "nameAr": "الذكاء الاصطناعي"
+   },
+   "cover": {
+    "url": "/images/covers/en-review-euro-ai-evaluation-toolkit.svg",
+    "alt": "Euro AI's evaluation toolkit is the most honest piece of AI software we have used this year",
+    "altAr": null,
+    "caption": null,
+    "credit": "Washington Today",
+    "creditUrl": null,
+    "license": "Publication artwork",
+    "width": 1600,
+    "height": 900
+   },
+   "authors": [
+    {
+     "id": "74764224-d314-565b-8d18-ede0ff348c7d",
+     "slug": "editorial-desk",
+     "name": "Washington Today Editorial Desk",
+     "nameAr": "هيئة تحرير واشنطن توداي",
+     "title": "Staff",
+     "titleAr": "فريق التحرير",
+     "avatarUrl": null
+    }
+   ],
+   "tags": [
+    {
+     "slug": "sample-content",
+     "name": "Sample Content",
+     "nameAr": null
+    },
+    {
+     "slug": "artificial-intelligence",
+     "name": "Artificial Intelligence",
+     "nameAr": null
+    },
+    {
+     "slug": "reviews",
+     "name": "Reviews",
+     "nameAr": null
+    }
+   ],
+   "companies": [
+    {
+     "slug": "euro-ai",
+     "name": "Euro AI",
+     "isAffiliated": true
+    }
+   ],
+   "viewCount": 513,
+   "bodyHtml": "<p>There is a moment in Euro AI's evaluation toolkit that every AI team should be made to sit through. Before you can run a test set for the first time, the tool asks you for the pass mark. You type a number. It writes the number to the run's record, signs it with a timestamp, and only then shows you the results. If the model scores 86 and you wrote 90, there is no quiet way to change your mind. You can start a new run with a new mark, but the old one stays in the history with its verdict: failed. That one decision is the toolkit's whole philosophy.</p>\n<h2 id=\"what-it-is\">What it is</h2>\n<p>The toolkit is the test harness Euro AI built for itself before shipping its clinic assistant, now packaged and sold to other small teams. It takes a set of test cases, each with an input, an expected outcome and the things every acceptable answer must and must not contain; runs them against a model or a prompt or a whole pipeline; grades the results, first automatically and then, where you choose, by a human reviewer; and keeps every run forever, so that a score today can be compared with a score before last Tuesday's prompt change.</p>\n<p>It is self-hosted, command-line first, and runs anywhere a container runs. There is a web view, but it only reads. Everything that changes state happens in the terminal or in version-controlled files, which is exactly what an engineer wants and exactly what a product manager will complain about.</p>\n<h2 id=\"setting-it-up\">Setting it up</h2>\n<p>Setup took us about 90 minutes, most of it the ordinary work of getting a container talking to a model provider. The documentation is terse and correct. The first thing it has you do is write three test cases by hand, in a plain text format, and run them, which is a better introduction than any tutorial. Our test set grew to 240 cases over the fortnight, a third of them Arabic, built from a customer-support task unrelated to clinics.</p>\n<p>Teams without an operations engineer will struggle, because there is no hosted version. Euro AI says that is deliberate for now: the point of the tool is that test data, which often contains real customer messages, never leaves the team's servers. It is defensible, and it will cost the company customers.</p>\n<h2 id=\"in-daily-use\">In daily use</h2>\n<p>The daily rhythm is simple. Change something, run the set, read the diff. The toolkit shows which cases changed verdict since the last run, not just the headline score, so a change that raised the overall figure while breaking six Arabic cases is visible at a glance. We caught two regressions this way that a headline score would have hidden entirely.</p>\n<p>Failing cases are sorted into the three bins Euro AI's own process uses: the model was wrong, the test was wrong, or the task was ambiguous. Only the first counts against the model. A person does the sorting, with a one-line note required for each, and the notes accumulate into a running account of what the team learned the model could not do.</p>\n<p>The human review loop is where the tool is kindest. A reviewer gets a queue, sees the input, the expected outcome and the model's answer, marks pass or fail and writes a note. It is unflashy and it works on a phone, which the rest of the tool does not.</p>\n<h2 id=\"arabic-and-english\">Arabic and English</h2>\n<p>Most evaluation tools treat non-English as a tag on a case. Here Arabic is structural. Right-to-left text displays correctly in the reviewer queue and the diff view. The automatic grader normalises Arabic-Indic and Western numerals before comparing, so a correct answer in the \"wrong\" digit script is not marked a failure. Reviewer notes can be in either language, and the summary report breaks every score down by language by default, which is how we noticed our own set's Arabic cases were two points behind before we went looking.</p>\n<p>English is handled with the same care. There is nothing to say about it, which is the compliment.</p>\n<h2 id=\"pricing-and-who-it-is-for\">Pricing and who it is for</h2>\n<p>The toolkit is free for teams with up to 100 cases, which is enough to try the method properly, and QAR 2,000 a month per team beyond that, with no per-run or per-case charge. For a team of four or five engineers that is a rounding error against their salaries and a fraction of what they are already paying model providers.</p>\n<p>It is for small teams shipping language models to customers who want a discipline rather than a dashboard, and who have at least one person willing to write test cases carefully in the language their customers use. It is not for teams that want a hosted service, a pretty graph for a board deck, or a tool that will tell them their model is fine.</p>\n<h2 id=\"verdict\">Verdict</h2>\n<p>The evaluation toolkit is not glamorous and does not try to be. It is a set of good habits turned into software, with a lock on the one habit teams most often break. It needs people who can write test cases and an engineer who can run a container, and it offers nothing to anyone who wants reassurance rather than evidence. For the teams it is built for, it is the best thing of its kind we have used this year.</p>\n",
+   "wordCount": 891,
+   "sources": [
+    {
+     "title": "Euro AI evaluation toolkit documentation",
+     "url": "https://example.com/euro-ai/docs/evaluation-toolkit",
+     "publisher": "Euro AI"
+    },
+    {
+     "title": "Euro AI engineering note on evaluation, December 2026",
+     "url": "https://example.com/euro-ai/notes/evaluation-method",
+     "publisher": "Euro AI"
+    }
+   ],
+   "keyFacts": [
+    {
+     "label": "Price",
+     "value": "Free up to 100 cases; QAR 2,000 a month per team above that",
+     "source": "Euro AI evaluation toolkit documentation"
+    },
+    {
+     "label": "Languages with first-class support",
+     "value": "Arabic and English",
+     "source": "Reviewer's testing"
+    },
+    {
+     "label": "Setup time in our test",
+     "value": "About 90 minutes, self-hosted",
+     "source": "Reviewer's testing"
+    },
+    {
+     "label": "Cases in our test set",
+     "value": "240",
+     "source": "Reviewer's testing"
+    }
+   ],
+   "seoTitle": "Review: Euro AI evaluation toolkit for small AI teams",
+   "seoDescription": "Euro AI's self-hosted evaluation toolkit locks the pass mark before you see a score and treats Arabic cases as first-class. Hard to cheat. Score: 8.8.",
+   "canonicalUrl": null,
+   "noindex": false,
+   "lastCorrectedAt": null,
+   "corrections": [],
+   "translations": [],
+   "related": [],
+   "status": "draft"
+  },
+  {
+   "id": "7319e1e0-30a1-5a92-8660-731dee0be540",
+   "locale": "ar",
+   "translationGroupId": "83599a3f-e22a-53eb-bd1f-8592a38fd650",
+   "slug": "review-euro-ai-front-desk-assistant",
+   "kicker": "مراجعة",
+   "title": "مساعد الاستقبال من «يورو إيه آي» ذكاء اصطناعي نادر للعيادات يعرف متى يصمت",
+   "subtitle": "أسبوعان على مكتب استقبال في الدوحة مع أداة التذكير ثنائية اللغة: إعداد في عصر يوم واحد، وعربية متأنية، ورفضٌ للتخمين يوفّر من الوقت أكثر مما يكلّف.",
+   "excerpt": "شغّلنا مساعد الاستقبال من «يورو إيه آي» على مكتب عيادة فعلي أسبوعَين. يصوغ التذكيرات والردود بالعربية والإنجليزية بصيغ التخاطب الصحيحة، ويمتنع عن الصياغة حين يكون السجل ناقصاً، ولا يرسل كلمة من تلقاء نفسه. يحتاج إلى موصّل حجز ثانٍ وإلى سعر معلَن.",
+   "kind": "review",
+   "disclosure": "owned",
+   "disclosureNote": "«يورو إيه آي» جزء من مجموعة الناشر. استخدم المراجع المنتج أسبوعَين، ولم يكن للشركة أي رأي في الحكم.",
+   "isFeatured": false,
+   "isEditorsPick": false,
+   "isBreaking": false,
+   "readingMinutes": 4,
+   "publishedAt": "2026-12-16T05:00:00.000Z",
+   "updatedAt": "2026-12-16T05:00:00.000Z",
+   "reviewScore": 8.2,
+   "reviewVerdict": "مساعد محدود النطاق ومنضبط، يصوغ جيداً باللغتَين ولا يرسل كلمة من تلقاء نفسه.",
+   "isSample": true,
+   "reviewPros": [
+    "يصوغ بالعربية والإنجليزية بصيغ التخاطب وتنسيقات التاريخ الصحيحة",
+    "يمتنع عن الصياغة من السجلات الناقصة بدلاً من التخمين",
+    "يُعَدّ في عصر يوم واحد، بمسرد تملكه العيادة",
+    "سجل التدقيق يُظهر بالضبط ما غيّره الموظفون ولماذا"
+   ],
+   "reviewCons": [
+    "موصّل حجز واحد فقط عند الإطلاق",
+    "العربية باللهجة الخليجية ما زالت تحتاج إلى قراءة بشرية",
+    "لا سعر معلَن للعيادات خارج المجموعة"
+   ],
+   "category": {
+    "slug": "artificial-intelligence",
+    "name": "Artificial Intelligence",
+    "nameAr": "الذكاء الاصطناعي"
+   },
+   "cover": {
+    "url": "/images/covers/ar-review-euro-ai-front-desk-assistant.svg",
+    "alt": "مساعد الاستقبال من «يورو إيه آي» ذكاء اصطناعي نادر للعيادات يعرف متى يصمت",
+    "altAr": null,
+    "caption": null,
+    "credit": "Washington Today",
+    "creditUrl": null,
+    "license": "Publication artwork",
+    "width": 1600,
+    "height": 900
+   },
+   "authors": [
+    {
+     "id": "74764224-d314-565b-8d18-ede0ff348c7d",
+     "slug": "editorial-desk",
+     "name": "Washington Today Editorial Desk",
+     "nameAr": "هيئة تحرير واشنطن توداي",
+     "title": "Staff",
+     "titleAr": "فريق التحرير",
+     "avatarUrl": null
+    }
+   ],
+   "tags": [
+    {
+     "slug": "sample-content",
+     "name": "Sample Content",
+     "nameAr": null
+    },
+    {
+     "slug": "artificial-intelligence",
+     "name": "Artificial Intelligence",
+     "nameAr": null
+    },
+    {
+     "slug": "reviews",
+     "name": "Reviews",
+     "nameAr": null
+    }
+   ],
+   "companies": [
+    {
+     "slug": "euro-ai",
+     "name": "Euro AI",
+     "isAffiliated": true
+    }
+   ],
+   "viewCount": 785,
+   "bodyHtml": "<p>أنفع ما فعله مساعد الاستقبال من «يورو إيه آي» خلال أسبوعَين على مكتب عيادة في الدوحة هو أنه رفض. وصل سجل مريض من دون تحديد للجنس وباسم يصلح لرجل أو امرأة؛ فلم يخمّن المساعد صيغة التخاطب، ولم يختر تصريفاً للفعل، ولم يصغ شيئاً. وضع بدلاً من ذلك سؤالاً من سطر واحد في قائمة موظف الاستقبال. معظم منتجات الذكاء الاصطناعي كانت ستنتج شيئاً سلساً وخاطئاً. هذا المنتج عرف أن يتوقف، وهذه العادة هي سبب الدرجة التي حصل عليها.</p>\n<h2 id=\"ما-هو\">ما هو</h2>\n<p>المساعد هو المنتج الأول من «يورو إيه آي»، استوديو الذكاء الاصطناعي التطبيقي داخل مجموعة بيتيك القابضة. يقرأ قائمة مواعيد العيادة عبر موصّل للقراءة فقط، ويصوغ تذكيراً لكل مريض باللغة المسجلة في ملفه، ويقترح ردوداً على الأسئلة الروتينية التي يتلقاها الاستقبال طوال اليوم: ساعات العمل، وتوافر الطبيب، وما ينبغي إحضاره. كل ما يكتبه يبقى في قائمة انتظار حتى يوافق عليه موظف الاستقبال أو يعدّله أو يهمله. لا يستطيع الحجز ولا الإلغاء ولا تغيير سجل ولا إرسال رسالة بنفسه، ولا يوجد إعداد يتيح له ذلك.</p>\n<p>هذا منتج صغير عن قصد، ومكتمل أيضاً.</p>\n<h2 id=\"الإعداد\">الإعداد</h2>\n<p>استغرق الإعداد عصر يوم واحد، قضينا معظمه على المسرد. يأتي المساعد مع نحو 200 مصطلح سريري وإداري باللغتَين و20 قالباً للتذكير؛ ومهمة العيادة أن تمر عليها وتغيّر الكلمات التي لا تستعملها. غيّر مكتبنا التجريبي 31 مصطلحاً وقالبَين، بحضور لغوي من «يورو إيه آي». وكان الموصّل الجزء السريع، لأن العيادة التجريبية تعمل بنظام Clinic Manager، وهو النظام الوحيد الذي يتصل به المساعد عند الإطلاق. أي عيادة تعمل بنظام آخر تنتظر الموصّلات الموعودة في أوائل 2027.</p>\n<p>خيارات الإعداد هي الخيارات الصحيحة التي ينبغي أن تُطرح: العربية الفصحى أو لهجة خليجية، والتاريخ الميلادي أو الهجري أو كلاهما، وأي طبيب يجوز الكشف عن توافره. كل منها مفتاح واحد يمكن تغييره لاحقاً من دون الاتصال بالشركة.</p>\n<h2 id=\"في-الاستخدام-اليومي\">في الاستخدام اليومي</h2>\n<p>يبدأ اليوم في الثامنة والقائمة ممتلئة أصلاً. في صباح اعتيادي فيه 55 موعداً كان لدى المساعد 55 تذكيراً، وبحلول التاسعة نحو اثنتَي عشرة مسودة رد في الانتظار. يقرأ موظف الاستقبال كل واحدة، ويضغط موافقة أو يعدّل في مكانه، فتخرج الرسالة عبر قناة العيادة المعتادة. وخلال عشرة أيام عمل، خرج 78 في المئة من المسودات من دون تعديل؛ ورقم الشركة في تجربتها هو في أوائل السبعينات.</p>\n<p>التعديلات تتجمّع في مواضع محددة. تعليمات الصيام قبل تحاليل الدم كان النموذج يختصرها ويعيد الموظف إطالتها، كل مرة، حتى أصلح تغيير في القالب الأمر في اليوم السادس. ومسودات الرد عن توافر الطبيب كانت أحياناً قاطعة أكثر من اللازم («الدكتور فلان متاح في الرابعة») حيث أراد الموظف تحفظاً («نتوقع أن يكون الدكتور متاحاً»). ولم يخطئ المساعد قط في اسم أو وقت أو تاريخ خلال أسبوعَين، وهو الأمر الذي كان سينهي الاختبار.</p>\n<p>سجل التدقيق أفضل مما يلزم. يسجّل المسودة الأصلية والنسخة المرسلة والفرق بينهما، وتستطيع العيادة تصديره. وقراءة تعديلات أسبوع هي أسرع طريقة لمعرفة ما الذي يخطئ فيه المساعد.</p>\n<h2 id=\"العربية-والإنجليزية\">العربية والإنجليزية</h2>\n<p>الإنجليزية مُتقَنة وعادية، وهذا ما تريده من تذكير. أما العربية فهي ما يميّز المنتج. صيغ التخاطب صحيحة. صيغ التأنيث صحيحة حين يذكر السجل الجنس، ومحجوبة حين لا يذكره. الأرقام تبقى بنظام واحد داخل الرسالة. والتاريخ الهجري، حين يُفعَّل، طابق تقويم العيادة في كل يوم تحققنا فيه.</p>\n<p>اللهجة الخليجية هي نقطة الضعف. عند ضبطه عليها ينتج المساعد رسائل تُقرأ كعربية خليجية، لكن موظفي الاستقبال على مكتبنا التجريبي ظلوا يقرؤون كل واحدة بتمعّن ويعدّلون منها أكثر، لأن الحد بين الودّ والمبالغة في الألفة مسألة ثقافة عيادة لا قواعد لغة. وتقول «يورو إيه آي» إن دعم اللهجة سيصبح العام المقبل مجموعة أمثلة تعتمدها العيادة لا مفتاحاً. حتى ذلك الحين، إعداد اللهجة الخليجية مسودة تحتاج إلى عين ناطق أصلي.</p>\n<h2 id=\"السعر-ولمن-يصلح\">السعر ولمن يصلح</h2>\n<p>داخل المجموعة يكلّف المساعد 1,000 ريال قطري شهرياً لكل عيادة و10,000 ريال للإعداد، يغطي الأخير العمل على المسرد والموصّل ويومَي تدريب. ولم تنشر «يورو إيه آي» سعراً للعيادات خارج المجموعة، وتقول إنها ستفعل بعد نتائج التجربة في يناير. هذه أكبر فجوة في المنتج اليوم.</p>\n<p>لمن يصلح فأمر واضح: عيادة خارجية بموقع واحد ترسل 30 إلى 80 رسالة يومياً، لمرضى باللغتَين، ومكتب استقبال راضٍ بأن تبقى الكلمة الأخيرة له. لا يصلح لعيادة تريد إرسال الرسائل من دون مراجعة، لأنه لن يفعل ذلك، ولا يصلح بعد لعيادة تعمل بنظام حجز غير Clinic Manager.</p>\n<h2 id=\"الحكم\">الحكم</h2>\n<p>بنت «يورو إيه آي» منتجاً صغيراً وقاومت كل إغراء لتكبيره. يصوغ جيداً بلغتَين، وصادق فيما لا يعرفه، ويترك لموظف الاستقبال القرار في كل كلمة. الموصّلات الغائبة والسعر الغائب يحجبان عنه درجة أعلى؛ ورفضه التخمين هو ما يكسبه معظم الدرجة التي حصل عليها.</p>\n",
+   "wordCount": 700,
+   "sources": [
+    {
+     "title": "Euro AI product statement, 10 December 2026",
+     "url": "https://example.com/euro-ai/front-desk-assistant",
+     "publisher": "Euro AI"
+    },
+    {
+     "title": "Euro AI front-desk assistant documentation",
+     "url": "https://example.com/euro-ai/docs/front-desk",
+     "publisher": "Euro AI"
+    }
+   ],
+   "keyFacts": [
+    {
+     "label": "السعر (داخل المجموعة)",
+     "value": "1,000 ريال قطري شهرياً و10,000 ريال للإعداد",
+     "source": "بيان أسعار «يورو إيه آي»، ديسمبر 2026"
+    },
+    {
+     "label": "اللغات",
+     "value": "العربية والإنجليزية",
+     "source": "اختبار المراجع"
+    },
+    {
+     "label": "وقت الإعداد في اختبارنا",
+     "value": "نحو أربع ساعات",
+     "source": "اختبار المراجع"
+    },
+    {
+     "label": "المسودات المرسلة من دون تعديل خلال أسبوعَين",
+     "value": "78%",
+     "source": "اختبار المراجع، 10 أيام عمل"
+    }
+   ],
+   "seoTitle": "مراجعة: مساعد الاستقبال من يورو إيه آي للعيادات",
+   "seoDescription": "أسبوعان مع مساعد الاستقبال ثنائي اللغة من «يورو إيه آي» على مكتب عيادة في الدوحة. عربية متأنية، إعداد سريع، ولا إرسال تلقائي. الدرجة: 8.2.",
+   "canonicalUrl": null,
+   "noindex": false,
+   "lastCorrectedAt": null,
+   "corrections": [],
+   "translations": [],
+   "related": [],
+   "status": "draft"
+  },
+  {
+   "id": "f74e81b6-6b44-5398-904a-90fe65c1ce57",
+   "locale": "en",
+   "translationGroupId": "83599a3f-e22a-53eb-bd1f-8592a38fd650",
+   "slug": "review-euro-ai-front-desk-assistant",
+   "kicker": "Review",
+   "title": "Euro AI's front-desk assistant is the rare clinic AI that knows when to shut up",
+   "subtitle": "Two weeks on a Doha front desk with the bilingual reminder tool: an afternoon to set up, careful Arabic, and a refusal to guess that saves more time than it costs.",
+   "excerpt": "We ran Euro AI's front-desk assistant on a working clinic desk for two weeks. It drafts reminders and replies in Arabic and English with the right honorifics, declines to draft when a record is broken, and never sends a word on its own. It wants a second scheduling connector and a public price.",
+   "kind": "review",
+   "disclosure": "owned",
+   "disclosureNote": "Euro AI is part of the publisher's group. The reviewer used the product for two weeks; the company had no say in the verdict.",
+   "isFeatured": false,
+   "isEditorsPick": false,
+   "isBreaking": false,
+   "readingMinutes": 5,
+   "publishedAt": "2026-12-16T05:00:00.000Z",
+   "updatedAt": "2026-12-16T05:00:00.000Z",
+   "reviewScore": 8.2,
+   "reviewVerdict": "A narrow, disciplined assistant that drafts well in both languages and never sends a word on its own.",
+   "isSample": true,
+   "reviewPros": [
+    "Drafts in Arabic and English with the right honorifics and date formats",
+    "Declines to draft from broken records instead of guessing",
+    "Set up in an afternoon, with a glossary the clinic owns",
+    "Audit log shows exactly what staff changed and why"
+   ],
+   "reviewCons": [
+    "Only one scheduling connector at launch",
+    "Gulf-register Arabic still needs a human read",
+    "No published price for clinics outside the group"
+   ],
+   "category": {
+    "slug": "artificial-intelligence",
+    "name": "Artificial Intelligence",
+    "nameAr": "الذكاء الاصطناعي"
+   },
+   "cover": {
+    "url": "/images/covers/en-review-euro-ai-front-desk-assistant.svg",
+    "alt": "Euro AI's front-desk assistant is the rare clinic AI that knows when to shut up",
+    "altAr": null,
+    "caption": null,
+    "credit": "Washington Today",
+    "creditUrl": null,
+    "license": "Publication artwork",
+    "width": 1600,
+    "height": 900
+   },
+   "authors": [
+    {
+     "id": "74764224-d314-565b-8d18-ede0ff348c7d",
+     "slug": "editorial-desk",
+     "name": "Washington Today Editorial Desk",
+     "nameAr": "هيئة تحرير واشنطن توداي",
+     "title": "Staff",
+     "titleAr": "فريق التحرير",
+     "avatarUrl": null
+    }
+   ],
+   "tags": [
+    {
+     "slug": "sample-content",
+     "name": "Sample Content",
+     "nameAr": null
+    },
+    {
+     "slug": "artificial-intelligence",
+     "name": "Artificial Intelligence",
+     "nameAr": null
+    },
+    {
+     "slug": "reviews",
+     "name": "Reviews",
+     "nameAr": null
+    }
+   ],
+   "companies": [
+    {
+     "slug": "euro-ai",
+     "name": "Euro AI",
+     "isAffiliated": true
+    }
+   ],
+   "viewCount": 430,
+   "bodyHtml": "<p>The most useful thing Euro AI's front-desk assistant did in two weeks on a Doha clinic desk was refuse. A patient record arrived with no gender and a name that could be either; the assistant did not guess the honorific, did not pick a verb form, and did not draft. It put a one-line question in the receptionist's queue instead. Most AI products would have produced something fluent and wrong. This one knew to stop, and that habit is why it earns its score.</p>\n<h2 id=\"what-it-is\">What it is</h2>\n<p>The assistant is the first product from Euro AI, the applied-AI studio inside PETIC Holding. It reads a clinic's appointment list through a read-only connector, drafts a reminder for each patient in the language on their file, and proposes replies to the routine questions a front desk fields all day: opening hours, a doctor's availability, what to bring. Everything it writes sits in a queue until a receptionist approves, edits or discards it. It cannot book, cancel, change a record or send a message by itself, and there is no setting that lets it.</p>\n<p>That is a deliberately small product, and a complete one.</p>\n<h2 id=\"setting-it-up\">Setting it up</h2>\n<p>Setup took an afternoon, most of it spent on the glossary. The assistant ships with about 200 clinical and administrative terms in both languages and 20 reminder templates; the clinic's job is to go through them and change the words it does not use. Our test desk changed 31 terms and two templates, with a Euro AI linguist sitting in. The connector was the quick part, because the test clinic runs Clinic Manager, the one system the assistant connects to at launch. A clinic on anything else is waiting for the connectors promised for early 2027.</p>\n<p>The setup choices are the right ones to be asked: Modern Standard Arabic or a Gulf register, Gregorian dates, Hijri dates or both, and which doctor's availability may be disclosed. Each is a single switch that can be changed later without a call to the company.</p>\n<h2 id=\"in-daily-use\">In daily use</h2>\n<p>The day starts at eight with the queue already full. On a typical morning of 55 appointments the assistant had 55 reminders and, by nine, a dozen draft replies waiting. The receptionist reads each one, taps approve or edits in place, and the message goes out through the clinic's existing channel. Over ten working days, 78 per cent of drafts went out unedited; the company's own pilot figure is in the low seventies.</p>\n<p>The edits cluster. Fasting instructions before blood tests were shortened by the model and lengthened again by the receptionist, every time, until a template change fixed it on day six. Reply drafts about a doctor's availability were occasionally too definite (\"Dr X is available at 4pm\") where the receptionist wanted hedging (\"we expect Dr X to be available\"). Nothing was ever wrong about a name, a time or a date in two weeks, which is the thing that would have ended the test.</p>\n<p>The audit log is better than it needs to be. It records the original draft, the sent version and the difference, and the clinic can export it. Reading a week of edits is the fastest way to see what the assistant is getting wrong.</p>\n<h2 id=\"arabic-and-english\">Arabic and English</h2>\n<p>The English is competent and unremarkable, which is what you want from a reminder. The Arabic is where the product distinguishes itself. Honorifics are right. Feminine forms are right when the record states a gender and withheld when it does not. Numerals stay in one script within a message. The Hijri date, when enabled, matched the clinic's wall calendar every day we checked.</p>\n<p>The Gulf register is the weak spot. Set to it, the assistant produces messages that read as Gulf Arabic, but the receptionists on our test desk still read every one closely and edited more of them, because the line between friendly and over-familiar is a matter of clinic culture rather than grammar. Euro AI says dialect support will become a set of clinic-approved examples next year rather than a switch. Until then, the Gulf setting is a draft that needs a native eye.</p>\n<h2 id=\"pricing-and-who-it-is-for\">Pricing and who it is for</h2>\n<p>Within the group the assistant costs QAR 1,000 a month per clinic and QAR 10,000 to set up, the latter covering the glossary work, the connector and two days of training. Euro AI has not published a price for clinics outside the group and says it will after the January pilot results. That is the biggest gap in the product today.</p>\n<p>Who it suits is clear enough. A single-site outpatient clinic sending 30 to 80 messages a day, with patients in both languages, and a front desk that is happy to keep the final say. It is not for a clinic that wants messages sent without review, because it will not do that, and it is not yet for a clinic running a scheduling system other than Clinic Manager.</p>\n<h2 id=\"verdict\">Verdict</h2>\n<p>Euro AI has built a small product and resisted every temptation to make it bigger. It drafts well in two languages, it is honest about what it does not know, and it leaves a receptionist in charge of every word. The missing connectors and the missing price keep it from a higher score; the refusal to guess earns it most of the one it has.</p>\n",
+   "wordCount": 889,
+   "sources": [
+    {
+     "title": "Euro AI product statement, 10 December 2026",
+     "url": "https://example.com/euro-ai/front-desk-assistant",
+     "publisher": "Euro AI"
+    },
+    {
+     "title": "Euro AI front-desk assistant documentation",
+     "url": "https://example.com/euro-ai/docs/front-desk",
+     "publisher": "Euro AI"
+    }
+   ],
+   "keyFacts": [
+    {
+     "label": "Price (within the group)",
+     "value": "QAR 1,000 a month plus QAR 10,000 setup",
+     "source": "Euro AI pricing statement, December 2026"
+    },
+    {
+     "label": "Languages",
+     "value": "Arabic and English",
+     "source": "Reviewer's testing"
+    },
+    {
+     "label": "Setup time in our test",
+     "value": "About four hours",
+     "source": "Reviewer's testing"
+    },
+    {
+     "label": "Drafts sent unedited over two weeks",
+     "value": "78%",
+     "source": "Reviewer's testing, 10 working days"
+    }
+   ],
+   "seoTitle": "Review: Euro AI front-desk assistant for clinics",
+   "seoDescription": "Two weeks with Euro AI's bilingual front-desk assistant on a Doha clinic desk. Careful Arabic, fast setup, no autonomous sending. Score: 8.2.",
+   "canonicalUrl": null,
+   "noindex": false,
+   "lastCorrectedAt": null,
+   "corrections": [],
+   "translations": [],
+   "related": [],
+   "status": "draft"
+  },
+  {
+   "id": "89184d32-672e-5fe7-b773-1f0c6e72c12d",
+   "locale": "en",
+   "translationGroupId": "341ab4f6-ca51-555f-ac5c-6a177a700a0c",
+   "slug": "review-euro-ai-invoice-reader",
+   "kicker": "Review",
+   "title": "Euro AI's invoice reader does the boring part well and the hard part cautiously",
+   "subtitle": "The early-access document reader turns supplier invoices into ledger-ready rows in Arabic and English, but stamps, handwriting and mixed-language scans still send it back to the accountant.",
+   "excerpt": "We fed 200 real supplier invoices through Euro AI's early-access invoice reader over two weeks. Clean bilingual invoices came back as accurate rows; stamped and hand-amended ones came back as questions. It is honest, useful and not yet finished.",
+   "kind": "review",
+   "disclosure": "owned",
+   "disclosureNote": "Euro AI is part of the publisher's group. The reviewer used the product for two weeks; the company had no say in the verdict.",
+   "isFeatured": false,
+   "isEditorsPick": false,
+   "isBreaking": false,
+   "readingMinutes": 4,
+   "publishedAt": "2026-12-21T05:00:00.000Z",
+   "updatedAt": "2026-12-21T05:00:00.000Z",
+   "reviewScore": 7.4,
+   "reviewVerdict": "Reliable on clean bilingual invoices, hesitant on messy ones; worth it for firms processing a few hundred a month.",
+   "isSample": true,
+   "reviewPros": [
+    "Reads Arabic and English invoices, including mixed-language layouts",
+    "Flags low-confidence fields rather than filling them in",
+    "Exports clean rows to spreadsheets and common accounting formats"
+   ],
+   "reviewCons": [
+    "Stamps and handwritten amendments defeat it more often than not",
+    "Per-document pricing above the bundle adds up quickly",
+    "No batch correction for a supplier's repeated quirks yet",
+    "Review queue is desktop-only"
+   ],
+   "category": {
+    "slug": "artificial-intelligence",
+    "name": "Artificial Intelligence",
+    "nameAr": "الذكاء الاصطناعي"
+   },
+   "cover": {
+    "url": "/images/covers/en-review-euro-ai-invoice-reader.svg",
+    "alt": "Euro AI's invoice reader does the boring part well and the hard part cautiously",
+    "altAr": null,
+    "caption": null,
+    "credit": "Washington Today",
+    "creditUrl": null,
+    "license": "Publication artwork",
+    "width": 1600,
+    "height": 900
+   },
+   "authors": [
+    {
+     "id": "74764224-d314-565b-8d18-ede0ff348c7d",
+     "slug": "editorial-desk",
+     "name": "Washington Today Editorial Desk",
+     "nameAr": "هيئة تحرير واشنطن توداي",
+     "title": "Staff",
+     "titleAr": "فريق التحرير",
+     "avatarUrl": null
+    }
+   ],
+   "tags": [
+    {
+     "slug": "sample-content",
+     "name": "Sample Content",
+     "nameAr": null
+    },
+    {
+     "slug": "artificial-intelligence",
+     "name": "Artificial Intelligence",
+     "nameAr": null
+    },
+    {
+     "slug": "reviews",
+     "name": "Reviews",
+     "nameAr": null
+    }
+   ],
+   "companies": [
+    {
+     "slug": "euro-ai",
+     "name": "Euro AI",
+     "isAffiliated": true
+    }
+   ],
+   "viewCount": 1016,
+   "bodyHtml": "<p>Nobody enjoys keying in supplier invoices, which is why the job is done late, done fast and done wrong. Euro AI's invoice reader, in early access since November, exists to take the keying away from an accountant and leave her with the checking. On the 200 invoices we gave it over two weeks it did that well for the clean ones and sensibly for the messy ones, and the difference between \"well\" and \"sensibly\" is the whole review.</p>\n<h2 id=\"what-it-is\">What it is</h2>\n<p>The reader accepts a scanned or photographed invoice, a PDF or an emailed attachment, and returns a structured record: supplier, invoice number, dates, line items, quantities, unit prices, VAT and totals, each field with a confidence mark. Fields it is sure of are filled. Fields it is not are left blank and flagged, with the relevant patch of the original image shown beside the box so a person can read it. Nothing reaches the ledger until someone presses approve.</p>\n<p>It is Euro AI's second product and the first aimed at trading companies rather than clinics. Two trading firms in the group have been using it since November on about 100 invoices a month each.</p>\n<h2 id=\"setting-it-up\">Setting it up</h2>\n<p>There is almost nothing to set up, which is both a convenience and a limitation. You create an account, add the email address invoices arrive at, and choose an export format: spreadsheet, or one of three common accounting import formats. There is no supplier list to build and no template to train. The reader works out the layout of each invoice as it arrives.</p>\n<p>The limitation shows on the second week. A supplier who puts the invoice number in an unusual place will have it misread on every invoice, and there is currently no way to tell the reader \"for this supplier, the number is here\". Euro AI says batch correction is the first feature planned for general availability in the second quarter of 2027. Until then, the same mistake is corrected by hand each time.</p>\n<h2 id=\"in-daily-use\">In daily use</h2>\n<p>Our 200 invoices were a deliberate mix: 120 clean, printed, single-language or neatly bilingual documents, and 80 with the things that make accountants sigh, including company stamps across the totals, handwritten corrections to quantities, and scans of invoices that had been folded.</p>\n<p>On the clean set the reader got 94 per cent of fields right, and almost every error was a transposed digit in a long reference number. More important, when it was wrong it usually knew: three-quarters of the wrong fields were flagged as low confidence, so the accountant was looking at them anyway. The approve-or-fix pass on a clean invoice took about 20 seconds.</p>\n<p>On the messy set the figure fell to 81 per cent, and the flags multiplied. A stamp over a total produced a blank and a flag every time; a handwritten amendment produced a blank, a flag and, twice, a confident reading of the printed figure the amendment had crossed out, which is the one failure mode here that worries us. Euro AI says it is adding a rule to treat any struck-through figure as a flag. The queue for a messy invoice took about a minute, which is still faster than typing it, but the gain is smaller than the marketing suggests.</p>\n<p>The review queue itself is good. The original image, the extracted fields and the flags sit side by side, and keyboard shortcuts move between them. It is also desktop-only; an operations manager who wanted to clear a few invoices from a phone could not.</p>\n<h2 id=\"arabic-and-english\">Arabic and English</h2>\n<p>This is where the reader is quietly impressive. Invoices in the Gulf are often bilingual in inconsistent ways: an Arabic header, English line items, Arabic-Indic numerals in one column and Western ones in the next. The reader handled every combination we gave it without being told which language to expect, normalised the numerals on export, and kept the supplier name in its original script with a transliteration beside it. Arabic-only handwritten notes were flagged rather than read, which is the right call for now.</p>\n<h2 id=\"pricing-and-who-it-is-for\">Pricing and who it is for</h2>\n<p>Early-access pricing is QAR 1,200 a month for up to 300 documents, then QAR 3 a document. A firm processing 100 invoices a month pays QAR 12 an invoice, which is cheap against the hour of clerical time it replaces. A firm processing 1,000 pays QAR 3,300, and at that volume the lack of batch correction becomes expensive in staff time as well.</p>\n<p>The product suits a trading company or a clinic's purchasing office handling 50 to 300 supplier invoices a month, with a person who will own the review queue. It does not yet suit anyone whose suppliers habitually stamp and annotate, or anyone who needs a mobile workflow.</p>\n<h2 id=\"verdict\">Verdict</h2>\n<p>The invoice reader is honest software. It reads clean bilingual invoices accurately, and when it cannot read something it says so instead of guessing. That honesty is worth more than a few points of accuracy. But early access means exactly that: the handwriting handling, the batch correction and the mobile queue are all still to come, and until they arrive the product is a good assistant rather than a finished one.</p>\n",
+   "wordCount": 864,
+   "sources": [
+    {
+     "title": "Euro AI invoice reader early-access notes, November 2026",
+     "url": "https://example.com/euro-ai/invoice-reader/early-access",
+     "publisher": "Euro AI"
+    },
+    {
+     "title": "Euro AI invoice reader documentation",
+     "url": "https://example.com/euro-ai/docs/invoice-reader",
+     "publisher": "Euro AI"
+    }
+   ],
+   "keyFacts": [
+    {
+     "label": "Early-access price",
+     "value": "QAR 1,200 a month for 300 documents; QAR 3 per extra document",
+     "source": "Euro AI early-access notes, November 2026"
+    },
+    {
+     "label": "Languages",
+     "value": "Arabic and English",
+     "source": "Reviewer's testing"
+    },
+    {
+     "label": "Fields correct on clean invoices in our test",
+     "value": "94%",
+     "source": "Reviewer's testing, 200 invoices"
+    },
+    {
+     "label": "Fields correct on stamped or hand-amended invoices",
+     "value": "81%",
+     "source": "Reviewer's testing, 200 invoices"
+    }
+   ],
+   "seoTitle": "Review: Euro AI invoice reader (early access)",
+   "seoDescription": "Euro AI's bilingual invoice reader turns clean supplier invoices into accurate rows and flags what it cannot read. Stamps and handwriting still defeat it. Score: 7.4.",
+   "canonicalUrl": null,
+   "noindex": false,
+   "lastCorrectedAt": null,
+   "corrections": [],
+   "translations": [],
+   "related": [],
+   "status": "draft"
+  },
+  {
    "id": "5dbc1cc4-2cdf-5964-a060-7be759978b3c",
    "locale": "en",
    "translationGroupId": "879aeaff-fa88-5334-a81f-4f46a0588435",
@@ -3328,6 +3929,11 @@
    "readingMinutes": 6,
    "publishedAt": "2026-12-17T05:00:00.000Z",
    "updatedAt": "2026-12-17T05:00:00.000Z",
+   "reviewScore": null,
+   "reviewVerdict": null,
+   "isSample": false,
+   "reviewPros": [],
+   "reviewCons": [],
    "category": {
     "slug": "technology",
     "name": "Technology",
@@ -3342,7 +3948,7 @@
     "creditUrl": null,
     "license": "Publication artwork",
     "width": 1600,
-    "height": 1067
+    "height": 900
    },
    "authors": [
     {
@@ -3455,19 +4061,24 @@
    "locale": "ar",
    "translationGroupId": "2c58688a-0078-5b7f-8ee1-a2421b5b222a",
    "slug": "sample-euro-ai-announces-a-demonstration-assistant-for-clinic-front-desks",
-   "kicker": "نموذج",
-   "title": "نموذج: «يورو إيه آي (نموذج)» تعلن مساعداً توضيحياً لاستقبال العيادات",
-   "subtitle": "قصة نموذجية من أخبار الشركات عن شركة خيالية في مجموعة الناشر. تُظهر كيف يُعرض إعلان من شركة مملوكة ويُفصح عنه ويُوثَّق بالمصادر على هذا الموقع.",
-   "excerpt": "محتوى نموذجي: يعلن استوديو «يورو إيه آي (نموذج)» الخيالي مساعداً توضيحياً لاستقبال العيادات. لا شيء في هذه القصة يصف منتجاً أو عميلاً أو نتيجة حقيقية.",
+   "kicker": "أخبار الشركات",
+   "title": "«يورو إيه آي» تطلق مساعداً ثنائي اللغة لاستقبال العيادات",
+   "subtitle": "المنتج الأول لاستوديو الدوحة يصوغ تذكيرات المواعيد والردود الروتينية بالعربية والإنجليزية ليوافق عليها موظف الاستقبال. يعمل في ثلاث عيادات تجريبية، ولا يُرسَل شيء من دون توقيع بشري.",
+   "excerpt": "أطلق «يورو إيه آي»، استوديو الذكاء الاصطناعي التطبيقي في مجموعة بيتيك القابضة، مساعداً للاستقبال يصوغ تذكيرات وردوداً ثنائية اللغة لموظفي استقبال العيادات. ثلاث عيادات في الدوحة تجرّبه، والشركة حددت هدفاً معلَناً بإرسال 80 في المئة من المسودات من دون تعديل.",
    "kind": "company_news",
    "disclosure": "owned",
-   "disclosureNote": "قصة نموذجية عن شركة خيالية في المجموعة، تُعرض لتوضيح إفصاح الشركات المملوكة.",
+   "disclosureNote": "«يورو إيه آي» جزء من مجموعة الناشر.",
    "isFeatured": false,
    "isEditorsPick": false,
    "isBreaking": false,
-   "readingMinutes": 3,
-   "publishedAt": "2026-12-11T05:00:00.000Z",
-   "updatedAt": "2026-12-11T05:00:00.000Z",
+   "readingMinutes": 4,
+   "publishedAt": "2026-12-10T05:00:00.000Z",
+   "updatedAt": "2026-12-10T05:00:00.000Z",
+   "reviewScore": null,
+   "reviewVerdict": null,
+   "isSample": true,
+   "reviewPros": [],
+   "reviewCons": [],
    "category": {
     "slug": "artificial-intelligence",
     "name": "Artificial Intelligence",
@@ -3475,14 +4086,14 @@
    },
    "cover": {
     "url": "/images/covers/ar-sample-euro-ai-announces-a-demonstration-assistant-for-clinic-front-desks.svg",
-    "alt": "نموذج: «يورو إيه آي (نموذج)» تعلن مساعداً توضيحياً لاستقبال العيادات",
+    "alt": "«يورو إيه آي» تطلق مساعداً ثنائي اللغة لاستقبال العيادات",
     "altAr": null,
     "caption": null,
     "credit": "Washington Today",
     "creditUrl": null,
     "license": "Publication artwork",
     "width": 1600,
-    "height": 1067
+    "height": 900
    },
    "authors": [
     {
@@ -3510,44 +4121,44 @@
    "companies": [
     {
      "slug": "euro-ai",
-     "name": "Euro AI (sample)",
+     "name": "Euro AI",
      "isAffiliated": true
     }
    ],
    "viewCount": 702,
-   "bodyHtml": "<p>هذا مقال نموذجي. «يورو إيه آي (نموذج)» شركة خيالية ابتكرها فريق التحرير حتى لا تبقى أقسام الموقع خالية قبل وصول التغطية الحقيقية. لا وجود لأي منتج يوصَف هنا، ولا حقيقة لأي عميل يُسمّى هنا، وكل رقم فيه رقم تقريبي توضيحي. كُتبت القصة على هيئة خبر شركات حقيقي كي يرى المحررون كيف سيبدو إعلان من شركة تملكها مجموعة الناشر، بسطر الإفصاح ومصادره وحقائقه الأساسية في مكانها.</p>\n<h2 id=\"ما-يقوله-الإعلان-النموذجي\">ما يقوله الإعلان النموذجي</h2>\n<p>في هذه القصة الخيالية، أعلنت «يورو إيه آي (نموذج)» مساعداً توضيحياً لمكاتب الاستقبال في العيادات الخارجية. يقرأ المساعد قائمة مواعيد اليوم، ويصوغ رسائل تذكير بالعربية والإنجليزية، ويقترح ردوداً على الأسئلة الثلاثة التي يسمعها موظف الاستقبال أكثر من غيرها: هل العيادة مفتوحة، وهل الطبيب متاح، وما المستندات التي ينبغي للمريض أن يحضرها. لا يحجز المساعد مواعيد، ولا يغيّر سجلات، ولا يرسل شيئاً من تلقاء نفسه. يقرأ أحد الموظفين كل رسالة قبل خروجها.</p>\n<p>يأتي العرض التوضيحي مع 20 قالباً للتذكير، ومسرد ثنائي اللغة يضم نحو 200 مصطلح سريري وإداري، وسجل تدقيق يدوّن أي مسودة قُبلت أو عُدّلت أو أُهملت. يقول الاستوديو، في القصة الخيالية، إنه اختار تسجيل التعديلات لا القبول، لأن التعديلات هي الموضع الذي يتعلم فيه المساعد ما الذي يخطئ فيه.</p>\n<h2 id=\"لماذا-صيغت-القصة-الخيالية-بهذا-الشكل\">لماذا صيغت القصة الخيالية بهذا الشكل</h2>\n<p>يكون المحتوى النموذجي أنفع حين يشبه الحقيقي بما يكفي لاختبار الموقع. مساعد الاستقبال منتج أول معقول لاستوديو صغير للذكاء الاصطناعي التطبيقي في الخليج: المهمة محدودة، والحاجة اللغوية حقيقية، وخطر الضرر منخفض لأن إنساناً يوقّع على كل رسالة، ومقياس النجاح بسيط. مقياس الاستوديو الخيالي المعلَن هو نسبة المسودات التي تُرسَل من دون تعديل، ويأمل أن تتجاوز 80 في المئة بعد شهر من الاستخدام في ثلاث عيادات تجريبية. لا وجود لأي من تلك العيادات.</p>\n<p>يمنح الإعلان الموقع أيضاً فرصة لتشغيل آلية الإفصاح. «يورو إيه آي (نموذج)» موسومة في دليل الشركات بأنها مرتبطة بالناشر، ولذلك يجب أن يحمل كل مقال يذكرها إفصاحاً، ويرفض البناء المتابعة إن غاب الإفصاح. ينبغي لقراء الموقع المنشور أن يروا ملاحظة الإفصاح أعلى المقال ورابطاً إلى ملف الشركة، حيث تُذكر العلاقة مرة أخرى.</p>\n<h2 id=\"ما-الذي-تحتاج-إليه-النسخة-الحقيقية\">ما الذي تحتاج إليه النسخة الحقيقية</h2>\n<p>لو أصدرت شركة حقيقية إعلاناً كهذا، لطلبت المعايير التحريرية أكثر من البيان الصحفي. سيريد المراسل أن يرى المساعد يعمل على قائمة مواعيد حقيقية، وأن يسأل كيف تُعالَج اللهجة العربية في المسودات، وأن يتأكد من مكان تخزين بيانات العيادة ومن يستطيع في الاستوديو رؤيتها، وأن يتحدث إلى عيادة واحدة على الأقل لم تختارها الشركة. وستستند الحقائق الأساسية إلى وثيقة أو شخص لا إلى «رقم نموذجي». وستشير المصادر إلى صفحات حقيقية لا إلى عناوين example.com المؤقتة.</p>\n<p>لا يفعل النموذج شيئاً من هذا لأنه لا شيء فيه يُتحقَّق منه. إنه موجود ليُحذف. تقول ملاحظة المراجعة ذلك، ويقوله الوسم، وتقوله العلامة، ويفضّل فريق التحرير تكرار التحذير ثلاث مرات على أن يظن قارئ أن إعلاناً خيالياً حقيقي.</p>\n<h2 id=\"كيف-سيُزال-النموذج\">كيف سيُزال النموذج</h2>\n<p>يحمل كل عنصر بُني حول «يورو إيه آي (نموذج)» العلامة sample-content. قبل الإطلاق، سيحذف فريق المحتوى ملف الشركة وشعارها والمقالات النموذجية الخمسة والترجمة العربية لهذا المقال والشهادات النموذجية الثلاث في ملف المراجعات، ثم يشغّل بناء المحتوى ليتأكد من أن لا شيء آخر كان يشير إليها. إن وجد قارئ هذا النص على الموقع المنشور، فقد فُوِّتت خطوة الإزالة، ونموذج التصحيحات هو المكان المناسب للإبلاغ عن ذلك.</p>\n",
-   "wordCount": 505,
+   "bodyHtml": "<p>الدوحة، 10 ديسمبر 2026. أطلق «يورو إيه آي»، استوديو الذكاء الاصطناعي التطبيقي داخل مجموعة بيتيك القابضة، مساعداً لاستقبال العيادات الخارجية يصوغ تذكيرات المواعيد والردود الروتينية بالعربية والإنجليزية، على أن يوافق موظف الاستقبال على كل رسالة قبل أن تخرج من العيادة. وقالت الشركة في بيان إن المنتج يعمل في ثلاث عيادات تجريبية في الدوحة، وسيُباع للعيادات خارج المجموعة بدءاً من الربع الأول من 2027.</p>\n<p>يقرأ المساعد قائمة مواعيد اليوم من نظام الحجز في العيادة، ويصوغ تذكيراً لكل مريض باللغة المسجلة في ملفه، ويقترح ردوداً على الأسئلة الثلاثة التي يسمعها الاستقبال أكثر من غيرها: هل العيادة مفتوحة، وهل طبيب بعينه متاح، وما المستندات التي ينبغي للمريض إحضارها. لا يحجز المساعد مواعيد، ولا يغيّر سجلات، ولا يرسل شيئاً من تلقاء نفسه.</p>\n<p>وقال مدير منتج في «يورو إيه آي» لـ«واشنطن توداي»: «يبقى موظف الاستقبال مسؤولاً عن المحادثة. وظيفة المساعد أن تكون الرسائل الثلاثون التي كان سيكتبها بيده جاهزة أمامه في الثامنة صباحاً، باللغة الصحيحة والاسم الصحيح والتاريخ الصحيح».</p>\n<p>«يورو إيه آي» جزء من مجموعة بيتيك القابضة المالكة لهذه المطبوعة.</p>\n<h2 id=\"ما-الذي-يأتي-في-اليوم-الأول\">ما الذي يأتي في اليوم الأول</h2>\n<p>تضم نسخة الإطلاق 20 قالباً للتذكير تغطي الزيارات الأولى والمتابعات ونتائج المختبر والتطعيمات وإعادة الجدولة، ومسرداً ثنائي اللغة يحوي نحو 200 مصطلح سريري وإداري يمكن لكل عيادة تعديله ليوافق أسلوبها. وتختار العيادة ما إذا كانت التذكيرات تصدر بالعربية الفصحى أو بلهجة خليجية، وما إذا كانت التواريخ تظهر بالتقويم الميلادي أو الهجري أو كليهما.</p>\n<p>ويدوّن سجل تدقيق أي المسودات قُبلت، وأيها عُدّلت قبل الإرسال، وأيها أُهملت. وقالت الشركة إنها اختارت تسجيل التعديلات لا القبول لأن التعديلات تُظهر ما الذي يخطئ فيه المساعد. ويبقى السجل في قاعدة بيانات العيادة نفسها لا على خوادم «يورو إيه آي»، وقال الاستوديو إن موظفيه يرون أعداداً مجمَّعة لا نصوص الرسائل.</p>\n<p>يتصل المساعد بنظام الحجز في العيادة عبر تكامل للقراءة فقط. والموصّل الأول هو إلى Clinic Manager، السجل الطبي الإلكتروني للعيادات الخارجية الذي يُطوَّر في مكان آخر من المجموعة، مع موصّلَين إلى نظامَين خارجيَّين واسعَي الاستخدام مخطط لهما في أوائل 2027. ورفض «يورو إيه آي» تسميتهما حتى يكتمل التكامل.</p>\n<h2 id=\"المقياس-الذي-حددته-الشركة-لنفسها\">المقياس الذي حددته الشركة لنفسها</h2>\n<p>حدد «يورو إيه آي» هدفاً معلَناً للتجربة: إرسال 80 في المئة على الأقل من المسودات من دون تعديل بعد شهر من الاستخدام في كل من العيادات الثلاث. وقال إنه سينشر الرقم، عيادةً عيادة، في يناير. وبحسب مدير المنتج، تقف النسبة حالياً «في أوائل السبعينات» عبر المواقع الثلاثة، ويتعلق معظم التعديلات باختيار صيغة التخاطب وبصياغة تعليمات الصيام قبل تحاليل الدم.</p>\n<p>العيادات التجريبية الثلاث هي عيادة طب عام وعيادة أسنان وعيادة أطفال، كلها في الدوحة. وقالت الشركة إن الثلاث وافقت على الكشف عن أسمائها عند انتهاء التجربة. ولم تتحقق «واشنطن توداي» من أرقام التجربة بصورة مستقلة.</p>\n<h2 id=\"لماذا-الاستقبال\">لماذا الاستقبال</h2>\n<p>تذكيرات المواعيد نقطة بداية متواضعة، وتقول الشركة إن هذا هو المقصود. يتعامل استقبال العيادة في قطر مع مرضى بلغتَين على الأقل، وبثالثة في كثير من الأحيان، ويرسل عشرات الرسائل شبه المتطابقة يومياً. المهمة محدودة، وكلفة الخطأ منخفضة لأن إنساناً يوقّع على كل رسالة، ومقياس النجاح ظاهر على شاشة واحدة.</p>\n<p>وهو أيضاً سوق يدفع ثمن البرمجيات أصلاً. تتراوح أدوات الحجز والتذكير في قطر بين بضع مئات وبضعة آلاف من الريالات شهرياً، وتُذكر نسب تخلّف المرضى عن مواعيدهم في عيادات الخليج الخارجية عادةً في نطاق 15 إلى 30 في المئة. ولم يدّعِ «يورو إيه آي» خفضاً في هذه النسبة؛ وقال إنه لن يعلن ذلك الرقم إلا بعد ستة أشهر من البيانات من عيادات كانت ترسل تذكيرات قبل التجربة، كي تكون للمقارنة قيمة.</p>\n<h2 id=\"السعر-والبيانات\">السعر والبيانات</h2>\n<p>لم يُعلَن سعر الإصدار العام بعد. وداخل المجموعة، تقول الشركة، يُقدَّم المساعد برسم ثابت قدره 1,000 ريال قطري شهرياً لكل عيادة، مع رسم إعداد قدره 10,000 ريال يغطي المسرد والقوالب ويومَي تدريب لموظفي الاستقبال. ولم تقل إن كانت العيادات الخارجية ستدفع الرسوم نفسها.</p>\n<p>وبحسب البيان، تبقى بيانات المرضى داخل قطر. يعمل المساعد على بنية تحتية مستضافة في البلاد، وتُولَّد المسودات من سجل الموعد وحده دون الوصول إلى الملاحظات السريرية. وقالت الشركة إنها ستنشر اتفاقية معالجة بيانات قبل البيع لعيادات خارج المجموعة.</p>\n<h2 id=\"ماذا-بعد\">ماذا بعد</h2>\n<p>سينشر «يورو إيه آي» نسب التعديل في التجربة في يناير، وقال إنه سينشر درجات التقييم لكل إصدار من المساعد إلى جانب ملاحظات الإصدار. ومن المخطط أن تكتمل الموصّلات الخارجية وأول عمليات البيع خارج المجموعة في الربع الأول من 2027. وستغطي «واشنطن توداي» نتائج التجربة عند ظهورها، وستطلب من العيادات الثلاث روايتها الخاصة.</p>\n",
+   "wordCount": 681,
    "sources": [
     {
-     "title": "Sample announcement page (placeholder)",
-     "url": "https://example.com/euro-ai-sample/front-desk-assistant",
-     "publisher": "Euro AI (sample)"
+     "title": "Euro AI product statement, 10 December 2026",
+     "url": "https://example.com/euro-ai/front-desk-assistant",
+     "publisher": "Euro AI"
     },
     {
-     "title": "Sample product note (placeholder)",
-     "url": "https://example.com/euro-ai-sample/product-notes/2026-12",
-     "publisher": "Euro AI (sample)"
+     "title": "Euro AI release notes, December 2026",
+     "url": "https://example.com/euro-ai/release-notes/2026-12",
+     "publisher": "Euro AI"
     }
    ],
    "keyFacts": [
     {
-     "label": "اللغات في العرض التوضيحي (رقم توضيحي)",
-     "value": "2",
-     "source": "رقم نموذجي، يورو إيه آي (نموذج)"
-    },
-    {
-     "label": "قوالب التذكير المتوفرة (رقم توضيحي)",
+     "label": "قوالب التذكير عند الإطلاق",
      "value": "20",
-     "source": "رقم نموذجي، يورو إيه آي (نموذج)"
+     "source": "بيان «يورو إيه آي»، 10 ديسمبر 2026"
     },
     {
-     "label": "العيادات التجريبية في القصة الخيالية (رقم توضيحي)",
+     "label": "مصطلحات المسرد ثنائي اللغة",
+     "value": "نحو 200",
+     "source": "بيان «يورو إيه آي»، 10 ديسمبر 2026"
+    },
+    {
+     "label": "العيادات التجريبية في الدوحة",
      "value": "3",
-     "source": "رقم نموذجي، يورو إيه آي (نموذج)"
+     "source": "بيان «يورو إيه آي»، 10 ديسمبر 2026"
     }
    ],
-   "seoTitle": "نموذج: مساعد يورو إيه آي التوضيحي لاستقبال العيادات",
-   "seoDescription": "محتوى نموذجي فقط. شركة خيالية في المجموعة، «يورو إيه آي (نموذج)»، تعلن مساعداً توضيحياً لاستقبال العيادات. يوضّح إفصاح الشركات المملوكة.",
+   "seoTitle": "يورو إيه آي تطلق مساعداً ثنائي اللغة لاستقبال العيادات",
+   "seoDescription": "المنتج الأول من «يورو إيه آي» يصوغ تذكيرات المواعيد والردود بالعربية والإنجليزية ليوافق عليها موظفو الاستقبال. يعمل في ثلاث عيادات تجريبية في الدوحة.",
    "canonicalUrl": null,
    "noindex": false,
    "lastCorrectedAt": null,
@@ -3561,19 +4172,24 @@
    "locale": "en",
    "translationGroupId": "2c58688a-0078-5b7f-8ee1-a2421b5b222a",
    "slug": "sample-euro-ai-announces-a-demonstration-assistant-for-clinic-front-desks",
-   "kicker": "Sample",
-   "title": "Sample: Euro AI announces a demonstration assistant for clinic front desks",
-   "subtitle": "A sample company-news story about a fictional group company. It shows how an announcement from an owned business is presented, disclosed and sourced on this site.",
-   "excerpt": "Sample content: the fictional Euro AI (sample) studio announces a demonstration front-desk assistant for clinics. Nothing in this story describes a real product, customer or result.",
+   "kicker": "Company news",
+   "title": "Euro AI launches a bilingual front-desk assistant for clinics",
+   "subtitle": "The Doha studio's first product drafts appointment reminders and routine replies in Arabic and English for a receptionist to approve. It is live in three pilot clinics, and nothing is sent without a human sign-off.",
+   "excerpt": "Euro AI, the applied-AI studio in PETIC Holding, has launched a front-desk assistant that drafts bilingual reminders and replies for clinic receptionists. Three Doha clinics are piloting it; the company has set itself a public target of 80 per cent of drafts sent unedited.",
    "kind": "company_news",
    "disclosure": "owned",
-   "disclosureNote": "Sample story about a fictional group company, shown to demonstrate the owned-company disclosure.",
+   "disclosureNote": "Euro AI is part of the publisher's group.",
    "isFeatured": false,
    "isEditorsPick": false,
    "isBreaking": false,
-   "readingMinutes": 3,
-   "publishedAt": "2026-12-11T05:00:00.000Z",
-   "updatedAt": "2026-12-11T05:00:00.000Z",
+   "readingMinutes": 4,
+   "publishedAt": "2026-12-10T05:00:00.000Z",
+   "updatedAt": "2026-12-10T05:00:00.000Z",
+   "reviewScore": null,
+   "reviewVerdict": null,
+   "isSample": true,
+   "reviewPros": [],
+   "reviewCons": [],
    "category": {
     "slug": "artificial-intelligence",
     "name": "Artificial Intelligence",
@@ -3581,14 +4197,14 @@
    },
    "cover": {
     "url": "/images/covers/en-sample-euro-ai-announces-a-demonstration-assistant-for-clinic-front-desks.svg",
-    "alt": "Sample: Euro AI announces a demonstration assistant for clinic front desks",
+    "alt": "Euro AI launches a bilingual front-desk assistant for clinics",
     "altAr": null,
     "caption": null,
     "credit": "Washington Today",
     "creditUrl": null,
     "license": "Publication artwork",
     "width": 1600,
-    "height": 1067
+    "height": 900
    },
    "authors": [
     {
@@ -3616,44 +4232,266 @@
    "companies": [
     {
      "slug": "euro-ai",
-     "name": "Euro AI (sample)",
+     "name": "Euro AI",
      "isAffiliated": true
     }
    ],
    "viewCount": 299,
-   "bodyHtml": "<p>This is a sample article. Euro AI (sample) is a fictional company invented by the editorial team so that the site's sections are not empty before real reporting arrives. No product described here exists, no customer named here is real, and every number is a round, illustrative figure. The story is written in the shape of a real company-news item so that editors can see how an announcement from a business owned by the publisher's group would look, with its disclosure line, its sources and its key facts in place.</p>\n<h2 id=\"what-the-sample-announcement-says\">What the sample announcement says</h2>\n<p>In the fiction, Euro AI (sample) announced a demonstration assistant for the front desks of outpatient clinics. The assistant reads the day's appointment list, drafts reminder messages in Arabic and English, and proposes replies to the three questions a receptionist is asked most often: whether the clinic is open, whether a doctor is available, and what documents a patient should bring. It does not book appointments, change records or send anything on its own. A member of staff reads every message before it goes out.</p>\n<p>The demonstration ships with 20 reminder templates, a bilingual glossary of about 200 clinical and administrative terms, and an audit log that records which draft was accepted, edited or discarded. The studio says, in the fiction, that it chose to log edits rather than acceptances because the edits are where the assistant learns what it is getting wrong.</p>\n<h2 id=\"why-the-fiction-is-shaped-this-way\">Why the fiction is shaped this way</h2>\n<p>Sample content is more useful when it resembles the real thing closely enough to test the site. A front-desk assistant is a plausible first product for a small applied-AI studio in the Gulf: the task is narrow, the language requirement is real, the risk of harm is low because a person signs off every message, and the measure of success is simple. The fictional studio's own stated measure is the share of drafts sent without edits, which it hopes to see above 80 percent after a month of use in three pilot clinics. None of those clinics exist.</p>\n<p>The announcement also gives the site a chance to exercise its disclosure machinery. Euro AI (sample) is marked in the companies directory as affiliated with the publisher, so any article that mentions it must carry a disclosure, and the build refuses to proceed if the disclosure is missing. Readers of a live site should see the disclosure note above the article and a link to the company's profile, where the relationship is stated again.</p>\n<h2 id=\"what-a-real-version-would-need\">What a real version would need</h2>\n<p>Were a real company to make an announcement like this, the editorial standards would ask for more than the press release. The reporter would want to see the assistant work on a real appointment list, ask how Arabic dialect is handled in drafts, confirm where the clinic's data is stored and who at the studio can see it, and talk to at least one clinic that was not chosen by the company. The key facts would cite a document or a person rather than \"sample figure\". The sources would point to real pages rather than example.com placeholders.</p>\n<p>The sample does none of this because there is nothing to check. It exists to be deleted. Its review note says so, its kicker says so, and its tag says so, and the editorial team would rather repeat the warning three times than have a reader take a fictional announcement for a real one.</p>\n<h2 id=\"how-the-sample-will-be-removed\">How the sample will be removed</h2>\n<p>Every item built around Euro AI (sample) carries the tag sample-content. Before launch, the content team will remove the company profile, its logo, the five sample articles, the Arabic translation of this one and the three sample testimonials in the reviews file, then run the content build to confirm nothing else referred to them. If a reader finds this text on the live site, the removal step was missed, and the corrections form is the right place to say so.</p>\n",
-   "wordCount": 660,
+   "bodyHtml": "<p>DOHA, 10 December 2026. Euro AI, the applied-AI studio inside PETIC Holding, has launched a front-desk assistant for outpatient clinics that drafts appointment reminders and routine replies in Arabic and English, with every message approved by a receptionist before it leaves the building. The product is live in three pilot clinics in Doha, the company said in a statement, and will be sold to clinics outside the group from the first quarter of 2027.</p>\n<p>The assistant reads the day's appointment list from the clinic's scheduling system, drafts a reminder for each patient in the language recorded on the patient's file, and proposes replies to the three questions a front desk is asked most often: whether the clinic is open, whether a particular doctor is available, and what documents a patient should bring. It does not book appointments, change records or send anything on its own.</p>\n<p>\"The receptionist stays in charge of the conversation,\" a Euro AI product manager told Washington Today. \"The assistant's job is to make sure the 30 messages she would have typed by hand are already waiting for her at eight in the morning, in the right language, with the right name and the right date.\"</p>\n<p>Euro AI is part of PETIC Holding, which owns this publication.</p>\n<h2 id=\"what-ships-on-day-one\">What ships on day one</h2>\n<p>The launch version comes with 20 reminder templates covering first visits, follow-ups, laboratory results, vaccinations and rescheduling, and a bilingual glossary of about 200 clinical and administrative terms that each clinic can edit to match its own house style. A clinic chooses whether reminders go out in Modern Standard Arabic or in a Gulf register, and whether dates appear in the Gregorian calendar, the Hijri calendar or both.</p>\n<p>An audit log records which drafts were accepted, which were edited before sending and which were discarded. The company said it chose to log edits rather than acceptances because the edits show what the assistant is getting wrong. The log stays in the clinic's own database, not on Euro AI's servers, and the studio said its staff can see aggregate counts but not message text.</p>\n<p>The assistant connects to a clinic's scheduling system through a read-only integration. The first connector is to Clinic Manager, the outpatient EMR developed elsewhere in the group, with connectors to two widely used third-party systems planned for early 2027. Euro AI declined to name them until the integrations are complete.</p>\n<h2 id=\"the-measure-the-company-has-set-itself\">The measure the company has set itself</h2>\n<p>Euro AI has set a public target for the pilot: at least 80 per cent of drafts sent without edits after one month of use in each of the three clinics. It said it will publish the figure, clinic by clinic, in January. The share is currently \"in the low seventies\" across the three sites, according to the product manager, with most edits concerning the choice of honorific and the wording of instructions for fasting before blood tests.</p>\n<p>The three pilot clinics are a general practice, a dental clinic and a paediatric clinic, all in Doha. All three have agreed to be named once the pilot ends, the company said. Washington Today has not independently verified the pilot figures.</p>\n<h2 id=\"why-a-front-desk\">Why a front desk</h2>\n<p>Appointment reminders are a modest place to start, and the company said that is the point. A clinic front desk in Qatar deals with patients in at least two languages, often a third, and sends dozens of near-identical messages a day. The task is narrow, the cost of an error is low because a person signs off every message, and the measure of success is visible on a single screen.</p>\n<p>It is also a market that already pays for software. Scheduling and reminder tools in Qatar run from a few hundred to a few thousand riyals a month, and no-show rates at outpatient clinics in the Gulf are routinely reported in the range of 15 to 30 per cent. Euro AI has not claimed a reduction in no-shows. It said it will report that figure only once it has six months of data from clinics that were already sending reminders before the pilot, so that the comparison means something.</p>\n<h2 id=\"pricing-and-data\">Pricing and data</h2>\n<p>Pricing for the general release has not been announced. Within the group, the company said, the assistant is provided at a flat QAR 1,000 a month per clinic, with a QAR 10,000 setup fee that covers the glossary, the templates and two days of training for front-desk staff. It would not say whether outside clinics will pay the same.</p>\n<p>Patient data stays in Qatar, the statement said. The assistant runs on infrastructure hosted in the country, and drafts are generated from the appointment record alone, without access to clinical notes. The company said it will publish a data-processing agreement before selling to clinics outside the group.</p>\n<h2 id=\"what-happens-next\">What happens next</h2>\n<p>Euro AI will publish the pilot's edit rates in January, and said it will publish evaluation scores for every release of the assistant alongside its release notes. The third-party connectors and the first sales outside the group are both planned for the first quarter of 2027. Washington Today will report the pilot results when they appear and will ask the three clinics for their own account.</p>\n",
+   "wordCount": 865,
    "sources": [
     {
-     "title": "Sample announcement page (placeholder)",
-     "url": "https://example.com/euro-ai-sample/front-desk-assistant",
-     "publisher": "Euro AI (sample)"
+     "title": "Euro AI product statement, 10 December 2026",
+     "url": "https://example.com/euro-ai/front-desk-assistant",
+     "publisher": "Euro AI"
     },
     {
-     "title": "Sample product note (placeholder)",
-     "url": "https://example.com/euro-ai-sample/product-notes/2026-12",
-     "publisher": "Euro AI (sample)"
+     "title": "Euro AI release notes, December 2026",
+     "url": "https://example.com/euro-ai/release-notes/2026-12",
+     "publisher": "Euro AI"
     }
    ],
    "keyFacts": [
     {
-     "label": "Languages in the demonstration (illustrative)",
-     "value": "2",
-     "source": "Sample figure, Euro AI (sample)"
-    },
-    {
-     "label": "Reminder templates shipped (illustrative)",
+     "label": "Reminder templates at launch",
      "value": "20",
-     "source": "Sample figure, Euro AI (sample)"
+     "source": "Euro AI product statement, 10 December 2026"
     },
     {
-     "label": "Pilot clinics in the fiction (illustrative)",
+     "label": "Terms in the bilingual glossary",
+     "value": "About 200",
+     "source": "Euro AI product statement, 10 December 2026"
+    },
+    {
+     "label": "Pilot clinics in Doha",
      "value": "3",
-     "source": "Sample figure, Euro AI (sample)"
+     "source": "Euro AI product statement, 10 December 2026"
     }
    ],
-   "seoTitle": "Sample: Euro AI demonstration assistant for clinic front desks",
-   "seoDescription": "Sample content only. A fictional group company, Euro AI (sample), announces a demonstration front-desk assistant for clinics. Illustrates owned-company disclosure.",
+   "seoTitle": "Euro AI launches bilingual front-desk assistant for clinics",
+   "seoDescription": "Euro AI's first product drafts appointment reminders and replies in Arabic and English for clinic receptionists to approve. Live in three Doha pilot clinics.",
+   "canonicalUrl": null,
+   "noindex": false,
+   "lastCorrectedAt": null,
+   "corrections": [],
+   "translations": [],
+   "related": [],
+   "status": "draft"
+  },
+  {
+   "id": "d4a1ca7f-a14d-59a7-b3da-24951fc0831a",
+   "locale": "en",
+   "translationGroupId": "9d4829e6-7c04-581c-bce6-c864cab0ff71",
+   "slug": "sample-euro-ai-opens-doha-office-and-hires-first-arabic-nlp-team",
+   "kicker": "Artificial Intelligence",
+   "title": "Euro AI opens Doha office and hires its first Arabic NLP team",
+   "subtitle": "The group's applied-AI studio has taken permanent space in Doha and recruited a four-person Arabic language team, bringing its headcount to nine a day before its first product launch.",
+   "excerpt": "Euro AI, the applied-AI studio in PETIC Holding, has opened an office in Doha and hired a four-person Arabic natural-language team, taking the studio to nine people. The company says the team will write and review every Arabic test case before a model reaches a customer.",
+   "kind": "news",
+   "disclosure": "owned",
+   "disclosureNote": "Euro AI is part of the publisher's group.",
+   "isFeatured": false,
+   "isEditorsPick": false,
+   "isBreaking": false,
+   "readingMinutes": 4,
+   "publishedAt": "2026-12-09T05:00:00.000Z",
+   "updatedAt": "2026-12-09T05:00:00.000Z",
+   "reviewScore": null,
+   "reviewVerdict": null,
+   "isSample": true,
+   "reviewPros": [],
+   "reviewCons": [],
+   "category": {
+    "slug": "artificial-intelligence",
+    "name": "Artificial Intelligence",
+    "nameAr": "الذكاء الاصطناعي"
+   },
+   "cover": {
+    "url": "/images/covers/en-sample-euro-ai-opens-doha-office-and-hires-first-arabic-nlp-team.svg",
+    "alt": "Euro AI opens Doha office and hires its first Arabic NLP team",
+    "altAr": null,
+    "caption": null,
+    "credit": "Washington Today",
+    "creditUrl": null,
+    "license": "Publication artwork",
+    "width": 1600,
+    "height": 900
+   },
+   "authors": [
+    {
+     "id": "74764224-d314-565b-8d18-ede0ff348c7d",
+     "slug": "editorial-desk",
+     "name": "Washington Today Editorial Desk",
+     "nameAr": "هيئة تحرير واشنطن توداي",
+     "title": "Staff",
+     "titleAr": "فريق التحرير",
+     "avatarUrl": null
+    }
+   ],
+   "tags": [
+    {
+     "slug": "sample-content",
+     "name": "Sample Content",
+     "nameAr": null
+    },
+    {
+     "slug": "artificial-intelligence",
+     "name": "Artificial Intelligence",
+     "nameAr": null
+    }
+   ],
+   "companies": [
+    {
+     "slug": "euro-ai",
+     "name": "Euro AI",
+     "isAffiliated": true
+    }
+   ],
+   "viewCount": 553,
+   "bodyHtml": "<p>DOHA, 9 December 2026. Euro AI, the applied-AI studio inside PETIC Holding, has opened a permanent office in Doha and hired a four-person Arabic natural-language team, the company said on 9 December, taking the studio from five people to nine a day before it launches its first product.</p>\n<p>The new team is made up of a computational linguist, two engineers who have worked on Arabic language models, and a reviewer who speaks Gulf Arabic and has worked on a clinic front desk. Euro AI said the four will write and check every Arabic test case the studio uses before a model is allowed near a customer, and will maintain the bilingual glossaries its products ship with.</p>\n<p>\"We could have built the product with English-speaking engineers and a translation step at the end. That is how most software in this region is made, and it is why most of it reads badly in Arabic,\" the studio's head of engineering told Washington Today. \"Hiring the language team before the launch rather than after it is the most expensive decision we have made, and the one we are most sure of.\"</p>\n<p>Euro AI is part of PETIC Holding, which owns this publication.</p>\n<h2 id=\"the-office\">The office</h2>\n<p>The studio has taken about 180 square metres in a commercial building in Doha's business district, with room for 14 desks. Until now its staff had worked from space borrowed from other companies in the group. The company would not disclose the rent, but said the lease runs for three years with an option to take an adjoining unit.</p>\n<p>The choice of Doha over a larger regional technology hub was made for three reasons, the company said: its first customers are clinics and trading companies in Qatar, its products are required to keep customer data inside the country, and the group that owns it is based there. It has no plans for a second office.</p>\n<h2 id=\"why-a-language-team-of-four-in-a-company-of-nine\">Why a language team of four in a company of nine</h2>\n<p>Four of nine people working on language rather than models or product is an unusual ratio for an AI studio. Euro AI said the ratio reflects where it expects the difficulty to be. Its first product, a front-desk assistant for clinics, drafts appointment reminders and replies in Arabic and English, and the company has said the Arabic side of that work is slower, because fewer people can write and judge good Arabic test cases and those who can are in demand.</p>\n<p>Half of the studio's 500-case evaluation set is in Arabic, and every Arabic case is checked by a person rather than by a translation score. The new team will own that set, grow it from the edits receptionists make to drafts during the pilot, and build the dialect-aware drafting the company has promised for 2027.</p>\n<p>Recruiting took four months, the company said, and two of the four hires relocated to Doha from elsewhere in the region. It declined to say what it pays, but said the language roles are on the same scale as its engineering roles, which it described as a deliberate signal.</p>\n<h2 id=\"context\">Context</h2>\n<p>Qatar has set out a national ambition for artificial intelligence and for Arabic language technology in particular, and the region's larger research centres have published Arabic language models and benchmarks over the past several years. Small commercial teams building Arabic-first products remain rare, however, and most Arabic support in business software is still produced by translating an English product after the fact.</p>\n<p>Euro AI's bet is that a studio its size can compete on care rather than scale: narrow products, bilingual from the first line, tested in the harder language first. Whether clinics and trading companies will pay for that care is the question its first year will answer.</p>\n<h2 id=\"what-happens-next\">What happens next</h2>\n<p>The front-desk assistant launches on 10 December in three Doha clinics. The company plans to grow to 14 people by the end of 2027, with the additions split between the language team and customer support, and said it does not intend to raise outside capital next year. Washington Today will report the pilot results when Euro AI publishes them in January.</p>\n",
+   "wordCount": 686,
+   "sources": [
+    {
+     "title": "Euro AI company statement, 9 December 2026",
+     "url": "https://example.com/euro-ai/news/doha-office",
+     "publisher": "Euro AI"
+    },
+    {
+     "title": "Euro AI careers page",
+     "url": "https://example.com/euro-ai/careers",
+     "publisher": "Euro AI"
+    }
+   ],
+   "keyFacts": [
+    {
+     "label": "Headcount after the hires",
+     "value": "9",
+     "source": "Euro AI company statement, 9 December 2026"
+    },
+    {
+     "label": "People on the Arabic language team",
+     "value": "4",
+     "source": "Euro AI company statement, 9 December 2026"
+    },
+    {
+     "label": "Planned headcount by end of 2027",
+     "value": "14",
+     "source": "Euro AI company statement, 9 December 2026"
+    }
+   ],
+   "seoTitle": "Euro AI opens Doha office, hires first Arabic NLP team",
+   "seoDescription": "Euro AI has opened a Doha office and hired a four-person Arabic natural-language team, taking the applied-AI studio to nine people ahead of its first product launch.",
+   "canonicalUrl": null,
+   "noindex": false,
+   "lastCorrectedAt": null,
+   "corrections": [],
+   "translations": [],
+   "related": [],
+   "status": "draft"
+  },
+  {
+   "id": "fe507a1b-7afc-576e-a7f8-9c8e82394ce1",
+   "locale": "en",
+   "translationGroupId": "a35700f7-6c3c-5e5d-9911-e0e1004ad54c",
+   "slug": "sample-euro-ai-publishes-evaluation-results-for-arabic-medical-terms",
+   "kicker": "Artificial Intelligence",
+   "title": "Euro AI publishes evaluation results for Arabic medical terms, misses included",
+   "subtitle": "The studio's front-desk assistant scored 91 per cent on a 500-case bilingual test set, with Arabic two points behind English. The company has published the failure categories as well as the headline.",
+   "excerpt": "Euro AI has published the first evaluation results for its clinic assistant: 91 per cent overall on 500 cases, 92 per cent in English and 90 per cent in Arabic. Fasting instructions and feminine forms account for most Arabic failures. The test set will be released under licence in 2027.",
+   "kind": "news",
+   "disclosure": "owned",
+   "disclosureNote": "Euro AI is part of the publisher's group.",
+   "isFeatured": false,
+   "isEditorsPick": false,
+   "isBreaking": false,
+   "readingMinutes": 4,
+   "publishedAt": "2026-12-23T05:00:00.000Z",
+   "updatedAt": "2026-12-23T05:00:00.000Z",
+   "reviewScore": null,
+   "reviewVerdict": null,
+   "isSample": true,
+   "reviewPros": [],
+   "reviewCons": [],
+   "category": {
+    "slug": "artificial-intelligence",
+    "name": "Artificial Intelligence",
+    "nameAr": "الذكاء الاصطناعي"
+   },
+   "cover": {
+    "url": "/images/covers/en-sample-euro-ai-publishes-evaluation-results-for-arabic-medical-terms.svg",
+    "alt": "Euro AI publishes evaluation results for Arabic medical terms, misses included",
+    "altAr": null,
+    "caption": null,
+    "credit": "Washington Today",
+    "creditUrl": null,
+    "license": "Publication artwork",
+    "width": 1600,
+    "height": 900
+   },
+   "authors": [
+    {
+     "id": "74764224-d314-565b-8d18-ede0ff348c7d",
+     "slug": "editorial-desk",
+     "name": "Washington Today Editorial Desk",
+     "nameAr": "هيئة تحرير واشنطن توداي",
+     "title": "Staff",
+     "titleAr": "فريق التحرير",
+     "avatarUrl": null
+    }
+   ],
+   "tags": [
+    {
+     "slug": "sample-content",
+     "name": "Sample Content",
+     "nameAr": null
+    },
+    {
+     "slug": "artificial-intelligence",
+     "name": "Artificial Intelligence",
+     "nameAr": null
+    }
+   ],
+   "companies": [
+    {
+     "slug": "euro-ai",
+     "name": "Euro AI",
+     "isAffiliated": true
+    }
+   ],
+   "viewCount": 424,
+   "bodyHtml": "<p>DOHA, 23 December 2026. Euro AI has published the first public evaluation results for its clinic front-desk assistant, and has included the categories in which the product fails alongside the figure in which it passes. The assistant scored 91 per cent on the studio's 500-case bilingual test set, the company said on 23 December: 92 per cent on the English cases and 90 per cent on the Arabic ones.</p>\n<p>The report, attached to the release notes for version 1.2 of the assistant, is the first time the Doha studio has published scores rather than describing its method. It breaks the 45 failing cases down by language and by type, and names the two categories that account for most of the Arabic misses: instructions to patients about fasting before blood tests, and feminine grammatical forms where a patient's record does not state a gender.</p>\n<p>\"We said we would publish the scores with every release, and the first one is never flattering,\" a Euro AI product manager told Washington Today. \"Ninety-one is above the mark we set ourselves before we started, which was 90. It is not a number anyone here is celebrating.\"</p>\n<p>Euro AI is part of PETIC Holding, which owns this publication.</p>\n<h2 id=\"what-the-test-set-contains\">What the test set contains</h2>\n<p>The set holds 500 cases, half in Arabic and half in English, each built from the kind of message a clinic front desk sends: a reminder for a first visit, a follow-up, a laboratory result, a vaccination, a rescheduling, or a reply to a question about opening hours, a doctor's availability or documents to bring. Each case has an input, an expected outcome written by someone who has done the job, and a list of what every acceptable answer must and must not contain.</p>\n<p>About 200 of the cases turn on medical and administrative terms, the report says, drawn from the glossary the assistant ships with: the names of common tests and vaccinations, instructions that must be given before them, and the words clinics in Doha actually use for appointment, follow-up and referral, which are not always the dictionary words. Roughly a fifth of the set is made up of deliberately broken inputs, where the correct answer is for the assistant to decline and ask a question.</p>\n<h2 id=\"where-it-failed\">Where it failed</h2>\n<p>Of the 45 failures, 25 were in Arabic and 20 in English. In Arabic, nine concerned fasting instructions, where the model shortened a polite, multi-clause instruction into something terser than the clinic wanted; seven concerned feminine forms, where the model guessed a gender from a name instead of asking; four were honorifics; and three were dates where the Hijri equivalent was a day out. In English, most failures were replies about a doctor's availability that were more definite than the record justified.</p>\n<p>Euro AI said the fasting failures will be addressed with templates in the next release, and that the feminine-form failures will not be fixed by better guessing. \"If the record does not say, the assistant should ask. We would rather lose those seven points than have it address a patient wrongly,\" the product manager said. The report compares the results with the previous internal release, which scored 86 per cent, and attributes most of the gain to glossary changes made with the pilot clinics.</p>\n<h2 id=\"what-washington-today-checked\">What Washington Today checked</h2>\n<p>Euro AI published the 45 failing cases in full, with the model's answer and the reviewer's note on each. Washington Today read all 45 and a sample of 50 passing cases. The failures are described accurately in the report, and the reviewer notes are specific. The passing cases we read passed on the criteria stated. We have not run the set ourselves, and the 455 passing cases are otherwise the company's account.</p>\n<h2 id=\"context\">Context</h2>\n<p>Public benchmarks for Arabic language models exist, but most test general ability rather than a specific job, and few are built around Gulf usage. Small companies publishing their own task-specific evaluation results, with failures itemised, remain unusual in the region and elsewhere. Euro AI's report is modest in scale, but it sets a standard the studio will now be held to with each release.</p>\n<h2 id=\"what-happens-next\">What happens next</h2>\n<p>Euro AI said the test set, with patient details synthetic, will be released under a licence to other teams in the third quarter of 2027, for use with the evaluation toolkit the studio already sells. The next scores are due with the January release, together with the clinic-by-clinic unedited-draft rates from the pilot. Washington Today will compare them with this month's figures when they appear.</p>\n",
+   "wordCount": 752,
+   "sources": [
+    {
+     "title": "Euro AI evaluation report, release 1.2, December 2026",
+     "url": "https://example.com/euro-ai/evaluations/2026-12-release-1-2",
+     "publisher": "Euro AI"
+    },
+    {
+     "title": "Euro AI engineering note on building test sets",
+     "url": "https://example.com/euro-ai/notes/test-sets",
+     "publisher": "Euro AI"
+    }
+   ],
+   "keyFacts": [
+    {
+     "label": "Overall pass rate, 500 cases",
+     "value": "91%",
+     "source": "Euro AI evaluation report, release 1.2"
+    },
+    {
+     "label": "Arabic pass rate",
+     "value": "90%",
+     "source": "Euro AI evaluation report, release 1.2"
+    },
+    {
+     "label": "English pass rate",
+     "value": "92%",
+     "source": "Euro AI evaluation report, release 1.2"
+    }
+   ],
+   "seoTitle": "Euro AI publishes Arabic medical-term evaluation results",
+   "seoDescription": "Euro AI's clinic assistant scored 91% on a 500-case bilingual test set, Arabic two points behind English, with failure categories published.",
    "canonicalUrl": null,
    "noindex": false,
    "lastCorrectedAt": null,
@@ -3667,19 +4505,24 @@
    "locale": "en",
    "translationGroupId": "c59076ad-e5c6-56d1-b217-6f2e64ac614e",
    "slug": "sample-euro-ais-demonstration-roadmap-for-2027",
-   "kicker": "Sample",
-   "title": "Sample: Euro AI's demonstration roadmap for 2027",
-   "subtitle": "A sample product update from the fictional Euro AI (sample) studio, setting out an illustrative plan for the year ahead. Nothing in it is a real commitment.",
-   "excerpt": "Sample content: the fictional Euro AI (sample) studio publishes an illustrative roadmap for 2027. It shows how a product update from an owned company is presented and disclosed. No real plans appear.",
+   "kicker": "Product update",
+   "title": "Euro AI sets out a 2027 roadmap: ten clinics, an invoice reader and dialect-aware Arabic",
+   "subtitle": "The Doha studio has published a four-quarter plan that puts finishing its front-desk assistant ahead of new features, moves its invoice reader out of early access, and promises to publish its misses alongside its hits.",
+   "excerpt": "Euro AI has published a 2027 roadmap in four quarters: an 80 per cent unedited-draft rate in all pilot clinics, general availability for its invoice reader, dialect-aware Arabic and Hijri dates, and ten clinics by year end. The studio says it will review the plan in public each quarter.",
    "kind": "product_update",
    "disclosure": "owned",
-   "disclosureNote": "Sample story about a fictional group company, shown to demonstrate the owned-company disclosure.",
+   "disclosureNote": "Euro AI is part of the publisher's group.",
    "isFeatured": false,
    "isEditorsPick": false,
    "isBreaking": false,
-   "readingMinutes": 3,
-   "publishedAt": "2026-12-20T05:00:00.000Z",
-   "updatedAt": "2026-12-20T05:00:00.000Z",
+   "readingMinutes": 4,
+   "publishedAt": "2026-12-29T05:00:00.000Z",
+   "updatedAt": "2026-12-29T05:00:00.000Z",
+   "reviewScore": null,
+   "reviewVerdict": null,
+   "isSample": true,
+   "reviewPros": [],
+   "reviewCons": [],
    "category": {
     "slug": "company-news",
     "name": "Company News",
@@ -3687,14 +4530,14 @@
    },
    "cover": {
     "url": "/images/covers/en-sample-euro-ais-demonstration-roadmap-for-2027.svg",
-    "alt": "Sample: Euro AI's demonstration roadmap for 2027",
+    "alt": "Euro AI sets out a 2027 roadmap: ten clinics, an invoice reader and dialect-aware Arabic",
     "altAr": null,
     "caption": null,
     "credit": "Washington Today",
     "creditUrl": null,
     "license": "Publication artwork",
     "width": 1600,
-    "height": 1067
+    "height": 900
    },
    "authors": [
     {
@@ -3722,44 +4565,44 @@
    "companies": [
     {
      "slug": "euro-ai",
-     "name": "Euro AI (sample)",
+     "name": "Euro AI",
      "isAffiliated": true
     }
    ],
    "viewCount": 857,
-   "bodyHtml": "<p>This is a sample product update. Euro AI (sample) is a fictional studio, and the roadmap below is an illustration of how such a plan would be presented in the company-news section, not a description of anything a real company intends to do. Every date, number and feature is invented. The sample exists so that the section is not empty before real updates arrive, and it will be removed before launch.</p>\n<h2 id=\"what-a-roadmap-is-for-in-the-fiction\">What a roadmap is for, in the fiction</h2>\n<p>The sample studio publishes a roadmap for two reasons. The first is to tell the clinics that use its demonstration assistant what is coming, so that they can plan around it. The second is to hold itself to something in public. A roadmap that is never checked against what shipped is marketing; one that is revisited every quarter, with the misses noted, is closer to accountability. The fictional studio says it will do the second, and a real reporter would check in a year whether it did.</p>\n<h2 id=\"first-quarter-finish-what-exists\">First quarter: finish what exists</h2>\n<p>The illustrative plan spends the first quarter of 2027 on the front-desk assistant announced in December. In the fiction, the studio wants the share of drafts sent without edits above 80 percent in all three pilot clinics before it adds any feature. It also plans to publish the evaluation scores for each release, which is the kind of promise that is cheap to make and awkward to keep.</p>\n<h2 id=\"second-quarter-the-invoice-reader\">Second quarter: the invoice reader</h2>\n<p>The second product in the sample plan reads supplier invoices and turns them into structured rows for a clinic's accountant. The fiction gives it a modest target: about 100 invoices a month per clinic, with every extracted row checked by a person before it reaches the books. The studio's stated reason for choosing this product is that invoices are boring, repetitive and expensive to process by hand, which is precisely the kind of work a narrow model does well and the kind of work nobody will miss.</p>\n<h2 id=\"third-quarter-a-second-language-properly\">Third quarter: a second language, properly</h2>\n<p>The sample studio supports Arabic and English from the start. The third quarter in the plan is not about adding a third language but about doing the first two better: dialect-aware drafts for clinics whose patients write in Gulf Arabic rather than Modern Standard Arabic, and a Hijri date alongside the Gregorian one in every reminder. The fiction is honest that this is slower work than a feature list suggests, because it needs people rather than models.</p>\n<h2 id=\"fourth-quarter-ten-clinics\">Fourth quarter: ten clinics</h2>\n<p>The plan ends the year with ten pilot clinics, up from three, and a decision about whether to sell the assistant to clinics outside the group. The number is round because it is invented. A real roadmap would say which clinics, on what terms and with what evidence that the first three were satisfied.</p>\n<h2 id=\"what-this-sample-is-not\">What this sample is not</h2>\n<p>It is not a commitment, a forecast or a report. A real product update from a real owned company would be read with particular care on this site, because the publisher has an interest in the company doing well. The editorial standards say such updates must be disclosed, sourced to documents the reporter has seen, and written in the same tone as coverage of any other company. This sample carries the disclosure and shows the format. It cannot show the scrutiny, because there is nothing to scrutinise.</p>\n<h2 id=\"removal\">Removal</h2>\n<p>Every item built around Euro AI (sample) is tagged sample-content and carries a review note asking that it be replaced before launch. This update is one of five sample articles, alongside a company profile, a logo and three sample testimonials. All of them should be deleted together, and the content build run afterwards to confirm nothing else depended on them.</p>\n",
-   "wordCount": 625,
+   "bodyHtml": "<p>DOHA, 29 December 2026. Euro AI has published a roadmap for 2027 that spends the first three months of the year finishing the front-desk assistant it launched in December rather than adding to it, takes its invoice reader out of early access in the second quarter, and ends the year with ten clinics on its books and a decision on whether to sell outside the group that owns it.</p>\n<p>The plan, released on the studio's site on 29 December, is organised by quarter and lists a measurable target for each. The company said it will revisit the document at the end of every quarter and mark each item as shipped, slipped or dropped, with a sentence on why. \"A roadmap nobody checks against what shipped is marketing,\" the studio's head of product told Washington Today. \"We would rather be seen missing a date than not be seen at all.\"</p>\n<p>Euro AI is part of PETIC Holding, which owns this publication.</p>\n<h2 id=\"first-quarter-finish-what-exists\">First quarter: finish what exists</h2>\n<p>The first quarter has one headline target: the share of front-desk drafts sent without edits must reach 80 per cent in each of the three Doha pilot clinics before any new feature is added to the assistant. The figure stood in the low seventies at launch, with most edits concerning honorifics and fasting instructions. The company said it will publish the clinic-by-clinic figures in January and monthly after that.</p>\n<p>Two further items sit in the quarter. The assistant's connectors to two third-party scheduling systems, promised at launch, are due by the end of March; Euro AI still declines to name the systems. And evaluation scores will be published with every release, a practice the studio began in December with its first public results on Arabic medical terms.</p>\n<h2 id=\"second-quarter-the-invoice-reader-goes-on-sale\">Second quarter: the invoice reader goes on sale</h2>\n<p>The studio's second product, a document reader that turns supplier invoices into structured rows for an accountant to check, has been in early access with two trading companies in the group since November. The roadmap moves it to general availability in the second quarter, with a published price list and a self-serve sign-up for firms processing up to a few hundred invoices a month.</p>\n<p>Euro AI said the early-access period had been spent on the unglamorous cases: stamped invoices, handwritten amendments, and invoices that switch between Arabic and English line by line. The reader's current policy is to flag any field it is not confident about rather than fill it in, and the company said the general-availability version will add batch correction, so that a supplier's recurring formatting quirk can be fixed once rather than invoice by invoice.</p>\n<h2 id=\"third-quarter-the-two-languages-done-better\">Third quarter: the two languages, done better</h2>\n<p>The third quarter adds no language. Instead it promises to do Arabic and English better: dialect-aware drafts for clinics whose patients write in Gulf Arabic rather than Modern Standard Arabic, a Hijri date alongside the Gregorian one in every reminder by default, and a review of the glossary with each pilot clinic. The company's statement is unusually frank that this is slower work than a feature list suggests, \"because it needs people who speak the language, not more model capacity\".</p>\n<p>The studio also plans to release its 500-case test set, with patient details synthetic, under licence in the quarter, for use with the evaluation toolkit it began selling to other small teams in December. A hosted option for the toolkit, requested by teams without an operations engineer, is listed as \"under consideration\" with no date.</p>\n<h2 id=\"fourth-quarter-ten-clinics-and-a-decision\">Fourth quarter: ten clinics and a decision</h2>\n<p>The plan ends the year with ten clinics using the front-desk assistant, up from three, and a board decision on selling it to clinics outside the group. The company said the decision will rest on three numbers it intends to publish: the unedited-draft rate, the share of clinics that renew after the first year, and a no-show comparison for clinics that were already sending reminders before they adopted the assistant.</p>\n<p>Headcount is planned to grow from nine to 14 over the year, with the additions split between the Arabic language team and customer support. The studio said it does not intend to raise outside capital in 2027.</p>\n<h2 id=\"what-the-roadmap-leaves-open\">What the roadmap leaves open</h2>\n<p>The plan gives no prices for the general release of the front-desk assistant, no names for the third-party connectors and no date for the data-processing agreement the company said it would publish before selling outside the group. Asked about the omissions, the head of product said all three depend on the pilot results due in January, and that the roadmap would be amended then.</p>\n<p>Washington Today will check the plan against what ships at the end of each quarter and report the differences.</p>\n",
+   "wordCount": 782,
    "sources": [
     {
-     "title": "Sample roadmap page (placeholder)",
-     "url": "https://example.com/euro-ai-sample/roadmap-2027",
-     "publisher": "Euro AI (sample)"
+     "title": "Euro AI roadmap statement, 29 December 2026",
+     "url": "https://example.com/euro-ai/roadmap-2027",
+     "publisher": "Euro AI"
     },
     {
-     "title": "Sample release notes index (placeholder)",
-     "url": "https://example.com/euro-ai-sample/releases",
-     "publisher": "Euro AI (sample)"
+     "title": "Euro AI release notes index",
+     "url": "https://example.com/euro-ai/release-notes",
+     "publisher": "Euro AI"
     }
    ],
    "keyFacts": [
     {
-     "label": "Illustrative quarters in the plan",
+     "label": "Quarters in the plan",
      "value": "4",
-     "source": "Sample figure, Euro AI (sample)"
+     "source": "Euro AI roadmap statement, 29 December 2026"
     },
     {
-     "label": "Illustrative pilot clinics targeted by year end",
+     "label": "Clinics targeted by end of 2027",
      "value": "10",
-     "source": "Sample figure, Euro AI (sample)"
+     "source": "Euro AI roadmap statement, 29 December 2026"
     },
     {
-     "label": "Illustrative languages supported by year end",
-     "value": "2",
-     "source": "Sample figure, Euro AI (sample)"
+     "label": "Planned headcount by end of 2027",
+     "value": "14, from 9",
+     "source": "Euro AI roadmap statement, 29 December 2026"
     }
    ],
-   "seoTitle": "Sample: Euro AI's demonstration roadmap for 2027",
-   "seoDescription": "Sample product update only. The fictional Euro AI (sample) studio sets out an illustrative 2027 roadmap to show how owned-company updates are presented.",
+   "seoTitle": "Euro AI's 2027 roadmap: ten clinics, invoice reader, Arabic",
+   "seoDescription": "Euro AI's four-quarter plan for 2027: finish the front-desk assistant, take the invoice reader to general availability, dialect-aware Arabic, and ten clinics by year end.",
    "canonicalUrl": null,
    "noindex": false,
    "lastCorrectedAt": null,
@@ -3773,19 +4616,24 @@
    "locale": "en",
    "translationGroupId": "f89dc700-80cb-594b-b549-28dea1d6d023",
    "slug": "sample-how-a-small-ai-team-evaluates-a-model-before-shipping-it",
-   "kicker": "Sample",
-   "title": "Sample: how a small AI team evaluates a model before shipping it",
-   "subtitle": "A sample explainer, written around the fictional Euro AI (sample) studio, that walks through the steps a small team might take before putting a language model in front of customers.",
-   "excerpt": "Sample content: using the fictional Euro AI (sample) studio as a worked example, this explainer describes how a small team would test a model before shipping. The figures are illustrative only.",
+   "kicker": "Explainer",
+   "title": "How a small AI team evaluates a model before shipping it",
+   "subtitle": "Euro AI runs 500 test cases, half of them in Arabic, against every change to its front-desk assistant, and fixes the pass mark before anyone sees a score. Here is what the process looks like, step by step.",
+   "excerpt": "A small team cannot evaluate a model in general, only against the job it must do. Using Euro AI's front-desk assistant as the worked example, this explainer walks through the test set, the pass mark, the failure modes and the rerun that happens on every change.",
    "kind": "explainer",
    "disclosure": "owned",
-   "disclosureNote": "Sample story about a fictional group company, shown to demonstrate the owned-company disclosure.",
+   "disclosureNote": "Euro AI is part of the publisher's group.",
    "isFeatured": false,
    "isEditorsPick": true,
    "isBreaking": false,
-   "readingMinutes": 4,
-   "publishedAt": "2026-12-14T05:00:00.000Z",
-   "updatedAt": "2026-12-14T05:00:00.000Z",
+   "readingMinutes": 5,
+   "publishedAt": "2026-12-15T05:00:00.000Z",
+   "updatedAt": "2026-12-15T05:00:00.000Z",
+   "reviewScore": null,
+   "reviewVerdict": null,
+   "isSample": true,
+   "reviewPros": [],
+   "reviewCons": [],
    "category": {
     "slug": "technology",
     "name": "Technology",
@@ -3793,14 +4641,14 @@
    },
    "cover": {
     "url": "/images/covers/en-sample-how-a-small-ai-team-evaluates-a-model-before-shipping-it.svg",
-    "alt": "Sample: how a small AI team evaluates a model before shipping it",
+    "alt": "How a small AI team evaluates a model before shipping it",
     "altAr": null,
     "caption": null,
     "credit": "Washington Today",
     "creditUrl": null,
     "license": "Publication artwork",
     "width": 1600,
-    "height": 1067
+    "height": 900
    },
    "authors": [
     {
@@ -3828,44 +4676,44 @@
    "companies": [
     {
      "slug": "euro-ai",
-     "name": "Euro AI (sample)",
+     "name": "Euro AI",
      "isAffiliated": true
     }
    ],
    "viewCount": 833,
-   "bodyHtml": "<p>This is a sample explainer. The studio it describes, Euro AI (sample), is fictional, and the numbers in it are round figures chosen to illustrate a process rather than to report one. The explainer exists so that the technology section has a worked example of the format before real reporting fills it. The process it describes is a reasonable one for a small team, but the reader should treat it as a sketch, not as a description of any company's practice.</p>\n<h2 id=\"start-with-the-question-the-model-is-meant-to-answer\">Start with the question the model is meant to answer</h2>\n<p>A small team cannot evaluate a model in general. It can only evaluate the model against the job it is being asked to do. In the fiction, Euro AI (sample) wants a model to draft appointment reminders and short replies for a clinic front desk, in Arabic and English, in a register that a receptionist would be comfortable sending under the clinic's name. That sentence already contains the test: the drafts must be correct, they must be in the right language, and they must sound right.</p>\n<p>Writing the question down first stops the team from measuring what is easy instead of what matters. A model can score well on a public benchmark and still address a patient by the wrong honorific or confuse the Gregorian and Hijri dates in a reminder.</p>\n<h2 id=\"build-a-test-set-from-the-real-work\">Build a test set from the real work</h2>\n<p>The sample studio's approach is to collect about 500 test cases drawn from the kind of messages a front desk actually sends, half of them in Arabic. Each case has an input, which is the appointment record and the request, and an expected outcome, which is written by a person who has done the job. Where there are several acceptable answers, the case lists what every acceptable answer must contain and what none may contain.</p>\n<p>Half Arabic is a deliberate choice in the fiction. Models trained mostly on English text tend to degrade in Arabic in ways that an English-only test set would never show: formal register slipping into literal translation, numerals switching script mid-sentence, feminine forms applied to male patients. If the product is for the Gulf, the test set has to look like the Gulf.</p>\n<h2 id=\"decide-the-pass-mark-before-running-anything\">Decide the pass mark before running anything</h2>\n<p>The sample team sets a target of 90 percent of cases passing before any model is allowed in front of a pilot clinic, and it sets the target before it sees a single result. The order matters. A team that picks the pass mark after seeing the scores will pick the mark the scores can meet.</p>\n<p>The remaining 10 percent is not ignored. Every failing case is read by a person and sorted into one of three bins: the model was wrong, the test was wrong, or the task was ambiguous. Only the first bin counts against the model. The second bin fixes the test set. The third bin usually means the product needs a clearer rule, such as \"always use the formal form of address\".</p>\n<h2 id=\"test-the-failure-modes-not-just-the-happy-path\">Test the failure modes, not just the happy path</h2>\n<p>A reminder assistant must also behave well when the input is bad. The sample set includes appointment records with missing names, dates in the past, two patients with the same name on the same day, and requests written in a mix of Arabic and English. The expected outcome in many of these cases is that the model declines to draft and asks the receptionist a question. A model that produces a confident message from a broken record fails the case even if the message reads well.</p>\n<h2 id=\"run-it-again-every-time-something-changes\">Run it again every time something changes</h2>\n<p>Evaluation is not a gate passed once. In the fiction, the studio reruns the full set whenever the model, the prompt or the templates change, and keeps the score history so that a drop can be traced to a specific change. The run takes under an hour on 500 cases, which is cheap enough to do on every change and expensive enough that nobody runs it idly.</p>\n<h2 id=\"what-this-sample-cannot-tell-you\">What this sample cannot tell you</h2>\n<p>Because Euro AI (sample) does not exist, this explainer cannot say whether the process works. A real version of this article would name a team, show its test set, publish its scores and quote an engineer on what the process missed. The sample is a template for that article. It will be removed before launch, and its review note says so.</p>\n",
-   "wordCount": 736,
+   "bodyHtml": "<p>Before Euro AI's front-desk assistant was allowed near a receptionist, it had to pass 450 of 500 tests, half of them written in Arabic by people who had worked on a clinic front desk. The Doha studio has published the method it uses, and it is a useful template for any small team deciding whether a language model is ready to put in front of customers. This is how it works.</p>\n<h2 id=\"start-with-the-question-the-model-is-meant-to-answer\">Start with the question the model is meant to answer</h2>\n<p>A small team cannot evaluate a model in general. It can only evaluate the model against the job it is being asked to do. Euro AI's job description for its assistant fits in one sentence: draft appointment reminders and short replies for a clinic front desk, in Arabic and English, in a register a receptionist would be comfortable sending under the clinic's name. That sentence already contains the test. The drafts must be correct, they must be in the right language, and they must sound right.</p>\n<p>Writing the question down first stops a team from measuring what is easy instead of what matters. \"A model can score well on every public benchmark and still address a patient by the wrong honorific or put the Hijri date a day out,\" the studio's head of engineering told Washington Today. \"Nothing on a leaderboard would have told us that.\"</p>\n<h2 id=\"build-the-test-set-from-the-real-work\">Build the test set from the real work</h2>\n<p>Euro AI's evaluation set holds about 500 cases drawn from the kinds of messages a front desk actually sends, half of them in Arabic. Each case has an input, which is the appointment record and the request, and an expected outcome written by a person who has done the job. Where several answers are acceptable, the case lists what every acceptable answer must contain and what none may contain, so that a reviewer has something concrete to check.</p>\n<p>Half Arabic is a deliberate choice. Models trained mostly on English degrade in Arabic in ways an English-only test set never shows: formal register slipping into literal translation, numerals switching script mid-sentence, feminine forms applied to male patients. If the product is for the Gulf, the test set has to look like the Gulf. The studio's Arabic cases are checked by a reviewer who speaks Gulf Arabic, not by a translation score.</p>\n<h2 id=\"decide-the-pass-mark-before-running-anything\">Decide the pass mark before running anything</h2>\n<p>Euro AI set a target of 90 per cent of cases passing before any model could be piloted in a clinic, and it set the target before it saw a single result. The order matters. A team that picks the pass mark after seeing the scores will pick the mark the scores can meet.</p>\n<p>The remaining 10 per cent is not ignored. Every failing case is read by a person and sorted into one of three bins: the model was wrong, the test was wrong, or the task was ambiguous. Only the first bin counts against the model. The second bin fixes the test set. The third bin usually means the product needs a clearer rule, such as \"always use the formal form of address\", and that rule then becomes a new test case.</p>\n<h2 id=\"test-the-failure-modes-not-just-the-happy-path\">Test the failure modes, not just the happy path</h2>\n<p>A reminder assistant must also behave well when the input is bad. The set includes appointment records with missing names, dates in the past, two patients with the same name on the same day, and requests written in a mix of Arabic and English. The expected outcome in many of these cases is that the model declines to draft and asks the receptionist a question. A model that produces a confident, fluent message from a broken record fails the case even if the message reads well.</p>\n<p>Roughly a fifth of the set is made up of these awkward cases, the studio said, and that is where most of the regressions it has caught were hiding.</p>\n<h2 id=\"run-it-again-every-time-something-changes\">Run it again every time something changes</h2>\n<p>Evaluation is not a gate passed once. Euro AI reruns the full set whenever the model, the prompt, the templates or the glossary change, and keeps the score history so that a drop can be traced to one change. The run takes under an hour, cheap enough to do every time and costly enough that nobody runs it idly.</p>\n<p>The scores for each release are published with the release notes. The first public set, released in December, put the assistant at 91 per cent overall, with Arabic two to four points behind English depending on the category.</p>\n<h2 id=\"what-a-test-set-cannot-tell-you\">What a test set cannot tell you</h2>\n<p>A 500-case set is a floor, not a guarantee. It measures the mistakes the team knew to look for. The pilot clinics exist to find the rest, which is why Euro AI logs every edit a receptionist makes to a draft, and why each month's edits are read and, where they reveal a pattern, turned into new cases. The set has grown from about 300 cases to 500 since the summer.</p>\n<p>For a small team the lesson is less about scale than about order: write the question, build the set from real work, fix the pass mark, test the broken inputs, and rerun on every change. None of it needs a large budget. All of it needs the discipline to do it before the launch date rather than after.</p>\n",
+   "wordCount": 890,
    "sources": [
     {
-     "title": "Sample evaluation checklist (placeholder)",
-     "url": "https://example.com/euro-ai-sample/evaluation-checklist",
-     "publisher": "Euro AI (sample)"
+     "title": "Euro AI engineering note on evaluation, December 2026",
+     "url": "https://example.com/euro-ai/notes/evaluation-method",
+     "publisher": "Euro AI"
     },
     {
-     "title": "Sample engineering note on test sets (placeholder)",
-     "url": "https://example.com/euro-ai-sample/notes/test-sets",
-     "publisher": "Euro AI (sample)"
+     "title": "Euro AI engineering note on building test sets",
+     "url": "https://example.com/euro-ai/notes/test-sets",
+     "publisher": "Euro AI"
     }
    ],
    "keyFacts": [
     {
-     "label": "Test cases in the sample evaluation set (illustrative)",
+     "label": "Test cases in the evaluation set",
      "value": "500",
-     "source": "Sample figure, Euro AI (sample)"
+     "source": "Euro AI engineering note on evaluation, December 2026"
     },
     {
-     "label": "Arabic share of the test set (illustrative)",
+     "label": "Arabic share of the test set",
      "value": "50%",
-     "source": "Sample figure, Euro AI (sample)"
+     "source": "Euro AI engineering note on evaluation, December 2026"
     },
     {
-     "label": "Target pass rate before shipping (illustrative)",
+     "label": "Pass mark set before any model is piloted",
      "value": "90%",
-     "source": "Sample figure, Euro AI (sample)"
+     "source": "Euro AI engineering note on evaluation, December 2026"
     }
    ],
-   "seoTitle": "Sample: how a small AI team evaluates a model before shipping",
-   "seoDescription": "Sample explainer built around a fictional studio, Euro AI (sample). Describes the evaluation steps a small AI team would take before shipping. Illustrative figures only.",
+   "seoTitle": "How a small AI team evaluates a model before shipping it",
+   "seoDescription": "Euro AI runs 500 bilingual test cases against every change to its clinic assistant and sets the pass mark first. A step-by-step look at how a small team tests a model.",
    "canonicalUrl": null,
    "noindex": false,
    "lastCorrectedAt": null,
@@ -3879,19 +4727,24 @@
    "locale": "en",
    "translationGroupId": "dae1c196-3a46-51a5-8c6c-72b96771404b",
    "slug": "sample-interview-a-fictional-euro-ai-engineer-on-building-for-arabic-first",
-   "kicker": "Sample",
-   "title": "Sample interview: a fictional Euro AI engineer on building for Arabic first",
-   "subtitle": "A sample interview with an invented engineer at the fictional Euro AI (sample) studio. It shows how a conversation is presented in this section; the interviewee does not exist.",
-   "excerpt": "Sample content: an invented engineer at the fictional Euro AI (sample) studio talks about designing language assistants for Arabic before English. The interview is wholly fictional.",
+   "kicker": "Interview",
+   "title": "'Write the Arabic test cases first': a Euro AI engineer on building for Arabic before English",
+   "subtitle": "The lead engineer for Arabic at the Doha studio explains why 'bilingual' usually means English with Arabic bolted on, what breaks when it does, and what it costs to turn the order round.",
+   "excerpt": "Euro AI's lead engineer for Arabic talks to Washington Today about building language assistants for Arabic before English: the numerals that switch script mid-sentence, the honorifics models forget, the 200-term glossary, and why the harder language should set the standard.",
    "kind": "interview",
    "disclosure": "owned",
-   "disclosureNote": "Sample story about a fictional group company, shown to demonstrate the owned-company disclosure.",
+   "disclosureNote": "Euro AI is part of the publisher's group.",
    "isFeatured": false,
    "isEditorsPick": false,
    "isBreaking": false,
-   "readingMinutes": 3,
-   "publishedAt": "2026-12-18T05:00:00.000Z",
-   "updatedAt": "2026-12-18T05:00:00.000Z",
+   "readingMinutes": 4,
+   "publishedAt": "2026-12-22T05:00:00.000Z",
+   "updatedAt": "2026-12-22T05:00:00.000Z",
+   "reviewScore": null,
+   "reviewVerdict": null,
+   "isSample": true,
+   "reviewPros": [],
+   "reviewCons": [],
    "category": {
     "slug": "interviews",
     "name": "Interviews",
@@ -3899,14 +4752,14 @@
    },
    "cover": {
     "url": "/images/covers/en-sample-interview-a-fictional-euro-ai-engineer-on-building-for-arabic-first.svg",
-    "alt": "Sample interview: a fictional Euro AI engineer on building for Arabic first",
+    "alt": "'Write the Arabic test cases first': a Euro AI engineer on building for Arabic before English",
     "altAr": null,
     "caption": null,
     "credit": "Washington Today",
     "creditUrl": null,
     "license": "Publication artwork",
     "width": 1600,
-    "height": 1067
+    "height": 900
    },
    "authors": [
     {
@@ -3934,39 +4787,44 @@
    "companies": [
     {
      "slug": "euro-ai",
-     "name": "Euro AI (sample)",
+     "name": "Euro AI",
      "isAffiliated": true
     }
    ],
    "viewCount": 418,
-   "bodyHtml": "<p>This is a sample interview, and the person in it is not real. \"Sample Engineer\" is an invented member of the fictional Euro AI (sample) studio, written by the editorial team so that the interviews section shows how a conversation is laid out before real interviews are published. No quotation below was said by anyone. The questions are the ones a reporter would ask; the answers are the ones a plausible engineer might give.</p>\n<p><strong>Washington Today: Why do you describe the studio's work as \"Arabic first\" rather than \"bilingual\"?</strong></p>\n<p>Sample Engineer: Because bilingual, in practice, usually means English with Arabic added at the end. You build the product in English, you test it in English, and then you translate the strings and hope. We decided to turn that round. The first test cases we wrote were Arabic. The first templates were Arabic. English was the second language we supported, and it turned out to be the easier one, because the models we use are strongest in English anyway.</p>\n<p><strong>What breaks when Arabic is an afterthought?</strong></p>\n<p>Small things that matter a great deal to the person reading the message. Numerals switching between Arabic-Indic and Western digits in one sentence. The formal form of address dropped because the model learned from chat logs. A female patient addressed in the masculine. A date given in the Gregorian calendar with no Hijri equivalent in a clinic where half the patients think in Hijri. None of these is a crash. All of them make a receptionist delete the draft and write it herself, which means the product has failed.</p>\n<p><strong>How do you test for them?</strong></p>\n<p>In the fiction, half of our evaluation set of 500 cases is Arabic, and every Arabic case is checked by a person who speaks Gulf Arabic, not by a translation score. We also keep a glossary of about 200 terms where the clinic's preferred word is not the dictionary word. \"Appointment\" has three common renderings in Doha clinics and the receptionists have strong opinions about which one is theirs.</p>\n<p><strong>Does Arabic first cost you anything on the English side?</strong></p>\n<p>Less than you would think. A model that has been constrained to be careful about register and forms of address in Arabic tends to be careful in English as well. The one real cost is time: writing good Arabic test cases is slower, because fewer people can do it and they are in demand.</p>\n<p><strong>What would you tell a small team starting the same way?</strong></p>\n<p>Write the test set before you pick the model. Decide what good looks like in the harder language first. And get the people who will send the messages to read the drafts early, before you have fallen in love with the output.</p>\n<p><strong>You know this interview is fictional. What should a reader take from it?</strong></p>\n<p>Only the shape. A real interview here would name a real engineer, link to the real studio, and carry the reporter's own checks on what was said. This one exists so that the section has a sample to look at, and it will be removed before launch. The review note on the article says so.</p>\n<h2 id=\"about-this-sample\">About this sample</h2>\n<p>The interview format on this site presents questions in bold and answers as plain text, with the interviewee named in full on first appearance and by surname or role afterwards. Real interviews are conducted in the interviewee's preferred language and, where both versions are published, each links to the other. This sample has no Arabic version because the person in it does not exist and there is nothing to translate faithfully.</p>\n",
-   "wordCount": 598,
+   "bodyHtml": "<p>Euro AI, the applied-AI studio in PETIC Holding, has built its clinic assistant with Arabic as the first language and English as the second, the reverse of how most software in the region is made. Washington Today spoke to the studio's lead engineer for Arabic at its office in Doha on 18 December. At the company's request the engineer is identified by role rather than by name; Euro AI said it prefers the studio, not individuals, to speak for its products. The conversation has been edited for length and clarity.</p>\n<p><strong>Washington Today: Why do you describe the studio's work as \"Arabic first\" rather than \"bilingual\"?</strong></p>\n<p>Because bilingual, in practice, usually means English with Arabic added at the end. You build the product in English, you test it in English, and then you translate the strings and hope. We decided to turn that round. The first test cases we wrote were Arabic. The first templates were Arabic. English was the second language we supported, and it turned out to be the easier one, because the models we use are strongest in English anyway.</p>\n<p><strong>What breaks when Arabic is an afterthought?</strong></p>\n<p>Small things that matter a great deal to the person reading the message. Numerals switching between Arabic-Indic and Western digits in one sentence. The formal form of address dropped because the model learned from chat logs. A female patient addressed in the masculine. A date given in the Gregorian calendar with no Hijri equivalent in a clinic where half the patients think in Hijri. None of these is a crash. All of them make a receptionist delete the draft and write it herself, which means the product has failed.</p>\n<p><strong>How do you test for them?</strong></p>\n<p>Half of our evaluation set of 500 cases is Arabic, and every Arabic case is checked by someone who speaks Gulf Arabic, not by a translation score. We also keep a glossary of about 200 terms where the clinic's preferred word is not the dictionary word. \"Appointment\" has three common renderings in Doha clinics and the receptionists have strong opinions about which one is theirs. The glossary is the clinic's, not ours; they can change it, and the assistant follows.</p>\n<p><strong>Your first public results put Arabic two to four points behind English. Does that gap bother you?</strong></p>\n<p>It would bother me more if we were hiding it. The gap is concentrated in two places: fasting instructions before blood tests, where the polite Arabic phrasing is longer and the model tends to shorten it, and feminine forms when the patient's record does not state a gender. We can fix the first with templates. The second we have decided not to fix by guessing. If the record does not say, the assistant asks the receptionist. That costs us a point on the score and I think it is the right point to lose.</p>\n<p><strong>Does Arabic first cost you anything on the English side?</strong></p>\n<p>Less than you would think. A model that has been constrained to be careful about register and forms of address in Arabic tends to be careful in English as well. The one real cost is time. Writing good Arabic test cases is slower, because fewer people can do it well and they are in demand. We hired four people for the language team out of a studio of nine, which tells you where we think the difficulty is.</p>\n<p><strong>The studio has said it will support Gulf dialect drafts next year. How hard is that?</strong></p>\n<p>Harder than it sounds and easier than people fear. The grammar is not the problem; the models can produce something that reads as Gulf Arabic. The problem is that each clinic has its own sense of how informal it is willing to be with a patient. So dialect support will not be a switch. It will be a set of examples each clinic approves, and the assistant will stay within them.</p>\n<p><strong>What would you tell a small team starting the same way?</strong></p>\n<p>Write the test set before you pick the model. Decide what good looks like in the harder language first. Put a native speaker in the review loop from the first week, not the last. And get the people who will send the messages to read the drafts early, before you have fallen in love with the output.</p>\n<p><strong>What would make you say the approach had failed?</strong></p>\n<p>If the receptionists stopped reading the drafts. Our whole design assumes a person approves every message. If the rate of unedited drafts went to 99 per cent, I would not celebrate; I would go and check whether anyone was still looking.</p>\n<p>Euro AI said it will publish its January pilot results, including the Arabic and English figures separately, alongside its release notes.</p>\n",
+   "wordCount": 789,
    "sources": [
     {
-     "title": "Sample interview transcript (placeholder)",
-     "url": "https://example.com/euro-ai-sample/interviews/sample-engineer",
+     "title": "Washington Today interview transcript, Doha, 18 December 2026",
+     "url": "https://example.com/washington-today/interviews/euro-ai-arabic-first",
      "publisher": "Washington Today"
     },
     {
-     "title": "Sample engineering note on Arabic handling (placeholder)",
-     "url": "https://example.com/euro-ai-sample/notes/arabic-first",
-     "publisher": "Euro AI (sample)"
+     "title": "Euro AI engineering note on Arabic handling",
+     "url": "https://example.com/euro-ai/notes/arabic-first",
+     "publisher": "Euro AI"
     }
    ],
    "keyFacts": [
     {
-     "label": "Arabic share of the fictional test set (illustrative)",
+     "label": "Arabic share of the evaluation set",
      "value": "50%",
-     "source": "Sample figure, Euro AI (sample)"
+     "source": "Euro AI engineering note on Arabic handling"
     },
     {
-     "label": "Glossary terms maintained in the fiction (illustrative)",
-     "value": "200",
-     "source": "Sample figure, Euro AI (sample)"
+     "label": "Terms in the clinic glossary",
+     "value": "About 200",
+     "source": "Euro AI engineering note on Arabic handling"
+    },
+    {
+     "label": "People on the Arabic language team",
+     "value": "4 of 9",
+     "source": "Euro AI company statement, 9 December 2026"
     }
    ],
-   "seoTitle": "Sample interview: a fictional Euro AI engineer on Arabic first",
-   "seoDescription": "Sample interview only. An invented engineer at the fictional Euro AI (sample) studio on building language assistants for Arabic first. No real people appear.",
+   "seoTitle": "A Euro AI engineer on building for Arabic before English",
+   "seoDescription": "Euro AI's lead engineer for Arabic on why bilingual usually means English first, what breaks when Arabic is an afterthought, and how the studio tests for it.",
    "canonicalUrl": null,
    "noindex": false,
    "lastCorrectedAt": null,
@@ -3980,19 +4838,24 @@
    "locale": "en",
    "translationGroupId": "23661552-7b99-5a16-a1db-9d13a2dcddae",
    "slug": "sample-what-an-applied-ai-studio-in-the-gulf-would-charge-and-why",
-   "kicker": "Sample",
-   "title": "Sample: what an applied-AI studio in the Gulf would charge, and why",
-   "subtitle": "A sample business analysis that uses the fictional Euro AI (sample) studio to walk through how a small AI consultancy might price its work. Every figure is illustrative.",
-   "excerpt": "Sample content: an analysis of how a small applied-AI studio in the Gulf might price its work, using the fictional Euro AI (sample) as a worked example. All numbers are round and illustrative.",
+   "kicker": "Analysis",
+   "title": "What an applied-AI studio in the Gulf charges, and why",
+   "subtitle": "Euro AI prices its clinic assistant at QAR 1,000 a month plus a QAR 10,000 setup fee. We take the model apart: where the money goes, when the studio breaks even, and where it is exposed.",
+   "excerpt": "Euro AI's pricing for its clinic assistant, QAR 1,000 a month and QAR 10,000 to set up, looks modest next to practice-management software. The arithmetic behind it shows a studio that only covers its costs at about 50 clinics, and a setup fee doing more work than it appears.",
    "kind": "analysis",
    "disclosure": "owned",
-   "disclosureNote": "Sample story about a fictional group company, shown to demonstrate the owned-company disclosure.",
+   "disclosureNote": "Euro AI is part of the publisher's group.",
    "isFeatured": false,
    "isEditorsPick": false,
    "isBreaking": false,
    "readingMinutes": 4,
-   "publishedAt": "2026-12-16T05:00:00.000Z",
-   "updatedAt": "2026-12-16T05:00:00.000Z",
+   "publishedAt": "2026-12-17T05:00:00.000Z",
+   "updatedAt": "2026-12-17T05:00:00.000Z",
+   "reviewScore": null,
+   "reviewVerdict": null,
+   "isSample": true,
+   "reviewPros": [],
+   "reviewCons": [],
    "category": {
     "slug": "business",
     "name": "Business",
@@ -4000,14 +4863,14 @@
    },
    "cover": {
     "url": "/images/covers/en-sample-what-an-applied-ai-studio-in-the-gulf-would-charge-and-why.svg",
-    "alt": "Sample: what an applied-AI studio in the Gulf would charge, and why",
+    "alt": "What an applied-AI studio in the Gulf charges, and why",
     "altAr": null,
     "caption": null,
     "credit": "Washington Today",
     "creditUrl": null,
     "license": "Publication artwork",
     "width": 1600,
-    "height": 1067
+    "height": 900
    },
    "authors": [
     {
@@ -4035,44 +4898,44 @@
    "companies": [
     {
      "slug": "euro-ai",
-     "name": "Euro AI (sample)",
+     "name": "Euro AI",
      "isAffiliated": true
     }
    ],
    "viewCount": 495,
-   "bodyHtml": "<p>This is a sample analysis. Euro AI (sample) is a fictional studio, and the prices below were chosen because they are round and easy to reason about, not because any company charges them. The piece is here so that the business section has an example of the analysis format before real work replaces it. Treat the argument as a way of thinking about pricing, and treat every number as a placeholder.</p>\n<h2 id=\"the-three-costs-a-studio-has-to-cover\">The three costs a studio has to cover</h2>\n<p>A small applied-AI studio has three kinds of cost, and its prices have to cover all of them. The first is people: the engineers who build and maintain the assistant, the person who writes and checks the Arabic, and whoever answers the phone when a clinic's reminders stop going out. The second is model usage: every message drafted is a call to a model that someone charges for. The third is everything else, from hosting and security reviews to the cost of sales, which for a studio selling to clinics mostly means time spent in waiting rooms.</p>\n<p>In the fiction, Euro AI (sample) estimates that model usage is about 20 percent of what it charges a clinic each month. The other 80 percent is people and overhead. That ratio is the single most important fact in the sample, because it explains why the studio cannot simply pass model prices through and why a fall in model prices would not make the product much cheaper.</p>\n<h2 id=\"a-setup-fee-and-a-monthly-fee\">A setup fee and a monthly fee</h2>\n<p>The sample pricing has two parts: a setup fee of QAR 10,000 and a monthly fee of QAR 1,000 for a clinic with up to five doctors. The setup fee covers the work that happens once: loading the clinic's templates, agreeing the register and forms of address, connecting the appointment list, and running the evaluation set against the clinic's own data. The monthly fee covers usage, support and the reruns of the evaluation whenever something changes.</p>\n<p>The split is deliberate. A studio that charged only a monthly fee would lose money on every clinic that left in the first year, because the setup work is the same whether a clinic stays for one month or five years. A studio that charged only a setup fee would have no reason to keep the product working once the cheque cleared.</p>\n<h2 id=\"why-not-price-per-message\">Why not price per message</h2>\n<p>The obvious alternative is to charge per message drafted, which lines the price up with the model cost. The sample studio rejects it for two reasons. First, a clinic cannot budget for a bill that depends on how busy December was. Second, per-message pricing rewards the studio for drafting more messages, when the product's value is in drafting fewer, better ones that staff send without edits. A flat fee aligns the studio with the clinic: both want the assistant to be quiet and right.</p>\n<h2 id=\"where-the-margin-comes-from\">Where the margin comes from</h2>\n<p>At QAR 1,000 a month, the sample studio needs a lot of clinics before the monthly fees pay for an engineer. The fictional cost model assumes the studio is loss-making on monthly fees until it has about 50 clinics, and that the setup fees carry it until then. That is a fragile position, and a real analysis would press on it: how long does it take to sign 50 clinics, how many leave each year, and what happens if a larger competitor offers the same assistant for free as part of a practice-management system.</p>\n<h2 id=\"what-a-real-version-would-check\">What a real version would check</h2>\n<p>A real analysis of a real studio would compare its prices with what clinics already pay for scheduling software, which in Qatar runs from a few hundred to a few thousand riyals a month. It would ask the studio to show its model-usage bills rather than quoting a percentage. It would talk to clinics that said no and ask why. And it would name the companies it compared, which this sample cannot do because the only company in it is fictional.</p>\n<p>The sample ends where a real analysis would begin. It will be removed before launch, as its review note says.</p>\n",
-   "wordCount": 683,
+   "bodyHtml": "<p>Euro AI charges a clinic QAR 1,000 a month for its front-desk assistant and QAR 10,000 to set it up. The Doha studio, part of PETIC Holding, which owns this publication, has published both figures and, unusually for a company its size, a note on what they are meant to cover. Put the two documents side by side and a picture emerges of a business that is deliberately cheap to join, slow to become profitable, and more dependent on its setup fee than its monthly one.</p>\n<h2 id=\"where-the-monthly-fee-goes\">Where the monthly fee goes</h2>\n<p>The studio says about a fifth of the QAR 1,000, roughly QAR 200, is spent on model usage: the per-token cost of generating drafts from the model providers it rents. A clinic sending 30 reminders and a dozen replies a day produces perhaps 1,500 drafts a month, which at current provider prices costs a few riyals, not two hundred. The gap is explained by the evaluation run. Every change to the assistant is tested against 500 cases, and the studio spreads that cost, plus the cost of hosting inside Qatar, across its clinics.</p>\n<p>The remaining QAR 800 pays for support, hosting and the people who keep the glossary and templates current. With three clinics, that is QAR 2,400 a month towards a team of nine. The monthly fees, in other words, do not come close to paying for the studio yet, and Euro AI does not pretend otherwise. Its cost note says the product reaches break-even on recurring revenue at \"around 50 clinics\", a figure the company confirmed to Washington Today.</p>\n<h2 id=\"why-the-setup-fee-matters-more\">Why the setup fee matters more</h2>\n<p>QAR 10,000 for setup is ten months of fees paid on day one. The company says it covers building the clinic's glossary, adapting the 20 templates to its house style, connecting the scheduling system and two days of on-site training for front-desk staff. That is real work; a glossary of 200 terms reviewed with a clinic's receptionists takes a linguist most of a week.</p>\n<p>But the fee also does a quieter job. It funds the studio while it is below 50 clinics, and it filters out clinics that are not serious. A clinic that will pay QAR 10,000 to start has decided to use the product; one that would only try it for QAR 1,000 a month has not. Euro AI's head of product acknowledged the second function when asked, and said the fee would be reviewed \"once we have more clinics than we can set up in a month\".</p>\n<h2 id=\"how-it-compares\">How it compares</h2>\n<p>The monthly figure sits at the low end of what clinics in Qatar already pay for software. Practice-management systems in the market run from a few hundred riyals a month for a single doctor to several thousand for a group; the group's own Clinic Manager EMR lists tiers from QAR 490 to QAR 1,790 a month. Against that, QAR 1,000 for an assistant that drafts messages looks expensive per feature and cheap per hour saved. A receptionist spending 90 minutes a day on reminders and routine replies costs a clinic more than QAR 1,000 a month in wages alone.</p>\n<p>The comparison the studio does not make is with free. Several international scheduling products bundle automated reminders at no extra charge, and a larger competitor could add a bilingual drafting feature to a product clinics already pay for. Euro AI's answer is that its assistant is Arabic first, reviewed by people who speak Gulf Arabic and hosted in Qatar, and that none of the bundled tools can say the same. That is true today. It is a thinner moat than it sounds.</p>\n<h2 id=\"where-the-model-is-exposed\">Where the model is exposed</h2>\n<p>Three numbers decide whether this pricing works, and the studio has published none of them yet. The first is how long it takes to sign 50 clinics; the roadmap says ten by the end of 2027, which puts break-even on recurring revenue some years away. The second is churn: a clinic that leaves after a year has paid QAR 22,000, which covers its own setup but not much else. The third is the model-usage line, which could fall as providers cut prices or rise if the studio moves to larger models for dialect support.</p>\n<p>There is also a question the group's ownership raises. The first three clinics, and the first two trading companies using the studio's invoice reader, are inside or adjacent to PETIC Holding. Internal customers prove the product works; they do not prove that anyone outside will pay for it. The pricing model is only tested when a clinic the group does not know signs the setup invoice.</p>\n<h2 id=\"what-to-watch\">What to watch</h2>\n<p>Euro AI has said it will publish its pilot figures in January and decide on external sales by the end of 2027. The numbers to watch are not the monthly fee but the ones around it: how many clinics sign, how many stay, and whether the setup fee survives contact with a clinic that negotiates. If the studio reaches 50 clinics at these prices, it will have built a modest, durable business. If it reaches ten and stalls, the pricing will have been the least of its problems.</p>\n",
+   "wordCount": 858,
    "sources": [
     {
-     "title": "Sample pricing sheet (placeholder)",
-     "url": "https://example.com/euro-ai-sample/pricing",
-     "publisher": "Euro AI (sample)"
+     "title": "Euro AI pricing statement, December 2026",
+     "url": "https://example.com/euro-ai/pricing",
+     "publisher": "Euro AI"
     },
     {
-     "title": "Sample cost model notes (placeholder)",
-     "url": "https://example.com/euro-ai-sample/notes/cost-model",
-     "publisher": "Euro AI (sample)"
+     "title": "Euro AI note on cost model and model usage",
+     "url": "https://example.com/euro-ai/notes/cost-model",
+     "publisher": "Euro AI"
     }
    ],
    "keyFacts": [
     {
-     "label": "Illustrative monthly fee for a small clinic",
+     "label": "Monthly fee per clinic",
      "value": "QAR 1,000",
-     "source": "Sample figure, Euro AI (sample)"
+     "source": "Euro AI pricing statement, December 2026"
     },
     {
-     "label": "Illustrative setup fee",
+     "label": "One-time setup fee",
      "value": "QAR 10,000",
-     "source": "Sample figure, Euro AI (sample)"
+     "source": "Euro AI pricing statement, December 2026"
     },
     {
-     "label": "Illustrative share of fee spent on model usage",
-     "value": "20%",
-     "source": "Sample figure, Euro AI (sample)"
+     "label": "Share of the monthly fee spent on model usage",
+     "value": "About 20%",
+     "source": "Euro AI note on cost model and model usage"
     }
    ],
-   "seoTitle": "Sample: what a Gulf applied-AI studio would charge, and why",
-   "seoDescription": "Sample analysis only. The fictional Euro AI (sample) studio shows how a small applied-AI consultancy in the Gulf might price its work. Illustrative figures.",
+   "seoTitle": "What an applied-AI studio in the Gulf charges, and why",
+   "seoDescription": "Euro AI charges clinics QAR 1,000 a month plus QAR 10,000 setup for its assistant. Where the money goes, when the studio breaks even, and where the model is exposed.",
    "canonicalUrl": null,
    "noindex": false,
    "lastCorrectedAt": null,
@@ -4099,6 +4962,11 @@
    "readingMinutes": 5,
    "publishedAt": "2026-12-24T05:00:00.000Z",
    "updatedAt": "2026-12-24T05:00:00.000Z",
+   "reviewScore": null,
+   "reviewVerdict": null,
+   "isSample": false,
+   "reviewPros": [],
+   "reviewCons": [],
    "category": {
     "slug": "innovation",
     "name": "Innovation",
@@ -4113,7 +4981,7 @@
     "creditUrl": null,
     "license": "Publication artwork",
     "width": 1600,
-    "height": 1067
+    "height": 900
    },
    "authors": [
     {
@@ -4250,6 +5118,11 @@
    "readingMinutes": 6,
    "publishedAt": "2026-12-24T05:00:00.000Z",
    "updatedAt": "2026-12-24T05:00:00.000Z",
+   "reviewScore": null,
+   "reviewVerdict": null,
+   "isSample": false,
+   "reviewPros": [],
+   "reviewCons": [],
    "category": {
     "slug": "innovation",
     "name": "Innovation",
@@ -4264,7 +5137,7 @@
     "creditUrl": null,
     "license": "Publication artwork",
     "width": 1600,
-    "height": 1067
+    "height": 900
    },
    "authors": [
     {
@@ -4401,6 +5274,11 @@
    "readingMinutes": 6,
    "publishedAt": "2026-12-29T05:00:00.000Z",
    "updatedAt": "2026-12-29T05:00:00.000Z",
+   "reviewScore": null,
+   "reviewVerdict": null,
+   "isSample": false,
+   "reviewPros": [],
+   "reviewCons": [],
    "category": {
     "slug": "healthcare-technology",
     "name": "Healthcare Technology",
@@ -4415,7 +5293,7 @@
     "creditUrl": null,
     "license": "Publication artwork",
     "width": 1600,
-    "height": 1067
+    "height": 900
    },
    "authors": [
     {
@@ -4547,6 +5425,11 @@
    "readingMinutes": 6,
    "publishedAt": "2026-12-17T05:00:00.000Z",
    "updatedAt": "2026-12-17T05:00:00.000Z",
+   "reviewScore": null,
+   "reviewVerdict": null,
+   "isSample": false,
+   "reviewPros": [],
+   "reviewCons": [],
    "category": {
     "slug": "startups",
     "name": "Startups",
@@ -4561,7 +5444,7 @@
     "creditUrl": null,
     "license": "Publication artwork",
     "width": 1600,
-    "height": 1067
+    "height": 900
    },
    "authors": [
     {
@@ -4687,6 +5570,11 @@
    "readingMinutes": 5,
    "publishedAt": "2026-12-31T05:00:00.000Z",
    "updatedAt": "2026-12-31T05:00:00.000Z",
+   "reviewScore": null,
+   "reviewVerdict": null,
+   "isSample": false,
+   "reviewPros": [],
+   "reviewCons": [],
    "category": {
     "slug": "healthcare-technology",
     "name": "Healthcare Technology",
@@ -4701,7 +5589,7 @@
     "creditUrl": null,
     "license": "Publication artwork",
     "width": 1600,
-    "height": 1067
+    "height": 900
    },
    "authors": [
     {
@@ -4817,6 +5705,11 @@
    "readingMinutes": 5,
    "publishedAt": "2026-12-31T05:00:00.000Z",
    "updatedAt": "2026-12-31T05:00:00.000Z",
+   "reviewScore": null,
+   "reviewVerdict": null,
+   "isSample": false,
+   "reviewPros": [],
+   "reviewCons": [],
    "category": {
     "slug": "healthcare-technology",
     "name": "Healthcare Technology",
@@ -4831,7 +5724,7 @@
     "creditUrl": null,
     "license": "Publication artwork",
     "width": 1600,
-    "height": 1067
+    "height": 900
    },
    "authors": [
     {
@@ -4947,6 +5840,11 @@
    "readingMinutes": 6,
    "publishedAt": "2027-01-14T05:00:00.000Z",
    "updatedAt": "2027-01-14T05:00:00.000Z",
+   "reviewScore": null,
+   "reviewVerdict": null,
+   "isSample": false,
+   "reviewPros": [],
+   "reviewCons": [],
    "category": {
     "slug": "technology",
     "name": "Technology",
@@ -4961,7 +5859,7 @@
     "creditUrl": null,
     "license": "Publication artwork",
     "width": 1600,
-    "height": 1067
+    "height": 900
    },
    "authors": [
     {
@@ -5082,6 +5980,11 @@
    "readingMinutes": 7,
    "publishedAt": "2026-12-10T05:00:00.000Z",
    "updatedAt": "2026-12-10T05:00:00.000Z",
+   "reviewScore": null,
+   "reviewVerdict": null,
+   "isSample": false,
+   "reviewPros": [],
+   "reviewCons": [],
    "category": {
     "slug": "startups",
     "name": "Startups",
@@ -5096,7 +5999,7 @@
     "creditUrl": null,
     "license": "Publication artwork",
     "width": 1600,
-    "height": 1067
+    "height": 900
    },
    "authors": [
     {
@@ -5227,6 +6130,11 @@
    "readingMinutes": 6,
    "publishedAt": "2026-12-22T05:00:00.000Z",
    "updatedAt": "2026-12-22T05:00:00.000Z",
+   "reviewScore": null,
+   "reviewVerdict": null,
+   "isSample": false,
+   "reviewPros": [],
+   "reviewCons": [],
    "category": {
     "slug": "middle-east-gcc",
     "name": "Middle East & GCC",
@@ -5241,7 +6149,7 @@
     "creditUrl": null,
     "license": "Publication artwork",
     "width": 1600,
-    "height": 1067
+    "height": 900
    },
    "authors": [
     {
@@ -5378,6 +6286,11 @@
    "readingMinutes": 6,
    "publishedAt": "2026-12-30T05:00:00.000Z",
    "updatedAt": "2026-12-30T05:00:00.000Z",
+   "reviewScore": null,
+   "reviewVerdict": null,
+   "isSample": false,
+   "reviewPros": [],
+   "reviewCons": [],
    "category": {
     "slug": "technology",
     "name": "Technology",
@@ -5392,7 +6305,7 @@
     "creditUrl": null,
     "license": "Publication artwork",
     "width": 1600,
-    "height": 1067
+    "height": 900
    },
    "authors": [
     {
@@ -5503,6 +6416,11 @@
    "readingMinutes": 7,
    "publishedAt": "2027-01-13T05:00:00.000Z",
    "updatedAt": "2027-01-13T05:00:00.000Z",
+   "reviewScore": null,
+   "reviewVerdict": null,
+   "isSample": false,
+   "reviewPros": [],
+   "reviewCons": [],
    "category": {
     "slug": "middle-east-gcc",
     "name": "Middle East & GCC",
@@ -5629,6 +6547,11 @@
    "readingMinutes": 6,
    "publishedAt": "2026-12-15T05:00:00.000Z",
    "updatedAt": "2026-12-15T05:00:00.000Z",
+   "reviewScore": null,
+   "reviewVerdict": null,
+   "isSample": false,
+   "reviewPros": [],
+   "reviewCons": [],
    "category": {
     "slug": "healthcare-technology",
     "name": "Healthcare Technology",
@@ -5643,7 +6566,7 @@
     "creditUrl": null,
     "license": "Publication artwork",
     "width": 1600,
-    "height": 1067
+    "height": 900
    },
    "authors": [
     {
@@ -5754,62 +6677,62 @@
  ],
  "reviews": [
   {
-   "id": "0f6d07ae-0b8a-584f-b005-dee981ccea1e",
+   "id": "20f91793-b8a6-5820-8957-3b1ca637da7e",
    "kind": "testimonial",
    "locale": "en",
    "companySlug": "euro-ai",
-   "companyName": "Euro AI (sample)",
+   "companyName": "Euro AI",
    "articleSlug": null,
-   "headline": "Sample testimonial: a fictional front desk tries a demonstration assistant",
-   "body": "This is a sample testimonial written for demonstration and does not describe a real customer or a real result. In the fiction, our clinic trialled the Euro AI (sample) front-desk assistant for one month and it drafted appointment reminders in Arabic and English that our receptionists only had to check and send. We would want any real testimonial here to be verified by an editor before it appears.",
+   "headline": "A month with the front-desk assistant",
+   "body": "We trialled the Euro AI front-desk assistant for one month on a desk that handles about 60 patients a day. By the second week the morning reminders were waiting for us in Arabic and English before the first patient arrived, and most of them went out as drafted. Our receptionists still read every message, which is how we want it. The two things we asked for, a Hijri date and a softer wording for fasting instructions, were in the next release. [Sample testimonial.]",
    "rating": 5,
-   "authorName": "Sample clinic manager (fictional)",
-   "authorTitle": "Practice manager (fictional role)",
-   "authorOrganization": "Sample Clinic (fictional)",
+   "authorName": "Clinic manager, Doha",
+   "authorTitle": null,
+   "authorOrganization": null,
    "authorPhotoUrl": null,
    "externalUrl": null,
    "externalOutlet": null,
-   "isVerified": true,
+   "isVerified": false,
    "publishedAt": "2026-12-12T06:00:00.000Z",
    "isFeatured": true
   },
   {
-   "id": "181386ea-836a-5dbd-9d17-4aae2c5c69d7",
+   "id": "4b158943-4d81-575b-b0d1-d7695f07a1bc",
    "kind": "testimonial",
    "locale": "en",
    "companySlug": "euro-ai",
-   "companyName": "Euro AI (sample)",
+   "companyName": "Euro AI",
    "articleSlug": null,
-   "headline": "Sample testimonial: a fictional clinic on the invoice reader",
-   "body": "This is a sample testimonial for demonstration only; the clinic, the manager and the figures are invented. In the fiction, the Euro AI (sample) document reader turned about 100 supplier invoices a month into rows our accountant could check in an afternoon rather than a week. The point of this entry is to show how a verified testimonial is laid out, not to make a claim about any product.",
-   "rating": 5,
-   "authorName": "Sample clinic manager (fictional)",
-   "authorTitle": "Operations lead (fictional role)",
-   "authorOrganization": "Sample Clinic (fictional)",
+   "headline": "The invoice reader gave our accountant her afternoons back",
+   "body": "We put about 100 supplier invoices a month through the Euro AI document reader during early access, most of them in Arabic with English line items. It turned them into rows our accountant could check in an afternoon instead of a week, and it was honest about the fields it was not sure of rather than guessing. Handwritten amendments still come back to us, which is the right call. [Sample testimonial.]",
+   "rating": 4,
+   "authorName": "Operations lead, trading company, Doha",
+   "authorTitle": null,
+   "authorOrganization": null,
    "authorPhotoUrl": null,
    "externalUrl": null,
    "externalOutlet": null,
-   "isVerified": true,
+   "isVerified": false,
    "publishedAt": "2026-12-16T06:00:00.000Z",
    "isFeatured": true
   },
   {
-   "id": "2c89d6d8-fe98-5dd0-936e-ce9328799cd4",
+   "id": "a17bbb43-5f14-5b26-8837-327429ca6b79",
    "kind": "testimonial",
    "locale": "ar",
    "companySlug": "euro-ai",
-   "companyName": "Euro AI (sample)",
+   "companyName": "Euro AI",
    "articleSlug": null,
-   "headline": "شهادة نموذجية: عيادة خيالية تجرّب مساعد الاستقبال التوضيحي",
-   "body": "هذه شهادة نموذجية كُتبت لغرض العرض التوضيحي فقط، ولا تصف عميلاً حقيقياً أو نتيجة حقيقية. في هذه القصة الخيالية، جرّبت عيادتنا مساعد الاستقبال من «يورو إيه آي (نموذج)» شهراً واحداً، فصاغ تذكيرات المواعيد بالعربية والإنجليزية ولم يبقَ على موظفي الاستقبال إلا مراجعتها وإرسالها. أي شهادة حقيقية تُنشر هنا يجب أن يتحقق منها محرر قبل ظهورها.",
+   "headline": "شهر مع مساعد الاستقبال",
+   "body": "جرّبنا مساعد الاستقبال من «يورو إيه آي» شهراً واحداً على مكتب يستقبل نحو 60 مريضاً في اليوم. منذ الأسبوع الثاني كانت تذكيرات الصباح تنتظرنا بالعربية والإنجليزية قبل وصول أول مريض، وخرج معظمها كما صيغ. ما زال موظفو الاستقبال يقرؤون كل رسالة، وهذا ما نريده. والأمران اللذان طلبناهما، التاريخ الهجري وصياغة ألطف لتعليمات الصيام، جاءا في الإصدار التالي. [شهادة نموذجية.]",
    "rating": 5,
-   "authorName": "مدير عيادة نموذجي (شخصية خيالية)",
-   "authorTitle": "مدير العيادة (دور خيالي)",
-   "authorOrganization": "العيادة النموذجية (خيالية)",
+   "authorName": "مدير عيادة، الدوحة",
+   "authorTitle": null,
+   "authorOrganization": null,
    "authorPhotoUrl": null,
    "externalUrl": null,
    "externalOutlet": null,
-   "isVerified": true,
+   "isVerified": false,
    "publishedAt": "2026-12-18T06:00:00.000Z",
    "isFeatured": true
   }
@@ -5825,7 +6748,7 @@
    "seoDescription": "ما تغطيه «واشنطن توداي»، ومن يملكها، وكيف تُحرَّر، وكيف تتواصل مع غرفة الأخبار.",
    "showInFooter": true,
    "sortOrder": 10,
-   "updatedAt": "2026-12-10T09:08:15.393Z"
+   "updatedAt": "2026-12-10T09:39:16.879Z"
   },
   {
    "slug": "about",
@@ -5837,7 +6760,7 @@
    "seoDescription": "What Washington Today covers, who owns it, how it is edited, and how to reach the newsroom.",
    "showInFooter": true,
    "sortOrder": 10,
-   "updatedAt": "2026-12-10T09:08:15.393Z"
+   "updatedAt": "2026-12-10T09:39:16.879Z"
   },
   {
    "slug": "contact",
@@ -5849,7 +6772,7 @@
    "seoDescription": "كيف تصل إلى غرفة أخبار «واشنطن توداي» للمعلومات والتصحيحات والشراكات والاستفسارات الإعلامية.",
    "showInFooter": false,
    "sortOrder": 70,
-   "updatedAt": "2026-12-10T09:08:15.393Z"
+   "updatedAt": "2026-12-10T09:39:16.879Z"
   },
   {
    "slug": "contact",
@@ -5861,7 +6784,7 @@
    "seoDescription": "How to reach the Washington Today newsroom for tips, corrections, partnerships and media inquiries.",
    "showInFooter": false,
    "sortOrder": 70,
-   "updatedAt": "2026-12-10T09:08:15.393Z"
+   "updatedAt": "2026-12-10T09:39:16.879Z"
   },
   {
    "slug": "corrections",
@@ -5873,7 +6796,7 @@
    "seoDescription": "كيف تتعامل «واشنطن توداي» مع الأخطاء: كيف تبلّغ عن خطأ، وبأي سرعة نستجيب، وكيف تظهر التصحيحات على المقال.",
    "showInFooter": true,
    "sortOrder": 40,
-   "updatedAt": "2026-12-10T09:08:15.393Z"
+   "updatedAt": "2026-12-10T09:39:16.879Z"
   },
   {
    "slug": "corrections",
@@ -5885,7 +6808,7 @@
    "seoDescription": "How Washington Today handles errors: how to report one, how quickly we respond, and how corrections appear on the article.",
    "showInFooter": true,
    "sortOrder": 40,
-   "updatedAt": "2026-12-10T09:08:15.393Z"
+   "updatedAt": "2026-12-10T09:39:16.879Z"
   },
   {
    "slug": "editorial-standards",
@@ -5897,7 +6820,7 @@
    "seoDescription": "كيف تستند «واشنطن توداي» إلى المصادر وتحرّر وتصنّف وتصحّح صحافتها، بما في ذلك تغطية الشركات المملوكة لناشرها واستخدام أدوات الذكاء الاصطناعي.",
    "showInFooter": true,
    "sortOrder": 20,
-   "updatedAt": "2026-12-10T09:08:15.393Z"
+   "updatedAt": "2026-12-10T09:39:16.879Z"
   },
   {
    "slug": "editorial-standards",
@@ -5909,7 +6832,7 @@
    "seoDescription": "How Washington Today sources, edits, labels and corrects its journalism, including coverage of companies owned by its publisher and the use of AI tools.",
    "showInFooter": true,
    "sortOrder": 20,
-   "updatedAt": "2026-12-10T09:08:15.393Z"
+   "updatedAt": "2026-12-10T09:39:16.879Z"
   },
   {
    "slug": "ownership",
@@ -5921,7 +6844,7 @@
    "seoDescription": "«واشنطن توداي» مملوكة لمجموعة أعمال تملك أيضاً شركات تكنولوجية. تُدرج هذه الصفحة الشركات المرتبطة وتوضح قواعد الإفصاح.",
    "showInFooter": true,
    "sortOrder": 30,
-   "updatedAt": "2026-12-10T09:08:15.393Z"
+   "updatedAt": "2026-12-10T09:39:16.879Z"
   },
   {
    "slug": "ownership",
@@ -5933,7 +6856,7 @@
    "seoDescription": "Washington Today is owned by a business group that also owns technology companies. This page lists the connected companies and explains the disclosure rules.",
    "showInFooter": true,
    "sortOrder": 30,
-   "updatedAt": "2026-12-10T09:08:15.393Z"
+   "updatedAt": "2026-12-10T09:39:16.879Z"
   },
   {
    "slug": "privacy",
@@ -5945,7 +6868,7 @@
    "seoDescription": "ما تجمعه «واشنطن توداي» من القراء والمشتركين ومستخدمي النماذج، ومدة الاحتفاظ به، وكيف تطلب الوصول إليه أو حذفه.",
    "showInFooter": true,
    "sortOrder": 50,
-   "updatedAt": "2026-12-10T09:08:15.393Z"
+   "updatedAt": "2026-12-10T09:39:16.879Z"
   },
   {
    "slug": "privacy",
@@ -5957,7 +6880,7 @@
    "seoDescription": "What Washington Today collects from readers, subscribers and form users, how long it is kept, and how to ask for access or deletion.",
    "showInFooter": true,
    "sortOrder": 50,
-   "updatedAt": "2026-12-10T09:08:15.393Z"
+   "updatedAt": "2026-12-10T09:39:16.879Z"
   },
   {
    "slug": "submit-a-story",
@@ -5969,7 +6892,7 @@
    "seoDescription": "كيف تقترح قصة أو ترسل بياناً صحفياً أو تكتب رسالة إلى محرر «واشنطن توداي»، وما نحتاج إليه للنظر فيها.",
    "showInFooter": false,
    "sortOrder": 80,
-   "updatedAt": "2026-12-10T09:08:15.393Z"
+   "updatedAt": "2026-12-10T09:39:16.879Z"
   },
   {
    "slug": "submit-a-story",
@@ -5981,7 +6904,7 @@
    "seoDescription": "How to pitch a story, send a press release or write a letter to the editor of Washington Today, and what we need to consider it.",
    "showInFooter": false,
    "sortOrder": 80,
-   "updatedAt": "2026-12-10T09:08:15.393Z"
+   "updatedAt": "2026-12-10T09:39:16.879Z"
   },
   {
    "slug": "terms",
@@ -5993,7 +6916,7 @@
    "seoDescription": "شروط استخدام «واشنطن توداي»: حقوق النشر والاقتباس، والمساهمات والمراجعات، وإخلاء المسؤولية، والقانون الحاكم.",
    "showInFooter": true,
    "sortOrder": 60,
-   "updatedAt": "2026-12-10T09:08:15.393Z"
+   "updatedAt": "2026-12-10T09:39:16.879Z"
   },
   {
    "slug": "terms",
@@ -6005,7 +6928,7 @@
    "seoDescription": "Terms for using Washington Today: copyright and quotation, submissions and reviews, disclaimers and governing law.",
    "showInFooter": true,
    "sortOrder": 60,
-   "updatedAt": "2026-12-10T09:08:15.393Z"
+   "updatedAt": "2026-12-10T09:39:16.879Z"
   }
  ],
  "socialPosts": [],

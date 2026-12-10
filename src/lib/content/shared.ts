@@ -16,12 +16,13 @@ export function summarize(a: Article | ArticleSummary): ArticleSummary {
   const {
     id, locale, translationGroupId, slug, kicker, title, subtitle, excerpt, kind, disclosure,
     disclosureNote, isFeatured, isEditorsPick, isBreaking, readingMinutes, publishedAt, updatedAt,
-    category, cover, authors, tags, companies, viewCount,
+    category, cover, authors, tags, companies, viewCount, reviewScore, reviewVerdict, isSample,
   } = a;
   return {
     id, locale, translationGroupId, slug, kicker, title, subtitle, excerpt, kind, disclosure,
     disclosureNote, isFeatured, isEditorsPick, isBreaking, readingMinutes, publishedAt, updatedAt,
     category, cover, authors, tags, companies, viewCount,
+    reviewScore: reviewScore ?? null, reviewVerdict: reviewVerdict ?? null, isSample: isSample ?? false,
   };
 }
 

@@ -8,7 +8,7 @@ A bilingual (English / Arabic) technology and business publication for **washing
 | Newsroom CMS (`/admin`) | `src/app/admin`, `src/lib/admin` |
 | API routes (forms, newsletter, cron, AI) | `src/app/api` |
 | Database (Supabase / Postgres) | `supabase/migrations`, `supabase/seed.sql` |
-| Launch content (30 drafts, 11 company profiles, 8 policy pages, 3 newsletters, templates) | `content/` |
+| Launch content (24 real drafts plus 10 labelled sample items, 8 company profiles, 8 policy pages, 3 newsletters, templates) | `content/` |
 | Project study, editorial strategy, screenshots | `docs/` |
 | Record of progress, decisions, outstanding owner inputs | `docs/PROGRESS.md`, `docs/DECISIONS.md`, `docs/OUTSTANDING.md` |
 
@@ -29,7 +29,7 @@ The CMS at `/admin` shows a setup screen in seed mode. To run it, configure Supa
 
 | Command | What it does |
 |---|---|
-| `npm run content:build` | Validates every file under `content/` against the schema, renders Markdown, generates typographic covers, writes the seed bundle and `supabase/seed.sql`. Fails on bad front matter, short bodies, missing sources or over-long SEO fields. Add `-- --publish` to seed articles as published rather than drafts. |
+| `npm run content:build` | Validates every file under `content/` against the schema, renders Markdown, generates news-graphic covers, writes the seed bundle and `supabase/seed.sql`. Fails on bad front matter, short bodies, missing sources or over-long SEO fields. Add `-- --publish` to seed articles as published rather than drafts. |
 | `npm run typecheck` | `tsc --noEmit` |
 | `npm run lint` | ESLint (Next.js core-web-vitals + TypeScript rules) |
 | `npm run test` | Vitest unit tests (`tests/unit`) |

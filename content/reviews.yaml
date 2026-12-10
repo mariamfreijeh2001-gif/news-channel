@@ -14,7 +14,7 @@
     the next release. [Sample testimonial.]
   rating: 5
   author_name: Clinic manager, Doha
-  is_verified: true
+  is_verified: false
   published_at: 2026-12-12T09:00:00+03:00
   is_featured: true
   consent_on_file: true
@@ -29,7 +29,7 @@
     amendments still come back to us, which is the right call. [Sample testimonial.]
   rating: 4
   author_name: Operations lead, trading company, Doha
-  is_verified: true
+  is_verified: false
   published_at: 2026-12-16T09:00:00+03:00
   is_featured: true
   consent_on_file: true
@@ -44,7 +44,7 @@
     طلبناهما، التاريخ الهجري وصياغة ألطف لتعليمات الصيام، جاءا في الإصدار التالي. [شهادة نموذجية.]
   rating: 5
   author_name: مدير عيادة، الدوحة
-  is_verified: true
+  is_verified: false
   published_at: 2026-12-18T09:00:00+03:00
   is_featured: true
   consent_on_file: true

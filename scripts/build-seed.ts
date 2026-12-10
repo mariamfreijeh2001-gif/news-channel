@@ -3,7 +3,7 @@
  * sanitised HTML and writes
  *   - content/generated/content.json   (read by the site when CONTENT_SOURCE=seed)
  *   - supabase/seed.sql                (idempotent INSERTs for Supabase)
- *   - public/images/covers/<slug>.svg  (typographic covers for articles without photography)
+ *   - public/images/covers/<slug>.svg  (generated news-graphic covers for articles without photography)
  *
  * Usage: npm run content:build [-- --publish]
  *   --publish  honours `status: published` in front matter. Without it every
@@ -77,7 +77,15 @@ const Article = z.object({
   subtitle: z.string().optional(),
   kicker: z.string().optional(),
   excerpt: z.string().min(40),
-  kind: z.enum(['news', 'feature', 'analysis', 'explainer', 'interview', 'opinion', 'company_news', 'customer_story', 'product_update', 'event']).default('news'),
+  kind: z.enum(['news', 'feature', 'analysis', 'explainer', 'interview', 'opinion', 'company_news', 'customer_story', 'product_update', 'event', 'review']).default('news'),
+  // Editorial product reviews (kind: review). The score is the reviewer's, 0–10
+  // with one decimal; the verdict is one line shown beside the score badge.
+  review_score: z.number().min(0).max(10).optional(),
+  review_verdict: z.string().max(140).optional(),
+  review_pros: z.array(z.string()).default([]),
+  review_cons: z.array(z.string()).default([]),
+  // Demonstration content: rendered with a "sample article" notice and never published.
+  is_sample: z.boolean().default(false),
   category: z.string(),
   tags: z.array(z.string()).default([]),
   authors: z.array(z.string()).min(1),
@@ -195,54 +203,112 @@ async function readDir(dir: string, ext: string): Promise<{ file: string; src: s
 }
 
 // ---------------------------------------------------------------------------
-// Typographic cover (SVG) for stories without photography. Honest, branded,
-// and never a stock photo pretending to be related to the story.
+// Generated cover (SVG) for stories without photography: a news-channel style
+// graphic rather than a stock photo pretending to be related to the story.
+// It never repeats the headline (the headline is rendered in HTML beside or
+// above the image on every layout). It carries a two-tone diagonal gradient in
+// the section's colour, a large geometric motif chosen by a hash of the slug so
+// no two covers are identical, a small section label and masthead in the top
+// corners, and the accent bar. The bottom 45 % carries no text: cards overlay
+// their own headline and category chip there.
 // ---------------------------------------------------------------------------
 function escapeXml(s: string) {
   return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 }
-function typographicCover(opts: { title: string; kicker: string; category: string; locale: 'en' | 'ar'; seed: string; siteName: string }): string {
-  // Abstract publication artwork for stories without a real image. It does NOT
-  // repeat the headline (the headline sits beside or above the image on every
-  // layout); it carries the section, a large initial glyph drawn from the title,
-  // a hairline grid derived from the slug, and the masthead. The accent bar is
-  // fixed in the margin so it never crosses type.
-  const W = 1600, H = 1067; // 3:2
+
+/** Section colour pairs (deep → lighter) keyed by category slug. */
+const COVER_PALETTE: Record<string, [string, string]> = {
+  'technology': ['#0f2a5f', '#1c4d9c'],
+  'artificial-intelligence': ['#2a1a5e', '#5b3fb5'],
+  'business': ['#1f2937', '#374151'],
+  'startups': ['#0f4c5c', '#1b7f8f'],
+  'healthcare-technology': ['#11473a', '#1f7a5c'],
+  'innovation': ['#5a3a0b', '#a06a16'],
+  'digital-transformation': ['#1e1b4b', '#4338ca'],
+  'middle-east-gcc': ['#5a0f25', '#8a1538'],
+  'interviews': ['#18181b', '#3f3f46'],
+  'opinion': ['#3b0d0d', '#7a1c1c'],
+  'company-news': ['#0b3b4f', '#166a8a'],
+};
+const COVER_DEFAULT: [string, string] = ['#1f2937', '#4b5563'];
+const COVER_ACCENT = '#8a1538';
+
+function typographicCover(opts: { title?: string; kicker?: string; category: string; categorySlug?: string; locale: 'en' | 'ar'; seed: string; siteName: string }): string {
+  const W = 1600, H = 900; // 16:9, the news thumbnail ratio used across the site
   const hash = createHash('md5').update(opts.seed).digest();
   const rtl = opts.locale === 'ar';
-  const firstWord = opts.title.replace(/^[\s"'«»“”‘’(\[]+/, '').split(/\s+/)[0] ?? '';
-  const initial = Array.from(firstWord)[0] ?? (rtl ? 'و' : 'W');
-  // Latin covers carry one large initial; Arabic ones carry the first word (a lone
-  // Arabic letter reads as a stroke).
-  const glyph = rtl ? firstWord : initial.toUpperCase();
-  // Fit the whole Arabic word to the text column (about 0.6 em per letter).
-  const glyphSize = rtl ? Math.min(320, Math.floor((W - 2 * 120) / (0.6 * Math.max(3, Array.from(firstWord).length)))) : 420;
-  const n = 4 + (hash[0]! % 4);
-  const motif = Array.from({ length: n }, (_, i) => {
-    const x = 200 + ((hash[i + 1]! / 255) * (W - 400));
-    return `<line x1="${x.toFixed(0)}" y1="0" x2="${x.toFixed(0)}" y2="${H}" stroke="#d9d5ce" stroke-width="1"/>`;
-  }).join('');
-  // One horizontal hairline and a small accent square give each cover its own composition.
-  const ruleY = 240 + ((hash[8]! / 255) * 140);
-  const sq = 56 + (hash[9]! % 40);
-  const sqX = rtl ? 160 + ((hash[10]! / 255) * 500) : W - 160 - sq - ((hash[10]! / 255) * 500);
-  const sqY = ruleY - sq - 24;
-  const margin = 120;
-  const barX = rtl ? W - 64 - 14 : 64;
-  const tx = rtl ? W - margin : margin;
-  const font = rtl ? "'Noto Naskh Arabic', 'Amiri', serif" : "'Newsreader', 'Iowan Old Style', Georgia, serif";
-  const uiFont = rtl ? "'Noto Kufi Arabic', 'Tajawal', sans-serif" : "'Instrument Sans', 'Helvetica Neue', Arial, sans-serif";
-  const kickerSpacing = rtl ? '' : ' letter-spacing="3"';
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" direction="${rtl ? 'rtl' : 'ltr'}">
-  <rect width="${W}" height="${H}" fill="#f7f5f0"/>
+  const [c1, c2] = COVER_PALETTE[opts.categorySlug ?? ''] ?? COVER_DEFAULT;
+  const bar = 12;
+  const margin = 72 + bar; // inside the accent bar
+  // SVG text-anchor is direction-relative: with direction="rtl", "start" anchors
+  // the text at the given x and runs it leftwards, so the same anchor words work
+  // for both editions once x is mirrored.
+  const startX = rtl ? W - margin : margin;
+  const endX = rtl ? margin : W - margin;
+  const font = "Arial, Helvetica, 'Liberation Sans', 'DejaVu Sans', sans-serif";
+
+  // Motif, chosen by the slug hash so covers in one section still differ:
+  // 0 = concentric rings, 1 = dotted grid, 2 = diagonal bands, 3 = quarter-circle.
+  // All text sits in the top 20 % of the image; the bottom 45 % carries only the
+  // motif, because cards overlay a headline and category chip on that area.
+  const variant = hash[0]! % 4;
+  const fx = 0.5 + (hash[1]! / 255) * 0.35; // 50–85 % across (mirrored for rtl)
+  const cx = Math.round((rtl ? 1 - fx : fx) * W);
+  const cy = Math.round(H * (0.3 + (hash[2]! / 255) * 0.4));
+  let motif = '';
+  if (variant === 0) {
+    const rings = 6 + (hash[3]! % 4);
+    const step = Math.round(H * (0.09 + (hash[4]! / 255) * 0.04));
+    motif = Array.from({ length: rings }, (_, i) =>
+      `<circle cx="${cx}" cy="${cy}" r="${(i + 1) * step}" fill="none" stroke="#ffffff" stroke-opacity="${Math.max(0.05, 0.2 - i * 0.018).toFixed(3)}" stroke-width="${i === 0 ? 4 : 3}"/>`,
+    ).join('') + `<circle cx="${cx}" cy="${cy}" r="${Math.round(step * 0.5)}" fill="#ffffff" fill-opacity="0.16"/>`;
+  } else if (variant === 1) {
+    const gap = 40 + (hash[3]! % 3) * 8;
+    const ox = rtl ? bar + 40 : Math.round(W * 0.38);
+    const dots: string[] = [];
+    for (let x = ox; x < (rtl ? W * 0.62 : W - bar - 20); x += gap) {
+      for (let y = Math.round(H * 0.12); y < H - 20; y += gap) {
+        // Dots grow towards the far corner so the field has a direction.
+        const t = Math.min(1, (rtl ? (W * 0.62 - x) / (W * 0.62) : (x - ox) / (W - ox)) * 0.6 + (y / H) * 0.6);
+        dots.push(`<circle cx="${x}" cy="${y}" r="${(2.5 + t * 3).toFixed(1)}" fill="#ffffff" fill-opacity="${(0.14 + t * 0.2).toFixed(2)}"/>`);
+      }
+    }
+    motif = dots.join('');
+  } else if (variant === 2) {
+    const bands = 3 + (hash[3]! % 3);
+    const width = 90 + (hash[4]! % 60);
+    const gap = width * (1.4 + (hash[5]! / 255) * 0.6);
+    const angle = rtl ? -32 : 32;
+    const x0 = rtl ? W * 0.05 : W * 0.45;
+    motif = Array.from({ length: bands }, (_, i) =>
+      `<rect x="${Math.round(x0 + i * gap)}" y="-400" width="${width}" height="${H + 800}" fill="#ffffff" fill-opacity="${(0.12 - i * 0.015).toFixed(3)}" transform="rotate(${angle} ${W / 2} ${H / 2})"/>`,
+    ).join('');
+  } else {
+    // Quarter-circle anchored at the far bottom corner, with a smaller echo.
+    const r = Math.round(H * (0.75 + (hash[3]! / 255) * 0.35));
+    const ax = rtl ? bar : W - bar;
+    motif = `<circle cx="${ax}" cy="${H}" r="${r}" fill="#ffffff" fill-opacity="0.1"/>` +
+      `<circle cx="${ax}" cy="${H}" r="${Math.round(r * 0.6)}" fill="#ffffff" fill-opacity="0.08"/>` +
+      `<circle cx="${ax}" cy="${H}" r="${Math.round(r * 0.3)}" fill="#ffffff" fill-opacity="0.08"/>`;
+  }
+
+  // Section label: small, letter-spaced, 70 % white, in the top-start corner.
+  const label = rtl ? opts.category : opts.category.toUpperCase();
+  const labelSize = 28;
+  const baseline = 86;
+
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" direction="${rtl ? 'rtl' : 'ltr'}" role="img" aria-label="${escapeXml(opts.category)}">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="${c1}"/>
+      <stop offset="1" stop-color="${c2}"/>
+    </linearGradient>
+  </defs>
+  <rect width="${W}" height="${H}" fill="url(#bg)"/>
   ${motif}
-  <line x1="${margin}" y1="${ruleY.toFixed(0)}" x2="${W - margin}" y2="${ruleY.toFixed(0)}" stroke="#121212" stroke-width="2"/>
-  <rect x="${sqX.toFixed(0)}" y="${sqY.toFixed(0)}" width="${sq}" height="${sq}" fill="#8a1538"/>
-  <rect x="${barX}" y="0" width="14" height="${H}" fill="#8a1538"/>
-  <text x="${tx}" y="150" font-family="${uiFont}" font-size="32"${kickerSpacing} fill="#8a1538" text-anchor="start">${escapeXml(rtl ? opts.kicker : opts.kicker.toUpperCase())}</text>
-  <text x="${tx}" y="${(ruleY + (rtl ? 380 : 400)).toFixed(0)}" font-family="${font}" font-size="${glyphSize}" font-weight="500" fill="#121212" text-anchor="start">${escapeXml(glyph)}</text>
-  <text x="${tx}" y="${H - 110}" font-family="${uiFont}" font-size="30" fill="#6b6760" text-anchor="start">${escapeXml(opts.category)}</text>
-  <text x="${rtl ? margin : W - margin}" y="${H - 110}" font-family="${font}" font-size="40" font-weight="600" fill="#121212" text-anchor="end">${escapeXml(opts.siteName)}</text>
+  <rect x="${rtl ? W - bar : 0}" y="0" width="${bar}" height="${H}" fill="${COVER_ACCENT}"/>
+  <text x="${startX}" y="${baseline}" font-family="${font}" font-size="${labelSize}" font-weight="700"${rtl ? '' : ' letter-spacing="4"'} fill="#ffffff" fill-opacity="0.7" text-anchor="start">${escapeXml(label)}</text>
+  <text x="${endX}" y="${baseline}" font-family="${font}" font-size="24" font-weight="600" fill="#ffffff" fill-opacity="0.7" text-anchor="end">${escapeXml(opts.siteName)}</text>
 </svg>`;
 }
 
@@ -301,6 +367,19 @@ async function main() {
     if (a.companies.some((co) => companyBySlug.get(co)?.is_affiliated) && a.disclosure === 'none') fail(file, 'affiliated company mentioned but disclosure is "none"');
     if (a.kind !== 'opinion' && a.sources.length === 0) fail(file, 'at least one source is required');
     if (a.locale === 'ar' && !a.translation_of) fail(file, 'Arabic articles must name translation_of');
+    // Reviews: score + verdict are mandatory; nothing else may carry a score.
+    if (a.kind === 'review') {
+      if (a.review_score === undefined) fail(file, 'kind "review" requires review_score (0–10, one decimal, e.g. 8.5)');
+      if (!a.review_verdict?.trim()) fail(file, 'kind "review" requires review_verdict (one line, max 140 characters)');
+      if (a.review_pros.length === 0 || a.review_cons.length === 0) console.warn(`warning: ${file} is a review without review_pros or review_cons; the pros/cons columns will be empty`);
+    } else {
+      if (a.review_score !== undefined) fail(file, `review_score is only allowed on kind "review" (this article is "${a.kind}")`);
+      if (a.review_verdict !== undefined) fail(file, `review_verdict is only allowed on kind "review" (this article is "${a.kind}")`);
+      if (a.review_pros.length || a.review_cons.length) fail(file, `review_pros/review_cons are only allowed on kind "review" (this article is "${a.kind}")`);
+    }
+    if (a.review_score !== undefined && Math.round(a.review_score * 10) !== a.review_score * 10) fail(file, `review_score must have at most one decimal (got ${a.review_score})`);
+    if (a.is_sample && a.status === 'published') fail(file, 'sample content (is_sample: true) must not be published');
+    if (!a.is_sample && (a.slug.startsWith('sample-') || a.tags.includes('sample-content'))) console.warn(`warning: ${file} looks like sample content but is_sample is not true; the page will not show the sample notice`);
     const { html, text } = renderMarkdown(parsed.body);
     if (wordCount(text) < 250) fail(file, `body too short (${wordCount(text)} words)`);
     const groupKey = a.locale === 'ar' && a.translation_of ? a.translation_of : a.slug;
@@ -309,7 +388,7 @@ async function main() {
       const cat = catBySlug.get(a.category);
       const svg = typographicCover({
         title: a.title, kicker: a.kicker ?? (a.kind.replace('_', ' ')), locale: a.locale, seed: a.slug, siteName: a.locale === 'ar' ? siteNameAr : siteName,
-        category: (a.locale === 'ar' ? cat?.name_ar : cat?.name) ?? a.category,
+        category: (a.locale === 'ar' ? cat?.name_ar : cat?.name) ?? a.category, categorySlug: a.category,
       });
       const rel = `/images/covers/${a.locale}-${a.slug}.svg`;
       await writeFile(path.join(root, 'public', rel), svg);
@@ -383,11 +462,15 @@ async function main() {
   }));
   const articlesOut = articles.map((a) => {
     const cat = catBySlug.get(a.category)!;
-    const cover = a.cover ? toMedia(a.cover) : { url: a.cover_generated!, alt: a.title, altAr: null, caption: null, credit: siteName, creditUrl: null, license: 'Publication artwork', width: 1600, height: 1067 };
+    const cover = a.cover ? toMedia(a.cover) : { url: a.cover_generated!, alt: a.title, altAr: null, caption: null, credit: siteName, creditUrl: null, license: 'Publication artwork', width: 1600, height: 900 };
     return {
       id: a.id, locale: a.locale, translationGroupId: a.translation_group_id, slug: a.slug, kicker: a.kicker ?? null, title: a.title, subtitle: a.subtitle ?? null,
       excerpt: a.excerpt, kind: a.kind, disclosure: a.disclosure, disclosureNote: a.disclosure_note ?? null, isFeatured: a.is_featured, isEditorsPick: a.is_editors_pick,
       isBreaking: false, readingMinutes: Math.max(1, Math.ceil(wordCount(a.text) / 220)), publishedAt: a.published_at.toISOString(), updatedAt: a.published_at.toISOString(),
+      // Summary-level review/sample fields (also carried by ArticleSummary).
+      reviewScore: a.review_score ?? null, reviewVerdict: a.review_verdict ?? null, isSample: a.is_sample,
+      // Full-article review fields.
+      reviewPros: a.review_pros, reviewCons: a.review_cons,
       category: { slug: cat.slug, name: cat.name, nameAr: cat.name_ar ?? null }, cover,
       authors: a.authors.map((s) => { const au = authorBySlug.get(s)!; return { id: stableId('author', s), slug: s, name: au.name, nameAr: au.name_ar ?? null, title: au.title ?? null, titleAr: au.title_ar ?? null, avatarUrl: au.avatar?.src ?? null }; }),
       tags: a.tags.map((t) => ({ slug: t, name: tagSet.get(t)!.name, nameAr: null })),
@@ -466,7 +549,7 @@ async function main() {
     const cover = a.cover ? ensureMedia(a.cover) : ensureMedia({ src: a.cover_generated!, alt: a.title, credit: siteName, license: 'Publication artwork' });
     const status = PUBLISH ? a.status : 'draft';
     const publishedAt = status === 'published' ? a.published_at : null;
-    lines.push(`insert into public.articles (id, locale, translation_group_id, slug, kicker, title, subtitle, excerpt, body_html, body_text, cover_media_id, cover_caption, cover_credit, category_id, kind, status, disclosure, disclosure_note, is_featured, is_editors_pick, sources, key_facts, seo_title, seo_description, published_at, created_at) values (${sql(a.id)}, ${sql(a.locale)}, ${sql(a.translation_group_id)}, ${sql(a.slug)}, ${sql(a.kicker)}, ${sql(a.title)}, ${sql(a.subtitle)}, ${sql(a.excerpt)}, ${sql(a.html)}, ${sql(a.text)}, ${sql(cover)}, ${sql(a.cover?.caption)}, ${sql(a.cover?.credit)}, ${sql(stableId('category', a.category))}, ${sql(a.kind)}, ${sql(status)}, ${sql(a.disclosure)}, ${sql(a.disclosure_note)}, ${a.is_featured}, ${a.is_editors_pick}, ${jsonb(a.sources)}, ${jsonb(a.key_facts)}, ${sql(a.seo_title)}, ${sql(a.seo_description)}, ${sql(publishedAt)}, ${sql(a.published_at)}) on conflict (locale, slug) do update set title = excluded.title, subtitle = excluded.subtitle, excerpt = excluded.excerpt, body_html = excluded.body_html, body_text = excluded.body_text, kicker = excluded.kicker, sources = excluded.sources, key_facts = excluded.key_facts, cover_media_id = excluded.cover_media_id, cover_caption = excluded.cover_caption, cover_credit = excluded.cover_credit, category_id = excluded.category_id, kind = excluded.kind, disclosure = excluded.disclosure, disclosure_note = excluded.disclosure_note;`);
+    lines.push(`insert into public.articles (id, locale, translation_group_id, slug, kicker, title, subtitle, excerpt, body_html, body_text, cover_media_id, cover_caption, cover_credit, category_id, kind, status, disclosure, disclosure_note, is_featured, is_editors_pick, sources, key_facts, seo_title, seo_description, review_score, review_verdict, review_pros, review_cons, is_sample, published_at, created_at) values (${sql(a.id)}, ${sql(a.locale)}, ${sql(a.translation_group_id)}, ${sql(a.slug)}, ${sql(a.kicker)}, ${sql(a.title)}, ${sql(a.subtitle)}, ${sql(a.excerpt)}, ${sql(a.html)}, ${sql(a.text)}, ${sql(cover)}, ${sql(a.cover?.caption)}, ${sql(a.cover?.credit)}, ${sql(stableId('category', a.category))}, ${sql(a.kind)}, ${sql(status)}, ${sql(a.disclosure)}, ${sql(a.disclosure_note)}, ${a.is_featured}, ${a.is_editors_pick}, ${jsonb(a.sources)}, ${jsonb(a.key_facts)}, ${sql(a.seo_title)}, ${sql(a.seo_description)}, ${sql(a.review_score ?? null)}, ${sql(a.review_verdict ?? null)}, ${jsonb(a.review_pros)}, ${jsonb(a.review_cons)}, ${a.is_sample}, ${sql(publishedAt)}, ${sql(a.published_at)}) on conflict (locale, slug) do update set title = excluded.title, subtitle = excluded.subtitle, excerpt = excluded.excerpt, body_html = excluded.body_html, body_text = excluded.body_text, kicker = excluded.kicker, sources = excluded.sources, key_facts = excluded.key_facts, cover_media_id = excluded.cover_media_id, cover_caption = excluded.cover_caption, cover_credit = excluded.cover_credit, category_id = excluded.category_id, kind = excluded.kind, disclosure = excluded.disclosure, disclosure_note = excluded.disclosure_note, review_score = excluded.review_score, review_verdict = excluded.review_verdict, review_pros = excluded.review_pros, review_cons = excluded.review_cons, is_sample = excluded.is_sample;`);
     lines.push(`delete from public.article_authors where article_id = ${sql(a.id)};`);
     a.authors.forEach((s, i) => lines.push(`insert into public.article_authors (article_id, author_id, position) values (${sql(a.id)}, ${sql(stableId('author', s))}, ${i});`));
     lines.push(`delete from public.article_tags where article_id = ${sql(a.id)};`);

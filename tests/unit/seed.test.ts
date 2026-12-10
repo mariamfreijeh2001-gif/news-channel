@@ -44,6 +44,41 @@ describe('seed bundle', () => {
       expect(a.cover?.credit, a.slug).toBeTruthy();
     }
   });
+  it_('scores every review and keeps scores off everything else', () => {
+    for (const a of bundle!.articles) {
+      if (a.kind === 'review') {
+        expect(typeof a.reviewScore, `${a.slug} has no reviewScore`).toBe('number');
+        expect(a.reviewScore!, a.slug).toBeGreaterThanOrEqual(0);
+        expect(a.reviewScore!, a.slug).toBeLessThanOrEqual(10);
+        expect(Math.round(a.reviewScore! * 10) / 10, `${a.slug} score has more than one decimal`).toBe(a.reviewScore);
+        expect(a.reviewVerdict, `${a.slug} has no reviewVerdict`).toBeTruthy();
+        expect(a.reviewVerdict!.length, a.slug).toBeLessThanOrEqual(140);
+        expect(Array.isArray(a.reviewPros), a.slug).toBe(true);
+        expect(Array.isArray(a.reviewCons), a.slug).toBe(true);
+      } else {
+        expect(a.reviewScore ?? null, `${a.slug} is not a review but has a score`).toBeNull();
+        expect(a.reviewPros ?? [], a.slug).toEqual([]);
+        expect(a.reviewCons ?? [], a.slug).toEqual([]);
+      }
+    }
+  });
+  it_('flags sample content and never marks it published', () => {
+    for (const a of bundle!.articles) {
+      expect(typeof a.isSample, a.slug).toBe('boolean');
+      if (a.isSample) expect((a as { status?: string }).status, `${a.slug} is sample content but is published`).not.toBe('published');
+      if (a.tags.some((t) => t.slug === 'sample-content') || a.slug.startsWith('sample-')) expect(a.isSample, `${a.slug} looks like sample content but isSample is false`).toBe(true);
+    }
+  });
+  it_('generates 16:9 news-graphic covers without the headline on them', () => {
+    for (const a of bundle!.articles) {
+      if (!a.cover?.url.endsWith('.svg')) continue;
+      expect(a.cover.width, a.slug).toBe(1600);
+      expect(a.cover.height, a.slug).toBe(900);
+      const svg = readFileSync(`public${a.cover.url}`, 'utf8');
+      expect(svg, `${a.slug} cover repeats the headline`).not.toContain(a.title.split(/\s+/).slice(0, 3).join(' '));
+      expect(svg).toContain('linearGradient');
+    }
+  });
   it_('reports the share of group-company stories per month (40% policy cap)', () => {
     // The editorial standards cap group-company stories at 40% of originals in any
     // month. The launch package is knowingly above that (the publication's first

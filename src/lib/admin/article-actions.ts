@@ -6,7 +6,7 @@ import sanitizeHtml from 'sanitize-html';
 import { requireStaff, logActivity, atLeast } from '@/lib/admin/session';
 import { slugify, stripHtml } from '@/lib/utils';
 
-export const ARTICLE_KINDS = ['news', 'feature', 'analysis', 'explainer', 'interview', 'opinion', 'customer_story', 'company_news', 'product_update', 'event'] as const;
+export const ARTICLE_KINDS = ['news', 'feature', 'analysis', 'explainer', 'interview', 'opinion', 'customer_story', 'company_news', 'product_update', 'event', 'review'] as const;
 export const DISCLOSURES = ['none', 'owned', 'sponsored', 'affiliate', 'partner'] as const;
 
 const sanitizeOptions: sanitizeHtml.IOptions = {
@@ -56,6 +56,13 @@ const articleSchema = z.object({
   noindex: z.coerce.boolean().optional(),
   sources: z.string().optional(),
   keyFacts: z.string().optional(),
+  // Editorial product reviews (kind "review"): score 0–10 with one decimal,
+  // one-line verdict, pros/cons one per line. Demonstration content: isSample.
+  reviewScore: z.string().max(5).optional(),
+  reviewVerdict: z.string().max(140).optional(),
+  reviewPros: z.string().max(4000).optional(),
+  reviewCons: z.string().max(4000).optional(),
+  isSample: z.coerce.boolean().optional(),
   authorIds: z.array(z.string().uuid()).default([]),
   tagIds: z.array(z.string().uuid()).default([]),
   companyIds: z.array(z.string().uuid()).default([]),
@@ -79,6 +86,12 @@ export async function saveArticle(input: ArticleInput): Promise<{ ok: true; id: 
   } catch {
     return { ok: false, error: 'Sources or key facts are not valid JSON.' };
   }
+  // Review fields are only stored on reviews; a review must carry a score.
+  const isReview = d.kind === 'review';
+  const reviewScore = isReview && d.reviewScore?.trim() ? Math.round(Number(d.reviewScore) * 10) / 10 : null;
+  if (isReview && (reviewScore == null || Number.isNaN(reviewScore) || reviewScore < 0 || reviewScore > 10)) return { ok: false, error: 'A review needs a score between 0 and 10 (one decimal).' };
+  if (isReview && !d.reviewVerdict?.trim()) return { ok: false, error: 'A review needs a one-line verdict.' };
+  const lines = (v: string | undefined) => (v ?? '').split(/\r?\n/).map((x) => x.trim()).filter(Boolean);
   const row = {
     locale: d.locale,
     slug: d.slug?.trim() ? slugify(d.slug) : slugify(d.title),
@@ -105,6 +118,11 @@ export async function saveArticle(input: ArticleInput): Promise<{ ok: true; id: 
     noindex: Boolean(d.noindex),
     sources,
     key_facts: keyFacts,
+    review_score: reviewScore,
+    review_verdict: isReview ? d.reviewVerdict!.trim() : null,
+    review_pros: isReview ? lines(d.reviewPros) : [],
+    review_cons: isReview ? lines(d.reviewCons) : [],
+    is_sample: Boolean(d.isSample),
     updated_by: user.id,
     ...(d.translationGroupId ? { translation_group_id: d.translationGroupId } : {}),
     ...(d.publishedAt && atLeast(user.role, 'editor') ? { published_at: new Date(d.publishedAt).toISOString() } : {}),
@@ -264,6 +282,11 @@ export async function createTranslation(formData: FormData) {
       disclosure_note: src.disclosure_note,
       sources: src.sources,
       key_facts: src.key_facts,
+      review_score: src.review_score,
+      review_verdict: src.review_verdict,
+      review_pros: src.review_pros,
+      review_cons: src.review_cons,
+      is_sample: src.is_sample,
       status: 'draft',
       created_by: user.id,
       updated_by: user.id,
