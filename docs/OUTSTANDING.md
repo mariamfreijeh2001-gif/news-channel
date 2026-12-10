@@ -16,6 +16,7 @@ Priority: **A** blocks launch, **B** blocks a specific story or feature, **C** i
 | A6 | **Choose the branding direction.** Direction A is implemented; B and C are documented in the study. | `docs/study/00-project-study.md` §2 | A decision, or approval of A. |
 | A8 | **Which group entity builds Clinic Manager.** The stories say "built by the publisher's group". | Clinic Manager stories and profile | The name of the developing company, if it is to be shown. |
 | A7 | **Approve the editorial standards, ownership, corrections, privacy and terms pages** as published policy. They are written as commitments. | `content/pages/*.md` | Sign-off or edits. Qatari counsel should read privacy and terms (PDPPL references). |
+| A9 | **Access to the reference website.** The owner asked that the design and the Euro AI coverage follow the reference domain attached earlier. The build environment's network policy refuses that domain, so neither its layout nor its Euro AI article could be read. | Design alignment; Euro AI stories (currently sample copy) | Add the domain and its `www` alias under Allowed domains in the cloud environment's settings (Network access → Limited → Allowed domains), or paste the Euro AI text and screenshots into the conversation. |
 
 ## B. Blocks a specific story or feature
 

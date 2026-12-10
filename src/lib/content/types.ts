@@ -16,7 +16,8 @@ export type ArticleKind =
   | 'company_news'
   | 'customer_story'
   | 'product_update'
-  | 'event';
+  | 'event'
+  | 'review';
 
 export type ArticleStatus =
   | 'draft'
@@ -123,9 +124,18 @@ export interface ArticleSummary {
   tags: Tag[];
   companies: CompanyRef[];
   viewCount: number;
+  /** Editorial product review score, 0–10 with one decimal; only for kind 'review'. */
+  reviewScore?: number | null;
+  /** One-line verdict shown with the score. */
+  reviewVerdict?: string | null;
+  /** Labelled demonstration content that must be replaced before launch. */
+  isSample?: boolean;
 }
 
 export interface Article extends ArticleSummary {
+  /** Review pros/cons lists; only for kind 'review'. */
+  reviewPros?: string[];
+  reviewCons?: string[];
   bodyHtml: string;
   wordCount: number;
   sources: Source[];
