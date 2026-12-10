@@ -8,6 +8,8 @@ import { ViewBeacon } from '@/components/editorial/view-beacon';
 import { HeroGrid } from '@/components/home/hero-grid';
 import { LatestRail } from '@/components/home/latest-rail';
 import { SectionBlock } from '@/components/home/section-block';
+import { TopicsStrip } from '@/components/home/topics-strip';
+import { InDepth } from '@/components/home/in-depth';
 import { OpinionBlock } from '@/components/home/opinion-block';
 import { MostRead } from '@/components/home/most-read';
 import { ReviewStrip } from '@/components/home/review-strip';
@@ -83,6 +85,9 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
   const reviews: ArticleSummary[] = (reviewList?.items ?? []).filter((a) => a.kind === 'review');
   const editorsPicks = home.editorsPicks.filter((a) => !heroIds.has(a.id)).slice(0, 5);
 
+  const inDepth = uniqueArticles(riverItems.filter((a) => ['feature', 'analysis', 'explainer'].includes(a.kind)), seen, 3);
+  inDepth.forEach((a) => seen.add(a.id));
+
   const more = uniqueArticles(
     [...riverItems, ...home.sections.flatMap((s) => s.articles), ...home.editorsPicks, ...home.interviews, ...home.opinions, ...home.customerStories],
     seen,
@@ -98,6 +103,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
 
       {/* 1. Hero */}
       <HeroGrid lead={lead} secondary={heroSide} strip={strip} />
+      <TopicsStrip articles={riverItems} />
 
       {/* 2. Body: main column + sidebar */}
       <div className="mt-6 grid gap-8 lg:grid-cols-12 lg:gap-10">
@@ -129,7 +135,10 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
         </section>
       ) : null}
 
-      {/* 4. More stories band */}
+      {/* 4. In depth: features, analysis and explainers not shown above */}
+      <InDepth articles={inDepth} />
+
+      {/* 5. More stories band */}
       <MoreStories articles={more} />
     </>
   );
