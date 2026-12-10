@@ -1,0 +1,58 @@
+slug: euro-ai
+name: Euro AI (sample)
+name_ar: يورو إيه آي (نموذج)
+kind: subsidiary
+status: active
+tagline: "Sample company profile: an applied-AI studio in the publisher's group, shown here to demonstrate the directory."
+tagline_ar: "ملف شركة نموذجي: استوديو للذكاء الاصطناعي التطبيقي ضمن مجموعة الناشر، يُعرض هنا لتوضيح شكل الدليل."
+industry: Artificial intelligence (sample)
+specialization: Sample content; illustrative applied-AI assistants for small businesses
+headquarters: Doha, Qatar (sample)
+is_affiliated: true
+is_featured: true
+sort_order: 60
+logo: { src: /images/companies/euro-ai/logo.svg, alt: Euro AI sample logo, credit: Washington Today, license: Sample artwork }
+links: []
+overview: |
+  This is a sample company profile. Euro AI is a fictional applied-AI studio invented by
+  the editorial team so that the companies directory, the owned-company disclosure and the
+  reviews section can be seen with content in them before real profiles arrive. Nothing on
+  this page describes a real company, product, customer or result, and every figure quoted
+  in the sample articles linked to it is a round, illustrative number.
+
+  In the fiction, Euro AI sits inside the publisher's group and builds small, narrowly
+  scoped assistants for clinics and trading companies in the Gulf: a front-desk assistant
+  that drafts appointment reminders in Arabic and English, a document reader that turns
+  supplier invoices into structured rows, and an evaluation toolkit the studio uses before
+  it ships any model. The profile exists to show how such a company would be presented:
+  with its relationship to the publisher stated, its claims kept to what it can document,
+  and an empty "verified achievements" section until an editor has seen evidence.
+
+  Every item that mentions Euro AI carries the kicker "Sample", the tag "sample-content" and
+  a review note asking that it be replaced before launch. If you are reading this on a
+  live site, the sample content was published by mistake, and we would like to hear about it.
+overview_ar: |
+  هذا ملف شركة نموذجي. «يورو إيه آي» استوديو خيالي للذكاء الاصطناعي التطبيقي ابتكره فريق
+  التحرير حتى يمكن رؤية دليل الشركات، وإفصاح الشركات المملوكة، وقسم المراجعات بمحتوى فيها
+  قبل وصول الملفات الحقيقية. لا شيء في هذه الصفحة يصف شركة أو منتجاً أو عميلاً أو نتيجة
+  حقيقية، وكل رقم يُذكر في المقالات النموذجية المرتبطة بها رقم تقريبي توضيحي.
+
+  في هذه القصة الخيالية، تنتمي «يورو إيه آي» إلى مجموعة الناشر، وتبني مساعدات صغيرة محدودة
+  النطاق للعيادات والشركات التجارية في الخليج: مساعد للاستقبال يصوغ تذكيرات المواعيد
+  بالعربية والإنجليزية، وقارئ مستندات يحوّل فواتير الموردين إلى صفوف منظمة، وأدوات تقييم
+  يستخدمها الاستوديو قبل إطلاق أي نموذج. يوجد هذا الملف ليُظهر كيف ستُعرض شركة من هذا
+  النوع: بعلاقتها بالناشر معلَنة، وادعاءاتها مقتصرة على ما يمكن توثيقه، وقسم «الإنجازات
+  الموثَّقة» خالياً حتى يرى المحرر دليلاً.
+
+  يحمل كل عنصر يذكر «يورو إيه آي» الوسم «نموذج» والعلامة «sample-content» وملاحظة مراجعة
+  تطلب استبداله قبل الإطلاق. إن كنتم تقرؤون هذا على موقع منشور، فقد نُشر المحتوى النموذجي
+  عن طريق الخطأ، ونرجو إبلاغنا.
+achievements: []
+updates:
+  - { title: "Sample: demonstration front-desk assistant shown to the editorial team", title_ar: "نموذج: عرض مساعد الاستقبال التوضيحي على فريق التحرير", kind: milestone, occurred_on: 2026-12-11 }
+  - { title: "Sample: evaluation toolkit described in a sample explainer", title_ar: "نموذج: وصف أدوات التقييم في شرح نموذجي", kind: update, occurred_on: 2026-12-14 }
+  - { title: "Sample: illustrative 2027 roadmap published as sample content", title_ar: "نموذج: نشر خارطة طريق توضيحية لعام 2027 كمحتوى نموذجي", kind: milestone, occurred_on: 2026-12-19 }
+gallery: []
+review_notes: |
+  SAMPLE CONTENT for demonstration only; replace before launch.
+  Euro AI is fictional. Delete this profile, its logo and every article tagged sample-content before the site goes live.

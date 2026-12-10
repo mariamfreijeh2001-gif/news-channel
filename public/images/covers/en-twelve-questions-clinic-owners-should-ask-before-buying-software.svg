@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1067" viewBox="0 0 1600 1067" direction="ltr">
+  <rect width="1600" height="1067" fill="#f7f5f0"/>
+  <line x1="840" y1="0" x2="840" y2="1067" stroke="#d9d5ce" stroke-width="1"/><line x1="807" y1="0" x2="807" y2="1067" stroke="#d9d5ce" stroke-width="1"/><line x1="765" y1="0" x2="765" y2="1067" stroke="#d9d5ce" stroke-width="1"/><line x1="332" y1="0" x2="332" y2="1067" stroke="#d9d5ce" stroke-width="1"/>
+  <line x1="120" y1="302" x2="1480" y2="302" stroke="#121212" stroke-width="2"/>
+  <rect x="1294" y="187" width="91" height="91" fill="#8a1538"/>
+  <rect x="64" y="0" width="14" height="1067" fill="#8a1538"/>
+  <text x="120" y="150" font-family="'Instrument Sans', 'Helvetica Neue', Arial, sans-serif" font-size="32" letter-spacing="3" fill="#8a1538" text-anchor="start">BUYING GUIDE</text>
+  <text x="120" y="702" font-family="'Newsreader', 'Iowan Old Style', Georgia, serif" font-size="420" font-weight="500" fill="#121212" text-anchor="start">T</text>
+  <text x="120" y="957" font-family="'Instrument Sans', 'Helvetica Neue', Arial, sans-serif" font-size="30" fill="#6b6760" text-anchor="start">Healthcare Technology</text>
+  <text x="1480" y="957" font-family="'Newsreader', 'Iowan Old Style', Georgia, serif" font-size="40" font-weight="600" fill="#121212" text-anchor="end">Washington Today</text>
+</svg>

@@ -1,0 +1,30 @@
+slug: engaz-energy
+name: Engaz for Oil & Gas
+name_ar: إنجاز للنفط والغاز
+kind: project
+status: active
+parent: petic-holding
+tagline: An integrated energy and industrial services contractor in the GCC, established in 1991.
+tagline_ar: مقاول متكامل لخدمات الطاقة والصناعة في دول الخليج، تأسس عام 1991.
+industry: Energy, oil & gas
+specialization: Seven service lines for oil, gas and industrial clients; subcontractor network
+headquarters: Al-Nasr Tower (A), West Bay, Doha, Qatar
+founded_year: 1991
+website_url: https://www.engazenergy.com
+is_affiliated: true
+is_featured: false
+sort_order: 70
+logo: { src: /images/companies/engaz-energy/logo.svg, alt: Engaz Energy logo, credit: Engaz for Oil & Gas, license: Company asset }
+cover: { src: /images/companies/engaz-energy/hero.jpg, alt: Industrial energy facility photograph from the Engaz Energy website, caption: From the Engaz Energy website., credit: Engaz for Oil & Gas, license: Company asset }
+links:
+  - { platform: website, url: https://www.engazenergy.com, is_verified: true }
+overview: |
+  Engaz for Oil & Gas presents itself as an integrated energy and industrial services
+  contractor serving the GCC, established in 1991, with seven service lines and a
+  bilingual English and Arabic web presence. It is listed as a group company of PETIC Holding.
+overview_ar: |
+  تقدّم إنجاز للنفط والغاز نفسها مقاولاً متكاملاً لخدمات الطاقة والصناعة يخدم دول الخليج،
+  تأسست عام 1991، بسبعة خطوط خدمات وحضور إلكتروني بالعربية والإنجليزية. وهي مدرجة ضمن شركات مجموعة بيتيك القابضة.
+achievements: []
+updates: []
+gallery: []

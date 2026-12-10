@@ -1,0 +1,17 @@
+# Profile limited to what the owner has confirmed. The title, bio and photo need
+# the person's approval before publication.
+slug: mariam-freijeh
+name: Mariam Freijeh
+name_ar: مريم فريجة
+title: Publisher's representative, PETIC Holding
+title_ar: ممثلة الناشر، بيتيك القابضة
+bio: >
+  Writes for Washington Today on behalf of its publisher, PETIC Holding, about building
+  software for healthcare and business in the Gulf. (Title and bio pending the author's approval.)
+bio_ar: >
+  تكتب في «واشنطن توداي» باسم ناشرها بيتيك القابضة عن بناء البرمجيات للرعاية الصحية
+  والأعمال في الخليج. (المسمّى والسيرة بانتظار موافقة الكاتبة.)
+is_staff: false
+is_public: true
+sort_order: 10
+links: []

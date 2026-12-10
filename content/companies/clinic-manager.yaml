@@ -1,0 +1,57 @@
+slug: clinic-manager
+name: Clinic Manager
+name_ar: Clinic Manager
+kind: product
+status: in_development
+tagline: An outpatient clinic EMR built for Qatar, from the front desk to the receipt.
+tagline_ar: سجل طبي إلكتروني لعيادات العيادات الخارجية مصمَّم لقطر، من الاستقبال حتى الإيصال.
+industry: Healthcare technology
+specialization: Electronic medical records, scheduling and queueing, clinical care, diagnostics, billing and insurance for outpatient clinics
+headquarters: Doha, Qatar
+website_url: ''
+is_affiliated: true
+is_featured: true
+sort_order: 30
+logo: { src: /images/companies/clinic-manager/logomark.svg, alt: Clinic Manager logomark, credit: Clinic Manager, license: Company asset }
+cover: { src: /images/companies/clinic-manager/hero-home.webp, alt: The Clinic Manager home board for a clinic's front desk, caption: The home board as presented on the product website., credit: Clinic Manager, license: Company asset }
+links: []
+overview: |
+  Clinic Manager is an electronic medical record and clinic operating system for outpatient
+  clinics, built first for one private clinic in Qatar and now being prepared as a
+  multi-clinic product. It brings appointments, patient records, walk-in queues, nurse
+  triage, consultations, prescriptions with safety checks, laboratory and imaging worklists,
+  a mental-health programme built on the Collaborative Care Model, and billing with
+  insurance co-pay splits into one system.
+
+  Qatar is not decoration. The system runs on Asia/Qatar time, bills in riyals, treats
+  Friday as part of the weekend, and prints every invoice and receipt in Arabic as the
+  Consumer Protection Law (Law No. 8 of 2008) requires. Access is enforced by the database:
+  doctors see only their own patients, and every change is audited.
+
+  By late 2026 the codebase held 167 tables with row-level security on all but one,
+  roughly 500 migrations and more than 2,600 unit tests. The first organisation on the
+  platform is a demonstration clinic with synthetic data; a control plane for provisioning
+  further clinics exists in code but had not been deployed at the time of writing.
+overview_ar: |
+  Clinic Manager سجل طبي إلكتروني ونظام تشغيل للعيادات الخارجية، بُني أولاً لعيادة خاصة
+  واحدة في قطر ويُجهَّز الآن ليكون منتجاً متعدد العيادات. يجمع المواعيد وسجلات المرضى
+  وطوابير الحضور المباشر وفرز التمريض والاستشارات والوصفات مع فحوص السلامة وقوائم عمل
+  المختبر والأشعة وبرنامجاً للصحة النفسية مبنياً على نموذج الرعاية التعاونية والفوترة
+  مع تقسيم التأمين في نظام واحد.
+
+  قطر ليست زينةً هنا: يعمل النظام بتوقيت قطر، ويفوتر بالريال، ويعتبر الجمعة جزءاً من
+  عطلة الأسبوع، ويطبع كل فاتورة وإيصال بالعربية كما يقتضي قانون حماية المستهلك رقم 8
+  لسنة 2008. قاعدة البيانات هي التي تفرض الصلاحيات: لا يرى الطبيب إلا مرضاه، ويُدقَّق كل تغيير.
+achievements: []
+updates:
+  - { title: Pricing approved for the product website, kind: milestone, occurred_on: 2026-10-14 }
+  - { title: Commercial roadmap published (phases A to E), kind: milestone, occurred_on: 2026-10-12 }
+  - { title: Mental-health programme redesign plan, kind: milestone, occurred_on: 2026-07-10 }
+gallery:
+  - { src: /images/companies/clinic-manager/feature-frontdesk.webp, alt: Clinic Manager front desk screen, caption: The front desk view (product website image)., credit: Clinic Manager, license: Company asset }
+  - { src: /images/companies/clinic-manager/feature-doctors.webp, alt: Clinic Manager doctor's consultation screen, caption: The consultation view (product website image)., credit: Clinic Manager, license: Company asset }
+  - { src: /images/companies/clinic-manager/feature-billing.webp, alt: Clinic Manager billing screen, caption: Billing with insurance co-pay (product website image)., credit: Clinic Manager, license: Company asset }
+  - { src: /images/companies/clinic-manager/feature-lab.webp, alt: Clinic Manager laboratory worklist, caption: The laboratory worklist (product website image)., credit: Clinic Manager, license: Company asset }
+review_notes: |
+  Product name and domain are open items in the repo roadmap. The owning legal entity is not stated in the repository; confirm.
+  Pricing (QAR 490/990/1,790 per month) is owner-approved for the product site; confirm before quoting in editorial.

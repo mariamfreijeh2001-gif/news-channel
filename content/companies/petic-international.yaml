@@ -1,0 +1,32 @@
+slug: petic-international
+name: PETIC International
+name_ar: بيتيك إنترناشونال
+kind: project
+status: active
+parent: petic-holding
+tagline: Qatari engineering, construction and oil and gas products and services group active in the Gulf and East Africa since 2002.
+tagline_ar: مجموعة قطرية للهندسة والإنشاءات ومنتجات وخدمات النفط والغاز، تعمل في الخليج وشرق أفريقيا منذ 2002.
+industry: Energy, oil & gas, construction
+specialization: Oil and gas products and services, civil works, roads and agriculture projects
+headquarters: Doha, Qatar
+founded_year: 2002
+website_url: https://petic-global.com
+is_affiliated: true
+is_featured: false
+sort_order: 60
+logo: { src: /images/companies/petic-international/logo.svg, alt: PETIC International logo, credit: PETIC International, license: Company asset }
+cover: { src: /images/companies/petic-international/drilling-rig-offshore.jpg, alt: An offshore drilling rig at sea, caption: Offshore operations photograph from the PETIC International website., credit: PETIC International, license: Company asset }
+links:
+  - { platform: website, url: https://petic-global.com, is_verified: true }
+overview: |
+  PETIC International describes itself as operating "since 2002" in oil and gas products
+  and services, civil works, roads and agriculture across the Gulf States and East Africa,
+  with a Tanzanian subsidiary (East Trading & Manufacturing Company Ltd) and registrations
+  in Rwanda and Uganda. Its website cites more than 77 delivered projects.
+overview_ar: |
+  تصف بيتيك إنترناشونال نفسها بأنها تعمل "منذ 2002" في منتجات وخدمات النفط والغاز والأعمال
+  المدنية والطرق والزراعة في دول الخليج وشرق أفريقيا، مع شركة تابعة في تنزانيا وتسجيلات في رواندا وأوغندا.
+achievements: []
+updates: []
+gallery: []
+review_notes: Project counts (77+ vs 100+) differ between its own site and the holding site.

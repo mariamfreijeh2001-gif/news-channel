@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="96" viewBox="0 0 640 96" role="img" aria-label="Washington Today">
+  <title>Washington Today</title>
+  <rect x="0" y="12" width="8" height="72" fill="#8a1538"/>
+  <text x="26" y="66" font-family="Newsreader, 'Times New Roman', Georgia, serif" font-size="60" font-weight="600" letter-spacing="-1.5" fill="#121212">Washington Today</text>
+</svg>

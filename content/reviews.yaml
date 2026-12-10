@@ -1,0 +1,54 @@
+# Reviews, testimonials and letters seeded at build time.
+# Every entry needs consent_on_file: true or it is skipped by scripts/build-seed.ts.
+# The entries below are SAMPLE CONTENT for demonstration only; replace before launch.
+- kind: testimonial
+  locale: en
+  company: euro-ai
+  headline: "Sample testimonial: a fictional front desk tries a demonstration assistant"
+  body: >-
+    This is a sample testimonial written for demonstration and does not describe a real customer or a real result.
+    In the fiction, our clinic trialled the Euro AI (sample) front-desk assistant for one month and it drafted
+    appointment reminders in Arabic and English that our receptionists only had to check and send. We would
+    want any real testimonial here to be verified by an editor before it appears.
+  rating: 5
+  author_name: Sample clinic manager (fictional)
+  author_title: Practice manager (fictional role)
+  author_organization: Sample Clinic (fictional)
+  is_verified: true
+  published_at: 2026-12-12T09:00:00+03:00
+  is_featured: true
+  consent_on_file: true
+- kind: testimonial
+  locale: en
+  company: euro-ai
+  headline: "Sample testimonial: a fictional clinic on the invoice reader"
+  body: >-
+    This is a sample testimonial for demonstration only; the clinic, the manager and the figures are invented.
+    In the fiction, the Euro AI (sample) document reader turned about 100 supplier invoices a month into rows our
+    accountant could check in an afternoon rather than a week. The point of this entry is to show how a verified
+    testimonial is laid out, not to make a claim about any product.
+  rating: 5
+  author_name: Sample clinic manager (fictional)
+  author_title: Operations lead (fictional role)
+  author_organization: Sample Clinic (fictional)
+  is_verified: true
+  published_at: 2026-12-16T09:00:00+03:00
+  is_featured: true
+  consent_on_file: true
+- kind: testimonial
+  locale: ar
+  company: euro-ai
+  headline: "شهادة نموذجية: عيادة خيالية تجرّب مساعد الاستقبال التوضيحي"
+  body: >-
+    هذه شهادة نموذجية كُتبت لغرض العرض التوضيحي فقط، ولا تصف عميلاً حقيقياً أو نتيجة حقيقية.
+    في هذه القصة الخيالية، جرّبت عيادتنا مساعد الاستقبال من «يورو إيه آي (نموذج)» شهراً واحداً،
+    فصاغ تذكيرات المواعيد بالعربية والإنجليزية ولم يبقَ على موظفي الاستقبال إلا مراجعتها وإرسالها.
+    أي شهادة حقيقية تُنشر هنا يجب أن يتحقق منها محرر قبل ظهورها.
+  rating: 5
+  author_name: مدير عيادة نموذجي (شخصية خيالية)
+  author_title: مدير العيادة (دور خيالي)
+  author_organization: العيادة النموذجية (خيالية)
+  is_verified: true
+  published_at: 2026-12-18T09:00:00+03:00
+  is_featured: true
+  consent_on_file: true

@@ -1,0 +1,16 @@
+slug: editorial-desk
+name: Washington Today Editorial Desk
+name_ar: هيئة تحرير واشنطن توداي
+title: Staff
+title_ar: فريق التحرير
+bio: >
+  Reported and edited by the Washington Today staff. Stories carrying this byline
+  were researched by the editorial desk and reviewed under our editorial standards;
+  named bylines are added when an individual reporter leads a story.
+bio_ar: >
+  أعدّها وحرّرها فريق واشنطن توداي. المواد التي تحمل هذا الاسم بحثتها هيئة التحرير
+  وروجعت وفق معاييرنا التحريرية، وتُضاف الأسماء الفردية عندما يقود الموضوع صحافي بعينه.
+is_staff: true
+is_public: true
+sort_order: 1
+links: []

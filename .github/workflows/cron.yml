@@ -1,0 +1,42 @@
+# Runs the site's scheduled jobs. They used to be Vercel crons, but the Vercel
+# Hobby plan allows a cron only once a day, so GitHub calls the same routes.
+# Needs two repository secrets (Settings > Secrets and variables > Actions):
+#   SITE_URL     the live site, e.g. https://washingtontoday.net (no trailing slash)
+#   CRON_SECRET  the same value as CRON_SECRET in Vercel's environment variables
+# GitHub may start scheduled runs a few minutes late at busy times.
+#
+# The schedule is switched OFF (owner's request, 10 December 2026): the workflow
+# only runs when started by hand from the Actions tab. To turn the timer back
+# on, uncomment the two schedule lines below and add the two secrets above.
+name: Scheduled jobs
+
+on:
+  # schedule:
+  #   - cron: '*/5 * * * *'
+  workflow_dispatch:
+
+concurrency:
+  group: scheduled-jobs
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Publish scheduled articles
+        run: |
+          curl --fail-with-body -sS -m 60 \
+            -H "Authorization: Bearer ${{ secrets.CRON_SECRET }}" \
+            "${{ secrets.SITE_URL }}/api/cron/publish"
+
+      - name: Send due newsletter issues (every 15 minutes)
+        run: |
+          minute=$(date -u +%M)
+          if [ "${{ github.event_name }}" = "schedule" ] && [ $((10#$minute % 15)) -ge 5 ]; then
+            echo "Not a 15-minute slot; skipping."
+            exit 0
+          fi
+          curl --fail-with-body -sS -m 60 \
+            -H "Authorization: Bearer ${{ secrets.CRON_SECRET }}" \
+            "${{ secrets.SITE_URL }}/api/cron/digest"

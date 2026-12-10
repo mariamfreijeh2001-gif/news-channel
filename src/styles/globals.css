@@ -1,0 +1,349 @@
+@import 'tailwindcss';
+
+/* ---------------------------------------------------------------------------
+   Washington Today design tokens
+   A newspaper-inspired system: ink on paper, one maroon accent, hairline
+   rules instead of cards, a serif for editorial voice and a grotesque for
+   wayfinding. Arabic swaps the families and enlarges the text slightly.
+--------------------------------------------------------------------------- */
+@theme {
+  --color-paper: #f7f5f0;
+  --color-paper-deep: #efece4;
+  --color-surface: #ffffff;
+  --color-ink: #121212;
+  --color-ink-soft: #3a3a3a;
+  --color-muted: #6b6760;
+  --color-rule: #d9d5ce;
+  --color-rule-strong: #b9b3a8;
+  --color-accent: #8a1538;
+  --color-accent-deep: #6a0f2b;
+  --color-accent-soft: #f3e4e9;
+  --color-data: #1f4e79;
+  --color-success: #1f6b45;
+  --color-warning: #8a5a00;
+  --color-danger: #a1261f;
+
+  --font-serif: 'Newsreader Variable', 'Iowan Old Style', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Instrument Sans Variable', 'Helvetica Neue', Arial, system-ui, sans-serif;
+  --font-arabic: 'Noto Naskh Arabic Variable', 'Noto Naskh Arabic', 'Amiri', serif;
+  --font-arabic-sans: 'Noto Kufi Arabic Variable', 'Noto Kufi Arabic', 'Tajawal', sans-serif;
+  --font-mono: ui-monospace, 'SFMono-Regular', Menlo, monospace;
+
+  --text-kicker: 0.75rem;
+  --text-kicker--line-height: 1.2;
+  --text-kicker--letter-spacing: 0.08em;
+  --text-meta: 0.8125rem;
+  --text-meta--line-height: 1.4;
+  --text-body: 1.0625rem;
+  --text-body--line-height: 1.6;
+  --text-dek: 1.25rem;
+  --text-dek--line-height: 1.45;
+  --text-card: 1.375rem;
+  --text-card--line-height: 1.2;
+  --text-lead: 2rem;
+  --text-lead--line-height: 1.1;
+  --text-headline: 2.75rem;
+  --text-headline--line-height: 1.05;
+  --text-display: 3.75rem;
+  --text-display--line-height: 1;
+
+  --breakpoint-xs: 30rem;
+  --container-site: 80rem; /* 1280px */
+  --container-measure: 42rem; /* ~680px body column */
+}
+
+@layer base {
+  :root {
+    color-scheme: light;
+  }
+  html {
+    background: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+    font-feature-settings: 'kern', 'liga';
+    scroll-behavior: smooth;
+  }
+  body {
+    min-height: 100dvh;
+  }
+  ::selection {
+    background: var(--color-accent-soft);
+  }
+  a {
+    text-underline-offset: 0.14em;
+    text-decoration-thickness: 1px;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 2px;
+  }
+  h1, h2, h3, h4 {
+    text-wrap: balance;
+  }
+  img {
+    display: block;
+  }
+
+  /* Arabic edition: swap families and scale up slightly for Naskh legibility. */
+  html[dir='rtl'] {
+    font-family: var(--font-arabic-sans);
+  }
+  html[dir='rtl'] .font-serif,
+  html[dir='rtl'] .prose {
+    font-family: var(--font-arabic);
+  }
+  html[dir='rtl'] .prose {
+    font-size: 1.1875rem;
+    line-height: 1.9;
+  }
+  html[dir='rtl'] .tracking-kicker {
+    letter-spacing: 0;
+  }
+}
+
+@utility font-serif {
+  font-family: var(--font-serif);
+}
+@utility font-sans {
+  font-family: var(--font-sans);
+}
+@utility tracking-kicker {
+  letter-spacing: 0.08em;
+}
+@utility container-site {
+  margin-inline: auto;
+  width: 100%;
+  max-width: var(--container-site);
+  padding-inline: 1.25rem;
+  @media (width >= 48rem) {
+    padding-inline: 2rem;
+  }
+}
+@utility rule-top {
+  border-top: 1px solid var(--color-rule);
+}
+@utility rule-bottom {
+  border-bottom: 1px solid var(--color-rule);
+}
+@utility rule-strong {
+  border-top: 2px solid var(--color-ink);
+}
+@utility headline-link {
+  color: inherit;
+  text-decoration: none;
+  &:hover {
+    color: var(--color-accent);
+  }
+}
+@utility hairline-x {
+  background-image: linear-gradient(var(--color-rule), var(--color-rule));
+  background-size: 1px 100%;
+  background-repeat: no-repeat;
+  background-position: right top;
+}
+
+/* ---------------------------------------------------------------------------
+   Article body typography
+--------------------------------------------------------------------------- */
+@layer components {
+  .prose {
+    font-family: var(--font-serif);
+    font-size: var(--text-body);
+    line-height: 1.65;
+    color: var(--color-ink);
+    max-width: var(--container-measure);
+  }
+  .prose > * + * {
+    margin-top: 1.25em;
+  }
+  .prose p {
+    text-wrap: pretty;
+  }
+  .prose > p:first-of-type::first-letter {
+    font-size: 3.4em;
+    float: inline-start;
+    line-height: 0.85;
+    padding-inline-end: 0.08em;
+    padding-top: 0.05em;
+    font-weight: 500;
+    color: var(--color-accent);
+  }
+  html[dir='rtl'] .prose > p:first-of-type::first-letter {
+    font-size: 1em;
+    float: none;
+    padding: 0;
+    color: inherit;
+    font-weight: inherit;
+  }
+  .prose h2 {
+    font-family: var(--font-sans);
+    font-weight: 600;
+    font-size: 1.375rem;
+    line-height: 1.25;
+    margin-top: 2.25em;
+    letter-spacing: -0.01em;
+  }
+  html[dir='rtl'] .prose h2 {
+    font-family: var(--font-arabic-sans);
+  }
+  .prose h3 {
+    font-family: var(--font-sans);
+    font-weight: 600;
+    font-size: 1.125rem;
+    margin-top: 1.75em;
+  }
+  html[dir='rtl'] .prose h3 {
+    font-family: var(--font-arabic-sans);
+  }
+  .prose a {
+    color: var(--color-ink);
+    text-decoration: underline;
+    text-decoration-color: var(--color-accent);
+    text-decoration-thickness: 1px;
+  }
+  .prose a:hover {
+    color: var(--color-accent);
+  }
+  .prose blockquote {
+    margin-block: 2em;
+    padding-inline-start: 1.25rem;
+    border-inline-start: 3px solid var(--color-accent);
+    font-size: 1.375rem;
+    line-height: 1.35;
+    font-style: italic;
+    color: var(--color-ink-soft);
+  }
+  .prose blockquote p + p {
+    margin-top: 0.75em;
+  }
+  .prose ul, .prose ol {
+    padding-inline-start: 1.5rem;
+  }
+  .prose ul {
+    list-style: disc;
+  }
+  .prose ol {
+    list-style: decimal;
+  }
+  .prose li + li {
+    margin-top: 0.4em;
+  }
+  .prose strong {
+    font-weight: 600;
+  }
+  .prose hr {
+    border: 0;
+    border-top: 1px solid var(--color-rule);
+    margin-block: 2.5em;
+  }
+  .prose figure {
+    margin-block: 2em;
+    max-width: none;
+  }
+  .prose figure img {
+    width: 100%;
+    height: auto;
+  }
+  .prose figcaption {
+    font-family: var(--font-sans);
+    font-size: var(--text-meta);
+    color: var(--color-muted);
+    margin-top: 0.6rem;
+    line-height: 1.45;
+  }
+  .prose table {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: var(--font-sans);
+    font-size: 0.9375rem;
+    margin-block: 2em;
+  }
+  .prose th, .prose td {
+    text-align: start;
+    padding: 0.6rem 0.75rem;
+    border-bottom: 1px solid var(--color-rule);
+    vertical-align: top;
+  }
+  .prose th {
+    font-weight: 600;
+    border-bottom: 2px solid var(--color-ink);
+    font-size: 0.8125rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+  }
+  .prose code {
+    font-family: var(--font-mono);
+    font-size: 0.875em;
+    background: var(--color-paper-deep);
+    padding: 0.1em 0.35em;
+  }
+  .prose pre {
+    background: var(--color-ink);
+    color: var(--color-paper);
+    padding: 1.25rem;
+    overflow-x: auto;
+    font-size: 0.875rem;
+  }
+  .prose pre code {
+    background: none;
+    padding: 0;
+    color: inherit;
+  }
+  .prose iframe {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border: 0;
+  }
+  .prose .pull-quote {
+    font-family: var(--font-serif);
+  }
+
+  /* Admin editor surface shares the body styles but at a UI size. */
+  .editor-content {
+    outline: none;
+    min-height: 24rem;
+  }
+  .editor-content p.is-editor-empty:first-child::before {
+    content: attr(data-placeholder);
+    color: var(--color-muted);
+    float: left;
+    pointer-events: none;
+    height: 0;
+  }
+
+  /* Reading progress bar */
+  .reading-progress {
+    position: fixed;
+    inset-inline: 0;
+    top: 0;
+    height: 2px;
+    background: var(--color-accent);
+    transform-origin: 0 50%;
+    z-index: 60;
+  }
+  html[dir='rtl'] .reading-progress {
+    transform-origin: 100% 50%;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *, *::before, *::after {
+      transition-duration: 0.001ms !important;
+      animation-duration: 0.001ms !important;
+    }
+  }
+
+  @media print {
+    header, footer, nav, .no-print {
+      display: none !important;
+    }
+    .prose {
+      max-width: none;
+      font-size: 11pt;
+    }
+  }
+}

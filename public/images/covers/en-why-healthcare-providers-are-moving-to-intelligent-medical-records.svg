@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1067" viewBox="0 0 1600 1067" direction="ltr">
+  <rect width="1600" height="1067" fill="#f7f5f0"/>
+  <line x1="1009" y1="0" x2="1009" y2="1067" stroke="#d9d5ce" stroke-width="1"/><line x1="1221" y1="0" x2="1221" y2="1067" stroke="#d9d5ce" stroke-width="1"/><line x1="934" y1="0" x2="934" y2="1067" stroke="#d9d5ce" stroke-width="1"/><line x1="398" y1="0" x2="398" y2="1067" stroke="#d9d5ce" stroke-width="1"/><line x1="722" y1="0" x2="722" y2="1067" stroke="#d9d5ce" stroke-width="1"/><line x1="788" y1="0" x2="788" y2="1067" stroke="#d9d5ce" stroke-width="1"/><line x1="534" y1="0" x2="534" y2="1067" stroke="#d9d5ce" stroke-width="1"/>
+  <line x1="120" y1="320" x2="1480" y2="320" stroke="#121212" stroke-width="2"/>
+  <rect x="1296" y="232" width="64" height="64" fill="#8a1538"/>
+  <rect x="64" y="0" width="14" height="1067" fill="#8a1538"/>
+  <text x="120" y="150" font-family="'Instrument Sans', 'Helvetica Neue', Arial, sans-serif" font-size="32" letter-spacing="3" fill="#8a1538" text-anchor="start">ANALYSIS</text>
+  <text x="120" y="720" font-family="'Newsreader', 'Iowan Old Style', Georgia, serif" font-size="420" font-weight="500" fill="#121212" text-anchor="start">W</text>
+  <text x="120" y="957" font-family="'Instrument Sans', 'Helvetica Neue', Arial, sans-serif" font-size="30" fill="#6b6760" text-anchor="start">Healthcare Technology</text>
+  <text x="1480" y="957" font-family="'Newsreader', 'Iowan Old Style', Georgia, serif" font-size="40" font-weight="600" fill="#121212" text-anchor="end">Washington Today</text>
+</svg>

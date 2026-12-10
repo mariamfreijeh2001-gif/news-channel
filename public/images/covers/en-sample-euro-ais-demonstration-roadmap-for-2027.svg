@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1067" viewBox="0 0 1600 1067" direction="ltr">
+  <rect width="1600" height="1067" fill="#f7f5f0"/>
+  <line x1="1216" y1="0" x2="1216" y2="1067" stroke="#d9d5ce" stroke-width="1"/><line x1="299" y1="0" x2="299" y2="1067" stroke="#d9d5ce" stroke-width="1"/><line x1="459" y1="0" x2="459" y2="1067" stroke="#d9d5ce" stroke-width="1"/><line x1="1014" y1="0" x2="1014" y2="1067" stroke="#d9d5ce" stroke-width="1"/><line x1="1104" y1="0" x2="1104" y2="1067" stroke="#d9d5ce" stroke-width="1"/><line x1="727" y1="0" x2="727" y2="1067" stroke="#d9d5ce" stroke-width="1"/><line x1="1400" y1="0" x2="1400" y2="1067" stroke="#d9d5ce" stroke-width="1"/>
+  <line x1="120" y1="263" x2="1480" y2="263" stroke="#121212" stroke-width="2"/>
+  <rect x="879" y="176" width="63" height="63" fill="#8a1538"/>
+  <rect x="64" y="0" width="14" height="1067" fill="#8a1538"/>
+  <text x="120" y="150" font-family="'Instrument Sans', 'Helvetica Neue', Arial, sans-serif" font-size="32" letter-spacing="3" fill="#8a1538" text-anchor="start">SAMPLE</text>
+  <text x="120" y="663" font-family="'Newsreader', 'Iowan Old Style', Georgia, serif" font-size="420" font-weight="500" fill="#121212" text-anchor="start">S</text>
+  <text x="120" y="957" font-family="'Instrument Sans', 'Helvetica Neue', Arial, sans-serif" font-size="30" fill="#6b6760" text-anchor="start">Company News</text>
+  <text x="1480" y="957" font-family="'Newsreader', 'Iowan Old Style', Georgia, serif" font-size="40" font-weight="600" fill="#121212" text-anchor="end">Washington Today</text>
+</svg>

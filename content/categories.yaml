@@ -1,0 +1,67 @@
+- slug: technology
+  name: Technology
+  name_ar: التكنولوجيا
+  description: Software, platforms and the engineering decisions behind them.
+  description_ar: البرمجيات والمنصات والقرارات الهندسية التي تقف خلفها.
+  sort_order: 10
+- slug: artificial-intelligence
+  name: Artificial Intelligence
+  name_ar: الذكاء الاصطناعي
+  description: Applied AI, from clinical decision support to business automation, examined with scepticism and evidence.
+  description_ar: الذكاء الاصطناعي التطبيقي، من دعم القرار السريري إلى أتمتة الأعمال، بنظرة نقدية قائمة على الأدلة.
+  sort_order: 20
+- slug: business
+  name: Business
+  name_ar: الأعمال
+  description: Strategy, operations and the economics of running companies in a digital decade.
+  description_ar: الاستراتيجية والعمليات واقتصاديات إدارة الشركات في عقد رقمي.
+  sort_order: 30
+- slug: startups
+  name: Startups
+  name_ar: الشركات الناشئة
+  description: Founders, funding and the practical realities of building companies from Doha, Beirut and beyond.
+  description_ar: المؤسسون والتمويل وواقع بناء الشركات من الدوحة وبيروت وما بعدهما.
+  sort_order: 40
+- slug: healthcare-technology
+  name: Healthcare Technology
+  name_ar: تقنيات الرعاية الصحية
+  description: Electronic medical records, patient portals, dental practice software and the regulation that shapes them.
+  description_ar: السجلات الطبية الإلكترونية وبوابات المرضى وبرمجيات عيادات الأسنان والتنظيمات التي تشكّلها.
+  sort_order: 50
+- slug: innovation
+  name: Innovation
+  name_ar: الابتكار
+  description: Research, product thinking and the ideas that change how industries work.
+  description_ar: البحث والتفكير في المنتجات والأفكار التي تغيّر طريقة عمل الصناعات.
+  sort_order: 60
+- slug: digital-transformation
+  name: Digital Transformation
+  name_ar: التحول الرقمي
+  description: How organisations replace paper, spreadsheets and legacy systems, and what it costs them.
+  description_ar: كيف تستبدل المؤسسات الورق وجداول البيانات والأنظمة القديمة، وما الذي يكلفها ذلك.
+  sort_order: 70
+- slug: middle-east-gcc
+  name: Middle East & GCC
+  name_ar: الشرق الأوسط والخليج
+  description: Technology and business developments across Qatar, the Gulf and the wider region.
+  description_ar: تطورات التكنولوجيا والأعمال في قطر والخليج والمنطقة الأوسع.
+  sort_order: 80
+- slug: interviews
+  name: Interviews
+  name_ar: مقابلات
+  description: Conversations with founders, clinicians, engineers and operators.
+  description_ar: حوارات مع المؤسسين والأطباء والمهندسين والمشغّلين.
+  sort_order: 90
+- slug: opinion
+  name: Opinion
+  name_ar: رأي
+  description: Argued positions from our editors and contributors. Clearly labelled, always signed.
+  description_ar: مواقف محاجَجة من محررينا ومساهمينا، موسومة بوضوح وموقّعة دائماً.
+  sort_order: 100
+- slug: company-news
+  name: Company News
+  name_ar: أخبار الشركات
+  description: Announcements, product updates and milestones from the companies that own this publication. Always disclosed.
+  description_ar: إعلانات وتحديثات منتجات ومحطات من الشركات المالكة لهذه المنصة. مع الإفصاح دائماً.
+  sort_order: 110
+  show_on_home: false

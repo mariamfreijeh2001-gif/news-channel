@@ -1,0 +1,31 @@
+slug: lusail-corp
+name: Lusail Corp
+name_ar: لوسيل كورب
+kind: project
+status: in_development
+tagline: A diversified corporate group in the State of Qatar spanning trading, food, logistics, energy supply, IT and consumer businesses.
+tagline_ar: مجموعة شركات متنوعة في دولة قطر تشمل التجارة والأغذية والخدمات اللوجستية وإمدادات الطاقة وتقنية المعلومات والأعمال الاستهلاكية.
+industry: Diversified group
+specialization: Seven service areas and 24 services across five companies, including TIBECO Group
+headquarters: West Bay, Doha, Qatar
+website_url: https://www.lusailcorp.com
+is_affiliated: true
+is_featured: false
+sort_order: 90
+logo: { src: /images/companies/lusail-corp/logo.svg, alt: Lusail Corp mark, credit: Lusail Corp, license: Company asset }
+links:
+  - { platform: website, url: https://www.lusailcorp.com, is_verified: false }
+overview: |
+  Lusail Corp describes itself as "a diversified corporate group based in the State of
+  Qatar" with five companies, including TIBECO Group, Lusail Commercial, ROMA Commercial,
+  Cavallo Laundry and Nero Café, across trading, food import and distribution, logistics,
+  energy supply, IT, investment and consumer services. Its corporate website is a digital
+  platform project in this publication's portfolio and was in pre-launch at the time of writing.
+overview_ar: |
+  تصف لوسيل كورب نفسها بأنها "مجموعة شركات متنوعة مقرّها دولة قطر" بخمس شركات، منها
+  مجموعة تيبيكو ولوسيل التجارية وروما التجارية ومغسلة كافالو ونيرو كافيه، في التجارة
+  واستيراد وتوزيع الأغذية والخدمات اللوجستية وإمدادات الطاقة وتقنية المعلومات والاستثمار والخدمات الاستهلاكية.
+achievements: []
+updates: []
+gallery: []
+review_notes: Relationship to PETIC Holding and to the publisher not stated. Website pre-launch with blocking items.

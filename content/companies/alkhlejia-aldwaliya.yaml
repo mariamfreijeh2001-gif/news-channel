@@ -1,0 +1,28 @@
+slug: alkhlejia-aldwaliya
+name: Al Khalejia Alduwaliya (AKD)
+name_ar: الخليجية الدولية
+kind: project
+status: active
+parent: petic-holding
+tagline: A Doha-based trader of coffee, wheat, rice and food commodities.
+tagline_ar: شركة تجارية مقرّها الدوحة تتعامل في القهوة والقمح والأرز والسلع الغذائية.
+industry: Food commodities trading
+specialization: Import and trading of coffee, grains and food commodities
+headquarters: Salwa Road, Doha, Qatar
+website_url: https://www.akd.qa
+is_affiliated: true
+is_featured: false
+sort_order: 80
+logo: { src: /images/companies/alkhlejia-aldwaliya/logo.png, alt: AKD logo, credit: Al Khalejia Alduwaliya, license: Company asset }
+links:
+  - { platform: website, url: https://www.akd.qa, is_verified: true }
+overview: |
+  Al Khalejia Alduwaliya (AKD; legal name Gulf International for Trade, Investment &
+  Commercial Representation) trades coffee, wheat, rice, grains and other food commodities
+  from Doha. It is listed as a group company of PETIC Holding.
+overview_ar: |
+  الخليجية الدولية (الاسم القانوني: الخليج الدولية للتجارة والاستثمار والتمثيل التجاري)
+  تتعامل في القهوة والقمح والأرز والحبوب والسلع الغذائية من الدوحة، وهي مدرجة ضمن شركات مجموعة بيتيك القابضة.
+achievements: []
+updates: []
+gallery: []

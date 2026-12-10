@@ -1,0 +1,27 @@
+slug: la-edel
+name: LA EDEL
+name_ar: لا إيدل
+kind: project
+status: demo
+tagline: A bilingual luxury fashion storefront and back office designed for Doha.
+tagline_ar: متجر أزياء فاخرة ثنائي اللغة مع نظام إدارة خلفي صُمّم للدوحة.
+industry: Fashion retail e-commerce
+specialization: Bilingual (Arabic/English) e-commerce storefront with an administrative console
+headquarters: Doha, Qatar
+website_url: ''
+is_affiliated: true
+is_featured: false
+sort_order: 110
+logo: { src: /images/companies/la-edel/monogram.svg, alt: LA EDEL monogram, credit: LA EDEL, license: Company asset }
+links: []
+overview: |
+  LA EDEL is a bilingual luxury fashion e-commerce platform designed for Doha: a storefront
+  in Arabic and English with a full administrative console. At the time of writing it was a
+  demonstration build with indexing switched off and test checkout only.
+overview_ar: |
+  لا إيدل منصة تجارة إلكترونية للأزياء الفاخرة ثنائية اللغة صُمّمت للدوحة: واجهة متجر
+  بالعربية والإنجليزية مع لوحة إدارة كاملة. وكانت عند الكتابة نسخةً تجريبية غير مفهرسة.
+achievements: []
+updates: []
+gallery: []
+review_notes: Demonstration build. Campaign imagery in the repo is AI-generated and labelled so; do not present as product photography.

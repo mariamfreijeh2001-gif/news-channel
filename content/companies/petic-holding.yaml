@@ -1,0 +1,40 @@
+slug: petic-holding
+name: PETIC Holding
+name_ar: بيتيك القابضة
+kind: project
+status: active
+tagline: A diversified business group based in Doha, operating across energy, manufacturing, food, automotive, technology, healthcare and jewellery.
+tagline_ar: مجموعة أعمال متنوعة مقرّها الدوحة تعمل في الطاقة والتصنيع والأغذية والسيارات والتكنولوجيا والرعاية الصحية والمجوهرات.
+industry: Diversified group
+specialization: Holding company with twelve operating companies across seven sectors
+headquarters: Office 1503, Al-Nasr Tower (A), West Bay, Doha, Qatar
+website_url: https://www.peticholding.com
+is_affiliated: true
+is_featured: true
+sort_order: 50
+logo: { src: /images/companies/petic-holding/logo.svg, alt: PETIC Holding logo, credit: PETIC Holding, license: Company asset }
+cover: { src: /images/companies/petic-holding/sectors-hero.webp, alt: Industrial facility photograph used on the PETIC Holding website, caption: From the PETIC Holding corporate website., credit: PETIC Holding, license: Company asset }
+links:
+  - { platform: website, url: https://www.peticholding.com, is_verified: true }
+overview: |
+  PETIC Holding presents itself as a diversified group of companies operating across
+  energy, construction, trading, technology, healthcare, automotive services and luxury
+  retail from Doha. Its website lists twelve group companies, among them Engaz for Oil &
+  Gas, PETIC International, Al Maha Group, Bab Al-Mshrq Trading, Alkhlejia Aldwaliya,
+  STOLAS Software Development & AI, NELTA for IT and Lee Pharma.
+
+  Washington Today's connection: PETIC Holding is the publisher of Washington Today.
+  Every story about the group or its companies carries the owned-company disclosure.
+overview_ar: |
+  تقدّم بيتيك القابضة نفسها مجموعةً متنوعة من الشركات تعمل في الطاقة والإنشاءات والتجارة
+  والتكنولوجيا والرعاية الصحية وخدمات السيارات وتجارة التجزئة الفاخرة من الدوحة. يذكر
+  موقعها اثنتي عشرة شركة، منها إنجاز للنفط والغاز، وبيتيك إنترناشونال، ومجموعة المها،
+  وباب المشرق للتجارة، والخليجية الدولية، وستولاس لتطوير البرمجيات والذكاء الاصطناعي، ونلتا لتقنية المعلومات، ولي فارما.
+
+  صلتها بـ«واشنطن توداي»: بيتيك القابضة هي ناشر «واشنطن توداي»، ويحمل كل مقال عن المجموعة أو شركاتها إفصاح الملكية.
+achievements: []
+updates: []
+gallery: []
+review_notes: |
+  PETIC Holding is the legal publishing entity of Washington Today (confirmed by the owner, 7 December 2026). Whether every company in its directory listing sits under PETIC Holding legally is still to be confirmed (see docs/OUTSTANDING.md A3).
+  All "N+ years/projects/clients" figures on the website are unsourced; none are repeated here.

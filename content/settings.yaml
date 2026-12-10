@@ -1,0 +1,60 @@
+# Site settings seeded into site_settings (editable in Admin → Settings).
+name: Washington Today
+nameAr: واشنطن توداي
+tagline: Technology, business and innovation, reported from Doha for the world.
+taglineAr: التكنولوجيا والأعمال والابتكار، من الدوحة إلى العالم.
+description: Washington Today is a technology and business publication covering artificial intelligence, healthcare technology, digital transformation and entrepreneurship across Qatar, the GCC and international markets.
+descriptionAr: واشنطن توداي منصة إعلامية متخصصة في التكنولوجيا والأعمال تغطي الذكاء الاصطناعي وتقنيات الرعاية الصحية والتحول الرقمي وريادة الأعمال في قطر ودول الخليج والأسواق العالمية.
+edition: Doha edition
+ownerName: PETIC Holding
+ownerNameAr: بيتيك القابضة
+contactEmail: hello@washingtontoday.net
+editorialEmail: editor@washingtontoday.net
+partnershipsEmail: partnerships@washingtontoday.net
+address: Doha, Qatar
+ownedDisclosure: This article concerns a company or product owned by the publisher of Washington Today. It was reported and edited under our editorial standards, and the connection is disclosed in line with our ownership policy.
+ownedDisclosureAr: يتناول هذا المقال شركة أو منتجاً مملوكاً لناشر واشنطن توداي. وقد أُعدّ وحُرّر وفق معاييرنا التحريرية، ويُفصح عن هذه العلاقة التزاماً بسياسة الملكية لدينا.
+newsletterName: The Briefing
+newsletterNameAr: الموجز
+newsletterCadence: Every Tuesday and Thursday
+foundedYear: 2026
+defaultOgImage: /images/brand/og-default.png
+logoUrl: /images/brand/wordmark.svg
+
+menus:
+  primary:
+    - { label: Technology, labelAr: التكنولوجيا, href: /technology }
+    - { label: AI, labelAr: الذكاء الاصطناعي, href: /artificial-intelligence }
+    - { label: Business, labelAr: الأعمال, href: /business }
+    - { label: Startups, labelAr: الشركات الناشئة, href: /startups }
+    - { label: Health Tech, labelAr: تقنيات الصحة, href: /healthcare-technology }
+    - { label: Innovation, labelAr: الابتكار, href: /innovation }
+    - { label: Digital Transformation, labelAr: التحول الرقمي, href: /digital-transformation }
+    - { label: Middle East & GCC, labelAr: الشرق الأوسط والخليج, href: /middle-east-gcc }
+    - { label: Interviews, labelAr: مقابلات, href: /interviews }
+    - { label: Opinion, labelAr: رأي, href: /opinion }
+    - { label: Company News, labelAr: أخبار الشركات, href: /company-news }
+  footer_publication:
+    - { label: About the publication, labelAr: عن المنصة, href: /about }
+    - { label: Editorial standards, labelAr: المعايير التحريرية, href: /about/editorial-standards }
+    - { label: Ownership & disclosure, labelAr: الملكية والإفصاح, href: /about/ownership }
+    - { label: Corrections policy, labelAr: سياسة التصحيحات, href: /about/corrections }
+    - { label: Our team, labelAr: فريقنا, href: /authors }
+    - { label: Contact, labelAr: اتصل بنا, href: /contact }
+  footer_participate:
+    - { label: Newsletter, labelAr: النشرة البريدية, href: /newsletter }
+    - { label: Submit a story, labelAr: أرسل قصة, href: /submit }
+    - { label: Letters to the editor, labelAr: رسائل إلى المحرر, href: /submit?kind=letter }
+    - { label: Share a review, labelAr: شارك تقييماً, href: /reviews/submit }
+    - { label: Media & partnerships, labelAr: الإعلام والشراكات, href: /contact?topic=partnerships }
+    - { label: RSS feeds, labelAr: خلاصات RSS, href: /feeds }
+  footer_legal:
+    - { label: Privacy policy, labelAr: سياسة الخصوصية, href: /about/privacy }
+    - { label: Terms of use, labelAr: شروط الاستخدام, href: /about/terms }
+    - { label: Cookie preferences, labelAr: تفضيلات الكوكيز, href: /about/privacy#cookies }
+
+# The publication's own accounts. Handles are placeholders until the accounts are
+# created; the owner confirms them in Admin → Settings → Social.
+social_accounts: []
+social_posts: []
+redirects: []

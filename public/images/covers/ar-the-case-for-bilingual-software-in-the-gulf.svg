@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1067" viewBox="0 0 1600 1067" direction="rtl">
+  <rect width="1600" height="1067" fill="#f7f5f0"/>
+  <line x1="1099" y1="0" x2="1099" y2="1067" stroke="#d9d5ce" stroke-width="1"/><line x1="421" y1="0" x2="421" y2="1067" stroke="#d9d5ce" stroke-width="1"/><line x1="1009" y1="0" x2="1009" y2="1067" stroke="#d9d5ce" stroke-width="1"/><line x1="713" y1="0" x2="713" y2="1067" stroke="#d9d5ce" stroke-width="1"/><line x1="1113" y1="0" x2="1113" y2="1067" stroke="#d9d5ce" stroke-width="1"/><line x1="576" y1="0" x2="576" y2="1067" stroke="#d9d5ce" stroke-width="1"/>
+  <line x1="120" y1="260" x2="1480" y2="260" stroke="#121212" stroke-width="2"/>
+  <rect x="554" y="153" width="83" height="83" fill="#8a1538"/>
+  <rect x="1522" y="0" width="14" height="1067" fill="#8a1538"/>
+  <text x="1480" y="150" font-family="'Noto Kufi Arabic', 'Tajawal', sans-serif" font-size="32" fill="#8a1538" text-anchor="start">تحليل</text>
+  <text x="1480" y="640" font-family="'Noto Naskh Arabic', 'Amiri', serif" font-size="320" font-weight="500" fill="#121212" text-anchor="start">مرافعة</text>
+  <text x="1480" y="957" font-family="'Noto Kufi Arabic', 'Tajawal', sans-serif" font-size="30" fill="#6b6760" text-anchor="start">الابتكار</text>
+  <text x="120" y="957" font-family="'Noto Naskh Arabic', 'Amiri', serif" font-size="40" font-weight="600" fill="#121212" text-anchor="end">واشنطن توداي</text>
+</svg>
